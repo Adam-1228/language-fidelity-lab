@@ -1,0 +1,25 @@
+# Raw conversations, local notes and experiments never belong in a commit.
+.local/
+.private/
+work/
+raw/
+sessions/
+outputs/
+.env*
+*.jsonl
+*.ndjson
+*.sqlite*
+*.log
+*.png
+*.jpg
+*.zip
+*.csv
+*.parquet
+*.safetensors
+*.gguf
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
