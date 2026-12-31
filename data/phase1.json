@@ -1,0 +1,53 @@
+{
+  "compactions": 8,
+  "restatement_gaps_cs": [
+    137,
+    161
+  ],
+  "halves": {
+    "first": {
+      "messages": 115,
+      "switches": 0,
+      "ambiguous": 0
+    },
+    "second": {
+      "messages": 115,
+      "switches": 2,
+      "ambiguous": 3
+    }
+  },
+  "preceding_input": {
+    "lt_200k": {
+      "messages": 185,
+      "switches": 1,
+      "ambiguous": 1
+    },
+    "ge_200k": {
+      "messages": 43,
+      "switches": 1,
+      "ambiguous": 2
+    },
+    "unknown": {
+      "messages": 2,
+      "switches": 0,
+      "ambiguous": 0
+    }
+  },
+  "compaction_groups": {
+    "before_last": {
+      "messages": 208,
+      "switches": 0,
+      "ambiguous": 3
+    },
+    "after_last": {
+      "messages": 22,
+      "switches": 2,
+      "ambiguous": 0
+    }
+  },
+  "high_before_last": {
+    "messages": 41,
+    "switches": 0,
+    "ambiguous": 2
+  }
+}
