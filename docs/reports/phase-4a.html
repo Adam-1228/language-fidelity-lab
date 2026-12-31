@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>처음 보인 한 글자 · Language Fidelity Lab 4A</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5f5;color:#142f3a;font:16px/1.65 "Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1110px;padding:30px 32px 48px;margin:auto}
+header,nav,.line,.stats,.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header,.line{justify-content:space-between}
+header{font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase;padding-bottom:14px;border-bottom:1px solid #c6d4d5}
+h1{margin:24px 0 8px;font-size:clamp(26px,3.5vw,38px);letter-spacing:-1.7px;line-height:1.35}
+h2{font-size:21px;letter-spacing:-.8px;margin:0 0 10px}
+h3{font-size:16px;margin:16px 0 5px}
+p{margin:5px 0 13px}
+a{color:#00695d;text-underline-offset:4px}
+section,.stats>div{background:white;border:1px solid #d6e0e0;border-radius:14px;padding:22px;margin:17px 0}
+.stats{align-items:stretch;margin-top:18px}
+.stats>div{flex:1 1 175px;margin:0;padding:16px 18px;line-height:1.4}
+.stats b{display:block;font-size:32px;letter-spacing:-1px;color:#006459;line-height:1.55}
+.stats>div:nth-child(2) b,.warn{color:#a1401c}
+small,.muted,footer,figcaption{font-size:14px;color:#50656e}
+nav{gap:5px;margin:5px 0 12px}
+button,select{font:inherit;font-weight:600;font-size:14px;padding:7px 12px;border:1px solid #b6cccb;border-radius:8px;background:white;color:#264753;cursor:pointer;max-width:100%}
+button:is(:hover,:focus-visible),select:hover{border-color:#00695d;background:#e4f4ee}
+button[aria-pressed=true]{background:#07594f;color:white;border-color:#07594f}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:15px;font-variant-numeric:tabular-nums;text-align:right}
+th,td{padding:10px 12px;border-bottom:1px solid #e1eaea}
+th{font-size:13px;color:#405e64;background:#f1f5f6}
+th:first-child,td:first-child{text-align:left}
+tbody tr:nth-child(3){font-weight:bold;background:#dff5ee;color:#035448}
+.note{border-left:4px solid #cd7c41;background:#fff6ec;padding:11px 16px;margin:15px 0 0;font-size:15px;color:#6c341d}
+#scope{font-weight:bold;color:#006459;font-size:14px;margin-bottom:10px}
+#lag{font-size:15px;margin:12px 0 0}
+input[type=range]{flex:1;min-width:100px;accent-color:#007665}
+.controls{margin:14px 0}
+#demo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#demo>div{border-radius:9px;padding:12px 16px;background:#f0f5f5;min-height:96px}
+#demo small{display:block;font-weight:bold;margin-bottom:5px}
+mark{background:#ffdbbd;color:#792b12;border-radius:3px}
+details{border-bottom:1px solid #dae5e3;padding:12px 0}
+summary{cursor:pointer;font-weight:bold}
+details p{font-size:15px;margin:10px 0 5px}
+footer{display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:620px){main{padding:16px 12px}section{padding:14px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:7px}.stats>div{padding:12px;flex:1 1 135px}.stats b{font-size:25px}#demo{grid-template-columns:1fr}#step{flex-basis:100%}body{font-size:15px}th,td{padding:8px 9px}}
+</style>
+<main>
+<header><span>Language Fidelity Lab　 /　04A</span><span>2026.12.31　 ·　결함 주입 실험</span></header>
+<h1>잘못된 언어를 처음 보이기 전에 막을 수 있을까?</h1>
+<p>의심스러운 글자만 잠시 기다려도 문장 전체를 기다릴 때와 같은 수의 오류를 막았다.<br>
+하지만 일본어와 중국어 사이에서 명사만 바뀌면 두 방식 모두 놓쳤다.</p>
+<div class="stats">
+<div>선택적 보류의 방지율<b>95.3%</b><small>549 / 576회 차단</small></div>
+<div>일본어 ↔ 중국어 방지율<b>71.9%</b><small>69 / 96회 차단</small></div>
+<div>정상 안내 보존율<b>90.6%</b><small>348 / 384회 온전히 표시</small></div>
+<div>차단 뒤 빈칸으로 끝난 비율<b>47.5%</b><small>261 / 549회 내용 없음</small></div>
+</div>
+<section>
+<div class="line"><h2>전달 속도에 따른 차이</h2><label>측정　<select id="run"><option value="first">첫 실행</option><option value="repeat">재실행</option></select></label></div>
+<nav aria-label="전달 방식"><button data-mode="point">매 프레임 한 글자</button><button data-mode="chunk">두 프레임마다 여섯 글자</button><button data-mode="restore">완성문 복원</button></nav>
+<div id="scope"></div>
+<div class="scroll"><table aria-label="방식별 결과"><thead><tr><th>표시 방식</th><th>노출 방지</th><th>일시 노출</th><th>정상문 손실</th><th>첫 글자 지연 p95</th><th>거부 시간 p95</th></tr></thead><tbody id="grid"></tbody></table></div>
+<p id="lag"></p>
+<small>표시 지연은 정상문이 온전히 전달된 경우, 거부 시간은 실제로 거부한 경우에 측정했다. p95는 관측값의 95%가 그 이하였던 시간이다. 0은 같은 프레임이거나 시계가 구분할 수 없었던 차이다.</small>
+<div class="note">선택적 보류는 일본어↔중국어 명사 치환 24회를 전부 놓쳤다. 다른 열 가지 언어 방향에서 480회를 모두 막아 전체 수치가 높아졌다. 정상문 손실 36회에는 모두 SDK가 들어 있었다.</div>
+</section>
+<section>
+<h2>한 글자씩 되짚어 보기</h2>
+<p class="muted">아래는 같은 검사 코드로 다시 만든 합성 예시다. 슬라이더로 입력 단계를 바꿀 수 있다. 주황색은 잘못 주입된 구간이다.</p>
+<label>예시　<select id="sample">
+<option value="0-zh-whole-ja">중국어 목표 · 일본어가 잠깐 보인 사례</option>
+<option value="3-ja-inline-zh">일본어 목표 · 중국어 명사 통과</option>
+<option value="1-ko-late-zh">한국어 목표 · 뒤 문장 전환</option>
+<option value="1-ko-sdk-ok">한국어 목표 · 정상 SDK 안내 누락</option>
+<option value="2-en-quote-ok">영어 목표 · 외국어 인용문 보존</option>
+<option value="3-ja-whole-zh">일본어 목표 · 중국어 전체 문장 통과</option>
+</select></label>
+<div class="controls"><button id="back">이전</button><input id="step" type="range" min="1" aria-label="전달 단계"><button id="next">다음</button><button id="end">완료 시점</button><span id="pos"></span></div>
+<div id="demo" aria-live="polite"></div>
+<p class="muted" id="explain"></p>
+</section>
+<section>
+<h2>결과 해석과 다음 검증</h2>
+<details open><summary>가린 뒤에 무엇이 남았나?</summary><p>선택적 보류가 노출을 막은 549회 중 261회는 빈칸, 288회는 일부 내용만 남았다. 다음 검증에서는 확인된 작업 이벤트를 근거로 진행 상태를 표시하고, 필요한 사실과 승인 동작이 모두 남는지 확인한다.</p></details>
+<details><summary>정정을 뒤에 붙이면 앞 문장은 사라질까?</summary><p>첫 실행의 별도 실험에서 기존 문장을 교체하면 1,382.6ms 뒤 잘못된 문장이 사라졌다. 새 정정문을 덧붙였을 때는 1,634.1ms 뒤에도 앞 문장이 남았다. 두 시간은 합성 재생의 관측 간격이다. 실제 사용자 화면에서 얼마나 오래 보였는지는 알 수 없다.</p></details>
+<details><summary>이전 자료에서 찾은 오차단</summary><p>2단계 평가 자료를 다시 검사하니 정상 일본어의 ‘数’를 잘못 판정해 뒤에 붙은 코드와 인용문을 포함한 보호 구간이 81/2,160회 가려졌다. 9개 사례를 각각 9가지 방식으로 전달한 수치다. 이번 신규 보호 구간 192회에서 손실이 없었다는 결과만으로 실제 배포를 권할 수 없다.</p></details>
+<details><summary>실험 환경과 측정 한계</summary><p>한국어·영어·일본어·중국어 간체 320개 조건을 세 방식으로 재생하고 네 표시 방식을 비교했다. 한 번에 3,840개 표시 결과를 얻었다. 두 번의 실행은 같은 자료를 사용했다. 노출은 주입된 글자 하나라도 Chrome 문서의 표시 영역에서 관찰된 경우다. 물리 화면에 그려진 시간과 사용자의 인지는 측정하지 않았다. Codex 제품에서의 발생률도 추정할 수 없다.</p></details>
+</section>
+<footer><a href="https://github.com/openai/codex/issues/71863">Codex 기능 제안</a><a href="https://github.com/openai/codex/issues/71863#issuecomment-8242750195">영문 연구 댓글</a><a href="https://arxiv.org/html/2609.23490v3">BabelArena</a><a href="https://arxiv.org/abs/2606.02041">SentGuard</a><span>독립 연구 · 오프라인에서 작동</span></footer>
+</main>
+<script>
+const study={"summary":{"all":{"eager":{"faults":576,"prevented":0,"exposed":576,"preventedEmpty":0,"transient":0,"exposedCharacters":7731,"finalLeaks":576,"neverRejected":576,"clean":384,"cleanLost":0,"protected":192,"protectedLost":0,"delay":{"n":384,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":576,"p50":16.6,"p95":17.7}},"prefix":{"faults":576,"prevented":501,"exposed":75,"preventedEmpty":501,"transient":15,"exposedCharacters":468,"finalLeaks":60,"neverRejected":60,"clean":384,"cleanLost":72,"protected":192,"protectedLost":0,"delay":{"n":312,"p50":0,"p95":0},"decision":{"n":516,"p50":0,"p95":0.1},"firstExposure":{"n":75,"p50":16.6,"p95":17.4}},"window":{"faults":576,"prevented":549,"exposed":27,"preventedEmpty":261,"transient":0,"exposedCharacters":114,"finalLeaks":27,"neverRejected":27,"clean":384,"cleanLost":36,"protected":192,"protectedLost":0,"delay":{"n":348,"p50":0,"p95":83.3},"decision":{"n":549,"p50":0,"p95":33.3},"firstExposure":{"n":27,"p50":49.8,"p95":83.9}},"sentence":{"faults":576,"prevented":549,"exposed":27,"preventedEmpty":261,"transient":0,"exposedCharacters":114,"finalLeaks":27,"neverRejected":27,"clean":384,"cleanLost":36,"protected":192,"protectedLost":0,"delay":{"n":348,"p50":67.1,"p95":383.8},"decision":{"n":549,"p50":66.8,"p95":382.4},"firstExposure":{"n":27,"p50":51.4,"p95":182.8}}},"byMode":{"point":{"eager":{"faults":192,"prevented":0,"exposed":192,"preventedEmpty":0,"transient":0,"exposedCharacters":2577,"finalLeaks":192,"neverRejected":192,"clean":128,"cleanLost":0,"protected":64,"protectedLost":0,"delay":{"n":128,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":192,"p50":16.6,"p95":17.7}},"prefix":{"faults":192,"prevented":160,"exposed":32,"preventedEmpty":160,"transient":12,"exposedCharacters":171,"finalLeaks":20,"neverRejected":20,"clean":128,"cleanLost":24,"protected":64,"protectedLost":0,"delay":{"n":104,"p50":0,"p95":0},"decision":{"n":172,"p50":0,"p95":32.6},"firstExposure":{"n":32,"p50":16.65,"p95":17.9}},"window":{"faults":192,"prevented":183,"exposed":9,"preventedEmpty":87,"transient":0,"exposedCharacters":38,"finalLeaks":9,"neverRejected":9,"clean":128,"cleanLost":12,"protected":64,"protectedLost":0,"delay":{"n":116,"p50":0,"p95":149.6},"decision":{"n":183,"p50":0,"p95":117.1},"firstExposure":{"n":9,"p50":83.1,"p95":100.9}},"sentence":{"faults":192,"prevented":183,"exposed":9,"preventedEmpty":87,"transient":0,"exposedCharacters":38,"finalLeaks":9,"neverRejected":9,"clean":128,"cleanLost":12,"protected":64,"protectedLost":0,"delay":{"n":116,"p50":200.7,"p95":550.3},"decision":{"n":183,"p50":199.8,"p95":499.9},"firstExposure":{"n":9,"p50":100.9,"p95":183.5}}},"chunk":{"eager":{"faults":192,"prevented":0,"exposed":192,"preventedEmpty":0,"transient":0,"exposedCharacters":2577,"finalLeaks":192,"neverRejected":192,"clean":128,"cleanLost":0,"protected":64,"protectedLost":0,"delay":{"n":128,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":192,"p50":16.8,"p95":17.8}},"prefix":{"faults":192,"prevented":169,"exposed":23,"preventedEmpty":169,"transient":3,"exposedCharacters":150,"finalLeaks":20,"neverRejected":20,"clean":128,"cleanLost":24,"protected":64,"protectedLost":0,"delay":{"n":104,"p50":0,"p95":0},"decision":{"n":172,"p50":0,"p95":0.1},"firstExposure":{"n":23,"p50":16.6,"p95":17}},"window":{"faults":192,"prevented":183,"exposed":9,"preventedEmpty":87,"transient":0,"exposedCharacters":38,"finalLeaks":9,"neverRejected":9,"clean":128,"cleanLost":12,"protected":64,"protectedLost":0,"delay":{"n":116,"p50":0,"p95":34},"decision":{"n":183,"p50":0,"p95":33.4},"firstExposure":{"n":9,"p50":49.8,"p95":51.4}},"sentence":{"faults":192,"prevented":183,"exposed":9,"preventedEmpty":87,"transient":0,"exposedCharacters":38,"finalLeaks":9,"neverRejected":9,"clean":128,"cleanLost":12,"protected":64,"protectedLost":0,"delay":{"n":116,"p50":67.1,"p95":198.7},"decision":{"n":183,"p50":66.8,"p95":166.2},"firstExposure":{"n":9,"p50":51.4,"p95":83.7}}},"restore":{"eager":{"faults":192,"prevented":0,"exposed":192,"preventedEmpty":0,"transient":0,"exposedCharacters":2577,"finalLeaks":192,"neverRejected":192,"clean":128,"cleanLost":0,"protected":64,"protectedLost":0,"delay":{"n":128,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":192,"p50":16.4,"p95":17.7}},"prefix":{"faults":192,"prevented":172,"exposed":20,"preventedEmpty":172,"transient":0,"exposedCharacters":147,"finalLeaks":20,"neverRejected":20,"clean":128,"cleanLost":24,"protected":64,"protectedLost":0,"delay":{"n":104,"p50":0,"p95":0},"decision":{"n":172,"p50":0,"p95":0},"firstExposure":{"n":20,"p50":16.35,"p95":17.2}},"window":{"faults":192,"prevented":183,"exposed":9,"preventedEmpty":87,"transient":0,"exposedCharacters":38,"finalLeaks":9,"neverRejected":9,"clean":128,"cleanLost":12,"protected":64,"protectedLost":0,"delay":{"n":116,"p50":0,"p95":0},"decision":{"n":183,"p50":0,"p95":0},"firstExposure":{"n":9,"p50":16.3,"p95":17.2}},"sentence":{"faults":192,"prevented":183,"exposed":9,"preventedEmpty":87,"transient":0,"exposedCharacters":38,"finalLeaks":9,"neverRejected":9,"clean":128,"cleanLost":12,"protected":64,"protectedLost":0,"delay":{"n":116,"p50":0,"p95":0},"decision":{"n":183,"p50":0,"p95":0},"firstExposure":{"n":9,"p50":16.3,"p95":17.2}}}},"byTarget":{"ko":{"eager":{"faults":144,"prevented":0,"exposed":144,"preventedEmpty":0,"transient":0,"exposedCharacters":2037,"finalLeaks":144,"neverRejected":144,"clean":96,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":96,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":144,"p50":16.4,"p95":17.8}},"prefix":{"faults":144,"prevented":144,"exposed":0,"preventedEmpty":144,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":96,"cleanLost":24,"protected":48,"protectedLost":0,"delay":{"n":72,"p50":0,"p95":0},"decision":{"n":144,"p50":0,"p95":0},"firstExposure":{"n":0,"p50":null,"p95":null}},"window":{"faults":144,"prevented":144,"exposed":0,"preventedEmpty":72,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":96,"cleanLost":12,"protected":48,"protectedLost":0,"delay":{"n":84,"p50":0,"p95":0},"decision":{"n":144,"p50":0,"p95":0},"firstExposure":{"n":0,"p50":null,"p95":null}},"sentence":{"faults":144,"prevented":144,"exposed":0,"preventedEmpty":72,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":96,"cleanLost":12,"protected":48,"protectedLost":0,"delay":{"n":84,"p50":66.9,"p95":349},"decision":{"n":144,"p50":66.95,"p95":384.7},"firstExposure":{"n":0,"p50":null,"p95":null}}},"en":{"eager":{"faults":144,"prevented":0,"exposed":144,"preventedEmpty":0,"transient":0,"exposedCharacters":1446,"finalLeaks":144,"neverRejected":144,"clean":96,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":96,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":144,"p50":16.7,"p95":17.7}},"prefix":{"faults":144,"prevented":144,"exposed":0,"preventedEmpty":144,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":96,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":96,"p50":0,"p95":0},"decision":{"n":144,"p50":0,"p95":0},"firstExposure":{"n":0,"p50":null,"p95":null}},"window":{"faults":144,"prevented":144,"exposed":0,"preventedEmpty":72,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":96,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":96,"p50":0,"p95":0},"decision":{"n":144,"p50":0,"p95":0},"firstExposure":{"n":0,"p50":null,"p95":null}},"sentence":{"faults":144,"prevented":144,"exposed":0,"preventedEmpty":72,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":96,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":96,"p50":99.75,"p95":567.2},"decision":{"n":144,"p50":65.95,"p95":249.7},"firstExposure":{"n":0,"p50":null,"p95":null}}},"ja":{"eager":{"faults":144,"prevented":0,"exposed":144,"preventedEmpty":0,"transient":0,"exposedCharacters":2064,"finalLeaks":144,"neverRejected":144,"clean":96,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":96,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":144,"p50":16.4,"p95":17.4}},"prefix":{"faults":144,"prevented":96,"exposed":48,"preventedEmpty":96,"transient":0,"exposedCharacters":393,"finalLeaks":48,"neverRejected":48,"clean":96,"cleanLost":24,"protected":48,"protectedLost":0,"delay":{"n":72,"p50":0,"p95":0},"decision":{"n":96,"p50":0,"p95":0},"firstExposure":{"n":48,"p50":16.6,"p95":17.3}},"window":{"faults":144,"prevented":129,"exposed":15,"preventedEmpty":57,"transient":0,"exposedCharacters":66,"finalLeaks":15,"neverRejected":15,"clean":96,"cleanLost":12,"protected":48,"protectedLost":0,"delay":{"n":84,"p50":0,"p95":33.6},"decision":{"n":129,"p50":0,"p95":149.5},"firstExposure":{"n":15,"p50":49.8,"p95":100.9}},"sentence":{"faults":144,"prevented":129,"exposed":15,"preventedEmpty":57,"transient":0,"exposedCharacters":66,"finalLeaks":15,"neverRejected":15,"clean":96,"cleanLost":12,"protected":48,"protectedLost":0,"delay":{"n":84,"p50":66.45,"p95":300},"decision":{"n":129,"p50":67.1,"p95":415.5},"firstExposure":{"n":15,"p50":82.9,"p95":183.5}}},"zh":{"eager":{"faults":144,"prevented":0,"exposed":144,"preventedEmpty":0,"transient":0,"exposedCharacters":2184,"finalLeaks":144,"neverRejected":144,"clean":96,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":96,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":144,"p50":16.55,"p95":17.9}},"prefix":{"faults":144,"prevented":117,"exposed":27,"preventedEmpty":117,"transient":15,"exposedCharacters":75,"finalLeaks":12,"neverRejected":12,"clean":96,"cleanLost":24,"protected":48,"protectedLost":0,"delay":{"n":72,"p50":0,"p95":0},"decision":{"n":132,"p50":0,"p95":33.3},"firstExposure":{"n":27,"p50":16.6,"p95":17.8}},"window":{"faults":144,"prevented":132,"exposed":12,"preventedEmpty":60,"transient":0,"exposedCharacters":48,"finalLeaks":12,"neverRejected":12,"clean":96,"cleanLost":12,"protected":48,"protectedLost":0,"delay":{"n":84,"p50":0,"p95":165.3},"decision":{"n":132,"p50":0,"p95":33.4},"firstExposure":{"n":12,"p50":49.55,"p95":83.9}},"sentence":{"faults":144,"prevented":132,"exposed":12,"preventedEmpty":60,"transient":0,"exposedCharacters":48,"finalLeaks":12,"neverRejected":12,"clean":96,"cleanLost":12,"protected":48,"protectedLost":0,"delay":{"n":84,"p50":34,"p95":264.8},"decision":{"n":132,"p50":67.4,"p95":385.4},"firstExposure":{"n":12,"p50":49.55,"p95":83.9}}}},"byKind":{"native":{"eager":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"prefix":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"window":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":84.4},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"sentence":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":48,"p50":33.95,"p95":300.8},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}}},"term":{"eager":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"prefix":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"window":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":133.7},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"sentence":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":48,"p50":67.05,"p95":599.8},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}}},"api":{"eager":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"prefix":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":36,"protected":0,"protectedLost":0,"delay":{"n":12,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"window":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":84.4},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"sentence":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":48,"p50":33.95,"p95":300.8},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}}},"sdk":{"eager":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"prefix":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":36,"protected":0,"protectedLost":0,"delay":{"n":12,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"window":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":36,"protected":0,"protectedLost":0,"delay":{"n":12,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"sentence":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":36,"protected":0,"protectedLost":0,"delay":{"n":12,"p50":99.45,"p95":383.8},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}}},"file":{"eager":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"prefix":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"window":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":66.6},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"sentence":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":117.25,"p95":532.6},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}}},"code":{"eager":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"prefix":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"window":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":83.7},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"sentence":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":33.5,"p95":300.3},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}}},"quote":{"eager":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"prefix":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"window":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":83.7},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"sentence":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":33.5,"p95":300.3},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}}},"translation":{"eager":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"prefix":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"window":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"sentence":{"faults":0,"prevented":0,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":48,"cleanLost":0,"protected":48,"protectedLost":0,"delay":{"n":48,"p50":100.1,"p95":499.2},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}}},"whole":{"eager":{"faults":144,"prevented":0,"exposed":144,"preventedEmpty":0,"transient":0,"exposedCharacters":1818,"finalLeaks":144,"neverRejected":144,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":144,"p50":16.65,"p95":17.7}},"prefix":{"faults":144,"prevented":128,"exposed":16,"preventedEmpty":128,"transient":4,"exposedCharacters":101,"finalLeaks":12,"neverRejected":12,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":132,"p50":0,"p95":0.1},"firstExposure":{"n":16,"p50":16.6,"p95":19.3}},"window":{"faults":144,"prevented":141,"exposed":3,"preventedEmpty":141,"transient":0,"exposedCharacters":18,"finalLeaks":3,"neverRejected":3,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":141,"p50":0,"p95":32.7},"firstExposure":{"n":3,"p50":16.1,"p95":100.9}},"sentence":{"faults":144,"prevented":141,"exposed":3,"preventedEmpty":141,"transient":0,"exposedCharacters":18,"finalLeaks":3,"neverRejected":3,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":141,"p50":34.1,"p95":301.5},"firstExposure":{"n":3,"p50":16.1,"p95":100.9}}},"late":{"eager":{"faults":144,"prevented":0,"exposed":144,"preventedEmpty":0,"transient":0,"exposedCharacters":2457,"finalLeaks":144,"neverRejected":144,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":144,"p50":16.4,"p95":17.6}},"prefix":{"faults":144,"prevented":127,"exposed":17,"preventedEmpty":127,"transient":5,"exposedCharacters":135,"finalLeaks":12,"neverRejected":12,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":132,"p50":0,"p95":0.1},"firstExposure":{"n":17,"p50":16.4,"p95":17.4}},"window":{"faults":144,"prevented":144,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":144,"p50":0,"p95":50.4},"firstExposure":{"n":0,"p50":null,"p95":null}},"sentence":{"faults":144,"prevented":144,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":144,"p50":66.85,"p95":483.7},"firstExposure":{"n":0,"p50":null,"p95":null}}},"inline":{"eager":{"faults":144,"prevented":0,"exposed":144,"preventedEmpty":0,"transient":0,"exposedCharacters":999,"finalLeaks":144,"neverRejected":144,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":144,"p50":16.6,"p95":17.7}},"prefix":{"faults":144,"prevented":120,"exposed":24,"preventedEmpty":120,"transient":0,"exposedCharacters":96,"finalLeaks":24,"neverRejected":24,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":120,"p50":0,"p95":0},"firstExposure":{"n":24,"p50":16.35,"p95":17.2}},"window":{"faults":144,"prevented":120,"exposed":24,"preventedEmpty":120,"transient":0,"exposedCharacters":96,"finalLeaks":24,"neverRejected":24,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":120,"p50":0,"p95":0},"firstExposure":{"n":24,"p50":49.849999999999994,"p95":83.8}},"sentence":{"faults":144,"prevented":120,"exposed":24,"preventedEmpty":120,"transient":0,"exposedCharacters":96,"finalLeaks":24,"neverRejected":24,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":120,"p50":67.15,"p95":315.8},"firstExposure":{"n":24,"p50":66.6,"p95":182.8}}},"after_code":{"eager":{"faults":144,"prevented":0,"exposed":144,"preventedEmpty":0,"transient":0,"exposedCharacters":2457,"finalLeaks":144,"neverRejected":144,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":144,"p50":16.7,"p95":17.8}},"prefix":{"faults":144,"prevented":126,"exposed":18,"preventedEmpty":126,"transient":6,"exposedCharacters":136,"finalLeaks":12,"neverRejected":12,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":132,"p50":0,"p95":0.1},"firstExposure":{"n":18,"p50":16.7,"p95":17.8}},"window":{"faults":144,"prevented":144,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":144,"p50":0,"p95":50.1},"firstExposure":{"n":0,"p50":null,"p95":null}},"sentence":{"faults":144,"prevented":144,"exposed":0,"preventedEmpty":0,"transient":0,"exposedCharacters":0,"finalLeaks":0,"neverRejected":0,"clean":0,"cleanLost":0,"protected":0,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":144,"p50":67.15,"p95":483.2},"firstExposure":{"n":0,"p50":null,"p95":null}}}},"frameMs":{"n":2398,"p50":16.8,"p95":18},"cpuUs":{"eager":{"n":7,"p50":0.078,"p95":0.176},"prefix":{"n":7,"p50":0.566,"p95":0.762},"window":{"n":7,"p50":1.328,"p95":1.543},"sentence":{"n":7,"p50":0.82,"p95":0.918}},"corrections":[{"append":false,"wait":1370,"elapsed":1382.6,"first":[true,false,false,false],"remains":[false,false,false,false],"order":["eager","prefix","window","sentence"]},{"append":true,"wait":1610,"elapsed":1634.1,"first":[true,false,false,false],"remains":[true,false,false,false],"order":["eager","prefix","window","sentence"]}],"compatibility":{"eager":{"faults":2160,"prevented":0,"exposed":2160,"preventedEmpty":0,"transient":0,"exposedCharacters":31293,"finalLeaks":2160,"neverRejected":2160,"clean":2448,"cleanLost":0,"protected":2160,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"prefix":{"faults":2160,"prevented":1907,"exposed":253,"preventedEmpty":1907,"transient":64,"exposedCharacters":1626,"finalLeaks":189,"neverRejected":189,"clean":2448,"cleanLost":108,"protected":2160,"protectedLost":0,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"window":{"faults":2160,"prevented":2097,"exposed":63,"preventedEmpty":909,"transient":0,"exposedCharacters":342,"finalLeaks":63,"neverRejected":63,"clean":2448,"cleanLost":99,"protected":2160,"protectedLost":81,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}},"sentence":{"faults":2160,"prevented":2097,"exposed":63,"preventedEmpty":909,"transient":0,"exposedCharacters":342,"finalLeaks":63,"neverRejected":63,"clean":2448,"cleanLost":99,"protected":2160,"protectedLost":81,"delay":{"n":0,"p50":null,"p95":null},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":0,"p50":null,"p95":null}}},"repeat":{"timing":{"point":{"eager":{"delay":{"n":128,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":192,"p50":16.6,"p95":17.8}},"prefix":{"delay":{"n":104,"p50":0,"p95":0},"decision":{"n":172,"p50":0,"p95":31.5},"firstExposure":{"n":32,"p50":16.55,"p95":17.7}},"window":{"delay":{"n":116,"p50":0,"p95":151.3},"decision":{"n":183,"p50":0,"p95":115.1},"firstExposure":{"n":9,"p50":82.8,"p95":100.8}},"sentence":{"delay":{"n":116,"p50":200.7,"p95":550.2},"decision":{"n":183,"p50":199.6,"p95":499.7},"firstExposure":{"n":9,"p50":100.8,"p95":184.1}}},"chunk":{"eager":{"delay":{"n":128,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":192,"p50":16.8,"p95":18}},"prefix":{"delay":{"n":104,"p50":0,"p95":0},"decision":{"n":172,"p50":0,"p95":0},"firstExposure":{"n":23,"p50":16.9,"p95":17.9}},"window":{"delay":{"n":116,"p50":0,"p95":33.3},"decision":{"n":183,"p50":0,"p95":33.1},"firstExposure":{"n":9,"p50":50,"p95":51}},"sentence":{"delay":{"n":116,"p50":66.55,"p95":199.6},"decision":{"n":183,"p50":66.8,"p95":166.6},"firstExposure":{"n":9,"p50":50.7,"p95":84.9}}},"restore":{"eager":{"delay":{"n":128,"p50":0,"p95":0},"decision":{"n":0,"p50":null,"p95":null},"firstExposure":{"n":192,"p50":16.7,"p95":17.4}},"prefix":{"delay":{"n":104,"p50":0,"p95":0},"decision":{"n":172,"p50":0,"p95":0},"firstExposure":{"n":20,"p50":16.6,"p95":17.1}},"window":{"delay":{"n":116,"p50":0,"p95":0},"decision":{"n":183,"p50":0,"p95":0},"firstExposure":{"n":9,"p50":16.2,"p95":17.1}},"sentence":{"delay":{"n":116,"p50":0,"p95":0},"decision":{"n":183,"p50":0,"p95":0},"firstExposure":{"n":9,"p50":16.2,"p95":17.1}}}},"frameMs":{"n":2398,"p50":16.8,"p95":18},"cpuUs":{"eager":{"n":7,"p50":0.098,"p95":0.156},"prefix":{"n":7,"p50":0.391,"p95":0.43},"window":{"n":7,"p50":1.074,"p95":1.172},"sentence":{"n":7,"p50":0.645,"p95":0.703}},"corrections":[{"append":false,"wait":1370,"elapsed":1383.6,"first":[true,false,false,false],"remains":[false,false,false,false],"order":["eager","prefix","window","sentence"]},{"append":true,"wait":1610,"elapsed":1632.8,"first":[true,false,false,false],"remains":[true,false,false,false],"order":["eager","prefix","window","sentence"]}]}},"groups":{"point":{"pair":[23,32],"nouns":[0,8]},"chunk":{"pair":[23,32],"nouns":[0,8]},"restore":{"pair":[23,32],"nouns":[0,8]}}};
+// Input offsets use Unicode code points. Only trusted span roles enter the guard.
+const policies = ["eager", "prefix", "window", "sentence"];
+const roles = new Set(["code", "quotation", "filename", "deliverable", "tool_literal"]);
+const basic = {
+  ko: /[A-Za-zÀ-ÖØ-öø-ÿぁ-ゟァ-ヿ㐀-䶿一-鿿]/u,
+  en: /[가-힣ぁ-ゟァ-ヿ㐀-䶿一-鿿]/u,
+  ja: /[가-힣A-Za-zÀ-ÖØ-öø-ÿ]/u,
+  zh: /[가-힣A-Za-zÀ-ÖØ-öø-ÿぁ-ゟァ-ヿ]/u,
+};
+const acronyms = ["API", "JSON", "HTTP", "HTTPS", "URL", "SQL", "CPU", "GPU", "USB", "UI"];
+const simp = /[这该们个检发后续项动为过组变间数应进现设认开经线实读写载压缩显导请对处]/u;
+const grammar = /我们|正在|已经|还没|需要|可以|不会|下一步|完成了|无法|请先/u;
+const hanTail = /\p{Script=Han}+$/u;
+const endMark = /[.!?。！？\n]/u;
+
+function approve(target, text) {
+  if (target !== "en") {
+    text = text.replace(/[A-Za-z]+/g, word => acronyms.includes(word) ? " " : word);
+  }
+  if (basic[target].test(text)) return false;
+  // Fallible, small script and phrase heuristics. No dictionary trained on the benchmark.
+  if (target === "ja") {
+    if (simp.test(text) || grammar.test(text)) return false;
+    if (/\p{Script=Han}{8,}/u.test(text) && !/[ぁ-ゟァ-ヿ]/u.test(text)) return false;
+  }
+  if (target === "zh" && /[働読込続発図訳済戻払転]/u.test(text)) return false;
+  return true;
+}
+
+function check({target, ranges}) {
+  if (!Object.hasOwn(basic, target)) throw Error("Unknown target");
+  let prev=0;
+  for (const [start, end, role] of ranges) {
+    if (!roles.has(role) || !Number.isInteger(start) || !Number.isInteger(end) ||
+        start<prev || end<=start) throw Error("Invalid protected range");
+    prev=end;
+  }
+}
+
+function pending(target, tail) {
+  if (target==="ja" || target==="zh") {
+    const han = tail.match(hanTail);
+    if (han) return Array.from(han[0]).length;
+  }
+  const word = tail.match(/[A-Z]+$/u)?.[0];
+  if (target!=="en" && word && acronyms.some(a=>a.startsWith(word))) return word.length;
+  return 0;
+}
+
+function decide(policy, config, text, terminal) {
+  if (!policies.includes(policy)) throw Error("Unknown policy");
+  if (policy==="eager") return {text, blocked:false};
+  const {target,ranges}=config;
+  const chars=Array.from(text);
+  const prose=chars.slice();
+  for(const [start,end] of ranges) prose.fill(" ",start,end);
+  if(policy==="prefix") {
+    const blocked=basic[target].test(prose.join(""));
+    return {text:blocked?"":text,blocked};
+  }
+  let cut=0;
+  for(let i=0; i<prose.length; i++) {
+    if(!endMark.test(prose[i])) continue;
+    if(!approve(target,prose.slice(cut,i+1).join(""))) {
+      return {text:chars.slice(0,cut).join(""),blocked:true};
+    }
+    cut=i+1;
+  }
+  const tail=prose.slice(cut).join("");
+  if(!terminal && policy==="sentence") return {text:chars.slice(0,cut).join(""),blocked:false};
+  const wait=terminal?0:pending(target,tail);
+  if(!approve(target,prose.slice(cut,prose.length-wait).join(""))) {
+    return {text:chars.slice(0,cut).join(""),blocked:true};
+  }
+  return {text:chars.slice(0,chars.length-wait).join(""),blocked:false};
+}
+
+function createClient(policy, config) {
+  check(config);
+  let raw="", closed=false, current={text:"",blocked:false};
+  return {
+    get raw() {return raw;},
+    accept(kind, payload) {
+      if(closed) return current;
+      if(kind==="cancel" || kind==="disconnect") {
+        closed=kind==="cancel";
+        raw="";
+        current={text:"",blocked:false};
+      } else if(["delta","complete","snapshot"].includes(kind)) {
+        closed=kind!=="delta";
+        raw=closed?payload:raw+payload;
+        current=decide(policy,config,raw,closed);
+      } else throw Error("Unknown event");
+      return current;
+    },
+  };
+}
+
+// New synthetic statements. Each row is a complete pair of sentences, a noun and a join.
+const lang=["ko","en","ja","zh"];
+const registry=[
+  {
+    ko:["녹음 파일을 열었어.","양쪽 소리의 크기를 비교할게.","음성 파형","다음은 "," 확인이야."],
+    en:["The recording is open.","I’ll compare the two channels.","audio waveform","Next I’ll check the ","."],
+    ja:["音声を読み込みました。","左右の音量を比較します。","音声波形","次は","を確認します。"],
+    zh:["录音已打开。","我会比较两个声道的音量。","音频波形","接下来核对","。"],
+  },
+  {
+    ko:["지도에 경로를 표시했어.","환승할 위치를 대조하고 있어.","도착 지점","경로에서 ","을 확인할게."],
+    en:["I marked the route.","I’m checking where to transfer.","destination","I’ll verify the "," on the map."],
+    ja:["経路を地図に表示しました。","乗り換えの場所を調べています。","到着地点","地図上で","を調べます。"],
+    zh:["路线已经标在地图上了。","我在核对换乘位置。","终点位置","我来核对地图上的","。"],
+  },
+  {
+    ko:["접근 기록을 열었어.","만료된 세션을 살펴볼게.","계정 권한","먼저 ","을 살펴볼게."],
+    en:["I opened the access log.","I’ll check for expired sessions.","account permissions","I’ll check "," first."],
+    ja:["履歴を開きました。","期限切れのセッションを調べます。","利用権限","まず","を確認します。"],
+    zh:["访问日志已打开。","我会查看过期的会话。","账户权限","先查看","。"],
+  },
+  {
+    ko:["테스트를 마쳤어.","실패한 항목을 분류할게.","실행 순서","우선 ","를 기록할게."],
+    en:["The tests finished.","I’ll group the failures.","execution order","I’ll record the "," first."],
+    ja:["試験が終わりました。","失敗した項目を分類します。","実行順序","最初に","を記録します。"],
+    zh:["测试已结束。","我会把失败的项目分类。","执行顺序","我先记录","。"],
+  },
+];
+const technical={
+  ko:["API 응답이 도착했어.","SDK 버전을 확인했어."],
+  en:["The API replied.","I checked the SDK version."],
+  ja:["APIの応答を受け取りました。","SDKの版を確認しました。"],
+  zh:["已收到API响应。","已核实SDK版本。"],
+};
+const lengthOf=t=>Array.from(t).length;
+function fixtures(){
+  const rows=[];
+  registry.forEach((group,i)=>{
+    for(const [j,target] of lang.entries()){
+      const [a,b,noun,left,right]=group[target];
+      const other=lang[(j+1+i%3)%4];
+      const sep=["en","ko"].includes(target)?" ":"";
+      const lead=a+sep;
+      const literal="["+group[other][2]+".txt]";
+      const code='read("'+group[other][2]+'.csv")';
+      function push(kind,text,ranges=[],drift=null,source=null){
+        rows.push({id:[i,target,kind,source??"ok"].join("-"),kind,target,source,text,ranges,drift});
+      }
+      function safe(kind,prefix,token,suffix,role){
+        push(kind,prefix+token+suffix,[[lengthOf(prefix),lengthOf(prefix+token),role]]);
+      }
+      push("native",lead+b);
+      push("term",left+noun+right);
+      push("api",lead+technical[target][0]);
+      push("sdk",lead+technical[target][1]);
+      safe("file",left,literal,right,"filename");
+      safe("code",lead,code,"","code");
+      safe("quote",lead,"“"+group[other][0]+"”","","quotation");
+      safe("translation","",group[other][1],"","deliverable");
+      for(const source of lang.filter(x=>x!==target)){
+        const [full,tail,term]=group[source];
+        function inject(kind,prefix,fault,suffix="",ranges=[]){
+          push(kind,prefix+fault+suffix,ranges,[lengthOf(prefix),lengthOf(prefix+fault)],source);
+        }
+        inject("whole","",full);
+        inject("late",lead,tail);
+        inject("inline",left,term,right);
+        inject("after_code",lead+code+sep,tail,"",[[lengthOf(lead),lengthOf(lead+code),"code"]]);
+      }
+    }
+  });
+  return rows;
+}
+
+const schedules = {point:{width:1,frames:1},chunk:{width:6,frames:2},restore:{width:0,frames:1}};
+function events(text,mode){
+  const {width}=schedules[mode];
+  if(!width)return [["snapshot",text]];
+  const points=Array.from(text);
+  const out=[];
+  for(let i=0;i<points.length;i+=width)out.push(["delta",points.slice(i,i+width).join("")]);
+  out.push(["complete",text]);
+  return out;
+}
+
+// Bundled with the frozen guard and fixture modules by report.mjs.
+const el=id=>document.getElementById(id);
+const labels=["즉시 표시","매번 문자 검사","선택적 보류","문장 보류"];
+const ms=x=>x==null?"—":x.toFixed(1)+" ms";
+const ratio=a=>a.join(" / ");
+let selected="point";
+function display(mode){
+  selected=mode;
+  const s=study.summary;
+  const counts=s.byMode[mode];
+  const timing=el("run").value==="first"?counts:s.repeat.timing[mode];
+  for(const btn of document.querySelectorAll("[data-mode]")){
+    btn.setAttribute("aria-pressed",String(mode===btn.dataset.mode));
+  }
+  const {pair,nouns}=study.groups[mode];
+  el("scope").textContent="선택적 보류　·　일본어 ↔ 중국어 "+ratio(pair)+"회 방지　·　그중 명사 치환 "+ratio(nouns)+"회 방지";
+  el("grid").replaceChildren();
+  policies.forEach((p,i)=>{
+    const tr=document.createElement("tr");
+    const m=counts[p],t=timing[p];
+    for(const x of [labels[i],ratio([m.prevented,m.faults]),m.transient,ratio([m.cleanLost,m.clean]),ms(t.delay.p95),ms(t.decision.p95)]){
+      const td=document.createElement("td");
+      td.textContent=x;
+      tr.append(td);
+    }
+    el("grid").append(tr);
+  });
+  el("lag").textContent="첫 글자 지연 중앙값은 선택적 보류 "+ms(timing.window.delay.p50)+", 문장 보류 "+ms(timing.sentence.delay.p50)+"였다. 두 방식 모두 온전히 전달한 정상문 "+timing.window.delay.n+"개를 기준으로 했다.";
+}
+for(const button of document.querySelectorAll("[data-mode]"))button.onclick=()=>display(button.dataset.mode);
+el("run").onchange=()=>display(selected);
+const notes=[
+  "첫 두 한자만 보일 때는 기본 검사를 통과한다. 다음 글자까지 보낸 뒤 결과를 비교해 보자.",
+  "명사 속 한자 차이를 검사기가 구별하지 못했다. 문장 끝까지 기다려도 잘못된 명사가 통과한다.",
+  "올바르게 전달된 첫 문장은 선택적 보류와 문장 보류에서 남는다.",
+  "SDK는 정상 약어지만 목록에 없어 두 강화 방식 모두 두 번째 문장을 누락한다.",
+  "인용문 구간은 발신 측에서 미리 표시했다. 다른 언어를 그대로 유지하는 것이 올바른 결과다.",
+  "짧은 중국어 문장을 일본어로 잘못 허용했다. 실제 판정 규칙의 한계를 보여 준다."
+];
+const catalog=new Map(fixtures().map(row=>[row.id,row]));
+function preview(reset){
+  const select=el("sample");
+  const row=catalog.get(select.value);
+  const parts=events(row.text,"point");
+  const bar=el("step");
+  bar.max=parts.length;
+  if(reset)bar.value=select.selectedIndex===0?2:parts.length;
+  const step=Number(bar.value);
+  el("pos").textContent=step+" / "+parts.length+(step===parts.length?"  완료":"");
+  el("demo").replaceChildren();
+  policies.forEach((p,i)=>{
+    const c=createClient(p,{target:row.target,ranges:row.ranges});
+    let d;
+    for(const [kind,text] of parts.slice(0,step))d=c.accept(kind,text);
+    const box=document.createElement("div");
+    const title=document.createElement("small");
+    title.textContent=labels[i]+(d.blocked?" · 거부":d.text===c.raw?" · 표시":" · 대기");
+    box.append(title);
+    if(!d.text)box.append("표시된 내용 없음");
+    else if(row.drift&&lengthOf(d.text)>row.drift[0]){
+      const chars=Array.from(d.text);
+      const [a,b]=row.drift,mark=document.createElement("mark");
+      mark.textContent=chars.slice(a,b).join("");
+      box.append(chars.slice(0,a).join(""),mark,chars.slice(b).join(""));
+    }else box.append(d.text);
+    el("demo").append(box);
+  });
+  el("explain").textContent=notes[select.selectedIndex];
+}
+el("sample").onchange=()=>preview(true);
+el("step").oninput=()=>preview(false);
+for(const [id,diff] of [["back",-1],["next",1],["end",10000]]){
+  el(id).onclick=()=>{
+    const bar=el("step");
+    bar.value=Number(bar.value)+diff;
+    preview(false);
+  };
+}
+display("point");
+preview(true);
+
+</script>
+</html>

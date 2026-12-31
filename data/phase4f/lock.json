@@ -1,0 +1,29 @@
+{
+  "base": "ba013bafc8b6f294f865d6fcd9fd45aa2343707a",
+  "python": "3.13.13",
+  "node": "v24.14.0",
+  "icu": "78.2",
+  "torch": "2.11.0",
+  "transformers": "5.12.1",
+  "files": {
+    "data/phase4d/model.json": "600e81ae4a940dd16a9965f586cbd9b3cca477de472928905320a481cbd0f6b8",
+    "data/phase4e/design.json": "2a7a8837abb727eda84e44186add43fcff303e19d7939a0c9420cd0829b229e5",
+    "data/phase4f/design.json": "53ec549e718acb5d496092fd372d82d91d15d5faf58c0716eecb53f85c9f774d",
+    "data/phase4f/english.json": "1ed0979624cdc46e5441555685d3e7bb7f3d2fa1c806b4b7a58866b60d1512e4",
+    "docs/phase-4f-protocol.md": "bd32443ec946a72ecd324641e87f257d424e404f5f4e25174078fac991fcd6f6",
+    "lab/phase4d.py": "f39ee591ffa908acd8874f66d800388088964f904e3ce35b47f59b9263db0ab3",
+    "precision/__init__.py": "1a82b112704e7f1a04d9736a10890fcbfa2ee5749a91d67de1377974fda15dbe",
+    "precision/corpus.py": "a77749e9a6364e5fb1fc6c93fa6c01eceab667febfcb429359b165e64f13e5b3",
+    "precision/events.py": "6962cb34de8f9c2f16129d18d638db74aad7a565224047b8dab4097f233ad876",
+    "precision/forward.py": "17508d6e5665eb56ab3ffb78d9146047874d2f8d326856c9b46f9eb8a41b9061",
+    "precision/guard.mjs": "2908de753dafc145c9d7ab33dd02af562e2a36bbca13236fd4dac1bfb5ebcd33",
+    "precision/replay.mjs": "6598cbdd84ef18a6d0308bbc4d5f38a01f40816d20ae5a30fbd7f899155d4628",
+    "precision/study.py": "a98b13747ba8b270cfd4bdd2f55e565dd74cc0691c17793dbea5f11470d5949a",
+    "selective/design.py": "54784f3bcee755a388d879bed228678295dab48210bc5b5a228b810d9841bd21",
+    "selective/guard.mjs": "3efd0b0b3262e0a2c0209e41a872420219402494a7252b5de26c7c35e1b9639d",
+    "selective/render.py": "8f9817dfee5e839d6e407d5b80e3004adb174ecf6ba4ceedcbf1ae30bf283838",
+    "selective/translate.py": "732e26e64fd5a7265bd765af1f60a97e8f73bba9a0d0926bb2a52e7c67aa843d",
+    "tests/test_phase4f.mjs": "474810096d13c7f385c4c5662d9dae740ee7895216ae99a95d8fa7e30975ca46",
+    "tests/test_phase4f.py": "8840e28faef8fcb3af807be9b1f8d0717dc3e860a5b3c882296f25eb8fa310c0"
+  }
+}

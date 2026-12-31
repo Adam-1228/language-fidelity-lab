@@ -1,0 +1,19 @@
+# 4B · Language detection and faithful recovery
+
+Freeze this protocol and the detector before generating new test cases. Keep 4A unchanged. The team designing the detector has seen Phase 2 and 4A. Those sets measure regressions only. No external model, product changes, network uploads or action execution.
+
+## Detection
+
+1. Compare the frozen 4A selective policy with a rule using two legacy character repertoires, grammatical cues, known vocabulary and selective buffering. Recheck 4A, Phase 2 and both directions of Japanese ↔ Simplified Chinese separately. Never use the reference fault offsets, source language, item ID or correct translation in the detector. Mask only trusted spans.
+2. After freezing, exhaustively enumerate two-letter region and language codes plus supported currency codes through the host ICU DisplayNames API. Keep distinct paired Japanese and Simplified Chinese labels with 2–8 Han characters per label. Deduplicate identical pairs. Test each direction with a correct local name, the other locale's name and the same foreign label in a protected quotation. Use a separate shared-spelling control when the two labels match. These are locale-specific terminology tests. Names can have valid variants. A strict mismatch is not evidence that a human would call the text wrong.
+3. Independently of the name list, create fresh paired progress examples after the freeze. Include different words using only shared characters, ordinary spelling differences, whole switches, embedded terms, legitimate acronyms and literals. Same-author synthetic examples have no independent native-speaker approval. Publish failures and ambiguous cases. No tuning after looking.
+4. Score any delivery of even one injected code point, terminal rejection, incomplete correct text and protected literal loss. Reuse the three 4A schedules. Each case under each delivery is paired, never an independent new utterance. Do not pool the suites.
+
+## Recovery
+
+- Use synthetic tool messages with a typed state, stable item identity and revision, a literal filename, exact counts, action or next step, and explicit negative states. Compare Japanese and Simplified Chinese sources with four requested locales including Korean and English. Organize proactive trusted localization, recovery on rejection, delayed event availability and final-only controlled-language parsing as separate arms. Preserve raw input separately. No machine translation service.
+- Only a verified, current, exhaustive event may stand for a whole message. Untrusted, incomplete, stale and contradictory facts must not generate a success. Unsupported free text must stay recoverable. Count a fallback or blank as failed semantic delivery. Never infer that a pending action happened. Test late or duplicated controls, warnings, questions, cancellation and resume. Actions are inert.
+- Verify the final visible sentence using an independent target-language grammar and compare decoded action, literal, progress numbers, status, polarity and next step against the intended record. Check the source against its record too. Test mutations. This evaluates closed semantics for specified messages. It cannot establish free-form translation fidelity.
+- Measure real headless browser time from first bad input and from first rejection to the first sampled complete correct sentence, with separate median and nearest-rank p95. Operationally define immediate as the next observable animation callback after rejection and within 100 ms of it. Track visible bad prefixes independently. Sample compositor screenshots and accessibility trees on a subset. No claim about physical monitors or audible announcements. Repeat the primary timing run. Include late and unavailable evidence in the report even when recovery fails.
+
+[Research plan](research-plan.md) · [4A](phase-4a.md)

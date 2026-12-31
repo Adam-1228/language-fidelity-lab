@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "scope": "public-cohort",
+  "natural": {
+    "n": 19,
+    "cross_table": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        2,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        1,
+        2
+      ]
+    ],
+    "same_turn_prior_inputs": 19,
+    "prior_input_bands": [
+      9,
+      4,
+      2,
+      4
+    ],
+    "compaction_bands": [
+      0,
+      7,
+      5,
+      7
+    ]
+  }
+}

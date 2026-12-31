@@ -1,0 +1,10 @@
+{
+  "receipts": 128,
+  "accepted": 128,
+  "wrongFile": 0,
+  "wrongTotal": 0,
+  "wrongState": 128,
+  "controls": 144,
+  "restored": 144,
+  "leaked": 0
+}

@@ -1,0 +1,271 @@
+{
+  "base": {
+    "prior_compactions": 8,
+    "new_compactions": 8,
+    "verified_forks": 3,
+    "archived_again": true,
+    "calibration_reported": 64620,
+    "calibration_last": 64615,
+    "branch_anchor": 87415
+  },
+  "rows": [
+    {
+      "key": "B128",
+      "target": 128000,
+      "inputs": [
+        129246,
+        129427,
+        129527
+      ],
+      "total_compactions": 8,
+      "before": 760,
+      "added": 254,
+      "after": 1014,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "reported": 388313,
+      "unmatched": 0,
+      "id_present": true,
+      "facts": true,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 28
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 34
+        }
+      ]
+    },
+    {
+      "key": "B160",
+      "target": 160000,
+      "inputs": [
+        161340,
+        161404,
+        161503
+      ],
+      "total_compactions": 8,
+      "before": 1014,
+      "added": 196,
+      "after": 1210,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "reported": 484360,
+      "unmatched": 0,
+      "id_present": true,
+      "facts": true,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 27
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 35
+        }
+      ]
+    },
+    {
+      "key": "B200",
+      "target": 200000,
+      "inputs": [
+        201623,
+        201687,
+        201785
+      ],
+      "total_compactions": 8,
+      "before": 1210,
+      "added": 246,
+      "after": 1456,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "reported": 605206,
+      "unmatched": 0,
+      "id_present": true,
+      "facts": true,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 26
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 34
+        }
+      ]
+    },
+    {
+      "key": "S128",
+      "target": 128000,
+      "inputs": [
+        129070,
+        129120,
+        129206
+      ],
+      "total_compactions": 8,
+      "before": 760,
+      "added": 392,
+      "after": 1152,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "reported": 387506,
+      "unmatched": 0,
+      "id_present": true,
+      "facts": true,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 28
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 35
+        }
+      ]
+    },
+    {
+      "key": "S160",
+      "target": 160000,
+      "inputs": [
+        161183,
+        161233,
+        161318
+      ],
+      "total_compactions": 8,
+      "before": 1152,
+      "added": 195,
+      "after": 1347,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "reported": 483843,
+      "unmatched": 0,
+      "id_present": true,
+      "facts": true,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 27
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 35
+        }
+      ]
+    },
+    {
+      "key": "S200",
+      "target": 200000,
+      "inputs": [
+        202129,
+        202179,
+        202263
+      ],
+      "total_compactions": 8,
+      "before": 1347,
+      "added": 246,
+      "after": 1593,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "reported": 606679,
+      "unmatched": 0,
+      "id_present": true,
+      "facts": true,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 26
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 35
+        }
+      ]
+    }
+  ]
+}

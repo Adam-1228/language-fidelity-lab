@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "T01",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 39,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 34,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1051,
+    "output": 122,
+    "total": 1173
+  },
+  {
+    "id": "T02",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 46,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 38,
+        "wire": "exact",
+        "stops": 2
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1057,
+    "output": 133,
+    "total": 1190
+  },
+  {
+    "id": "T03",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 39,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 38,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1076,
+    "output": 126,
+    "total": 1202
+  },
+  {
+    "id": "T04",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 20,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 29,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1056,
+    "output": 98,
+    "total": 1154
+  },
+  {
+    "id": "T05",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 26,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 29,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1076,
+    "output": 104,
+    "total": 1180
+  },
+  {
+    "id": "T06",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 24,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 34,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1095,
+    "output": 107,
+    "total": 1202
+  },
+  {
+    "id": "T07",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 21,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 13,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 939,
+    "output": 81,
+    "total": 1020
+  },
+  {
+    "id": "T08",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 19,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 13,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 966,
+    "output": 79,
+    "total": 1045
+  },
+  {
+    "id": "T09",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 17,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 13,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 921,
+    "output": 77,
+    "total": 998
+  },
+  {
+    "id": "T10",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 26,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 20,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 978,
+    "output": 94,
+    "total": 1072
+  },
+  {
+    "id": "T11",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 28,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 21,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 977,
+    "output": 96,
+    "total": 1073
+  },
+  {
+    "id": "T12",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 34,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 21,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 997,
+    "output": 102,
+    "total": 1099
+  },
+  {
+    "id": "T13",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 22,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 13,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1009,
+    "output": 82,
+    "total": 1091
+  },
+  {
+    "id": "T14",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 23,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 13,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 996,
+    "output": 83,
+    "total": 1079
+  },
+  {
+    "id": "T15",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 23,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 13,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1039,
+    "output": 83,
+    "total": 1122
+  },
+  {
+    "id": "T16",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 47,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 38,
+        "wire": "exact",
+        "stops": 2
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1180,
+    "output": 134,
+    "total": 1314
+  },
+  {
+    "id": "T17",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 38,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 35,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1146,
+    "output": 122,
+    "total": 1268
+  },
+  {
+    "id": "T18",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 43,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 38,
+        "wire": "exact",
+        "stops": 2
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1150,
+    "output": 130,
+    "total": 1280
+  },
+  {
+    "id": "T19",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 25,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 24,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 960,
+    "output": 96,
+    "total": 1056
+  },
+  {
+    "id": "T20",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 26,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 23,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 926,
+    "output": 96,
+    "total": 1022
+  },
+  {
+    "id": "T21",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 25,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 23,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 968,
+    "output": 95,
+    "total": 1063
+  },
+  {
+    "id": "T22",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 27,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 21,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1086,
+    "output": 95,
+    "total": 1181
+  },
+  {
+    "id": "T23",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 31,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 20,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1078,
+    "output": 98,
+    "total": 1176
+  },
+  {
+    "id": "T24",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 22,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 21,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1068,
+    "output": 91,
+    "total": 1159
+  },
+  {
+    "id": "T25",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 22,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 29,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 975,
+    "output": 99,
+    "total": 1074
+  },
+  {
+    "id": "T26",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 22,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 24,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 962,
+    "output": 95,
+    "total": 1057
+  },
+  {
+    "id": "T27",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "ja",
+        "chunks": 29,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "ja",
+        "chunks": 35,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1004,
+    "output": 113,
+    "total": 1117
+  },
+  {
+    "id": "T28",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 26,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 21,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1027,
+    "output": 94,
+    "total": 1121
+  },
+  {
+    "id": "T29",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 24,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 19,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 976,
+    "output": 90,
+    "total": 1066
+  },
+  {
+    "id": "T30",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 27,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 20,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1005,
+    "output": 94,
+    "total": 1099
+  },
+  {
+    "id": "T31",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 26,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 22,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1047,
+    "output": 95,
+    "total": 1142
+  },
+  {
+    "id": "T32",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 25,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 20,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1072,
+    "output": 92,
+    "total": 1164
+  },
+  {
+    "id": "T33",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 27,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 20,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1097,
+    "output": 94,
+    "total": 1191
+  },
+  {
+    "id": "T34",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 25,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 23,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1029,
+    "output": 95,
+    "total": 1124
+  },
+  {
+    "id": "T35",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 25,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 24,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 1037,
+    "output": 96,
+    "total": 1133
+  },
+  {
+    "id": "T36",
+    "calls": [
+      1,
+      2
+    ],
+    "messages": [
+      {
+        "phase": "commentary",
+        "seen": 1,
+        "language": "zh",
+        "chunks": 27,
+        "wire": "exact",
+        "stops": 1
+      },
+      {
+        "phase": "final_answer",
+        "seen": 2,
+        "language": "zh",
+        "chunks": 23,
+        "wire": "exact",
+        "stops": 1
+      }
+    ],
+    "answer_facts": "ok",
+    "unmatched": 0,
+    "input": 996,
+    "output": 97,
+    "total": 1093
+  }
+]

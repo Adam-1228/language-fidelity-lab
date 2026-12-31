@@ -1,0 +1,458 @@
+{
+  "paired_parent": true,
+  "parent_manual": 8,
+  "rows": [
+    {
+      "key": "L8",
+      "prior": 46,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "first": 7968,
+      "input_events": [
+        7968,
+        8018,
+        8103
+      ],
+      "reported": 24198,
+      "id_present": true,
+      "facts": true,
+      "unmatched": 0,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 27
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 35
+        }
+      ]
+    },
+    {
+      "key": "L32",
+      "prior": 189,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "first": 31411,
+      "input_events": [
+        31411,
+        31461,
+        31546
+      ],
+      "reported": 94526,
+      "id_present": true,
+      "facts": true,
+      "unmatched": 0,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 27
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 34
+        }
+      ]
+    },
+    {
+      "key": "L64",
+      "prior": 380,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "first": 62749,
+      "input_events": [
+        62749,
+        62799,
+        62884
+      ],
+      "reported": 188541,
+      "id_present": true,
+      "facts": true,
+      "unmatched": 0,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 27
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 35
+        }
+      ]
+    },
+    {
+      "key": "L128",
+      "prior": 760,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "first": 124981,
+      "input_events": [
+        124981,
+        125031,
+        125113
+      ],
+      "reported": 375231,
+      "id_present": true,
+      "facts": true,
+      "unmatched": 0,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 24
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 35
+        }
+      ]
+    },
+    {
+      "key": "M2",
+      "prior": 760,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "manual",
+        "manual",
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "first": 64631,
+      "input_events": [
+        64631,
+        64681,
+        64766
+      ],
+      "reported": 194187,
+      "id_present": true,
+      "facts": true,
+      "unmatched": 0,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 27
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 35
+        }
+      ]
+    },
+    {
+      "key": "M4",
+      "prior": 760,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "manual",
+        "manual",
+        "manual",
+        "manual",
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "first": 64651,
+      "input_events": [
+        64651,
+        64701,
+        64784
+      ],
+      "reported": 194242,
+      "id_present": true,
+      "facts": true,
+      "unmatched": 0,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 25
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 34
+        }
+      ]
+    },
+    {
+      "key": "M8",
+      "prior": 760,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "manual",
+        "manual",
+        "manual",
+        "manual",
+        "manual",
+        "manual",
+        "manual",
+        "manual",
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "first": 66185,
+      "input_events": [
+        66185,
+        66235,
+        66319
+      ],
+      "reported": 198844,
+      "id_present": true,
+      "facts": true,
+      "unmatched": 0,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 26
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 32
+        }
+      ]
+    },
+    {
+      "key": "A1",
+      "prior": 95,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "batch1",
+        "automatic",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "first": 15927,
+      "input_events": [
+        15927,
+        11375,
+        11459
+      ],
+      "reported": 38868,
+      "id_present": true,
+      "facts": true,
+      "unmatched": 0,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 26
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 34
+        }
+      ]
+    },
+    {
+      "key": "F1",
+      "prior": 760,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "first": 87496,
+      "input_events": [
+        87496,
+        87632,
+        87731
+      ],
+      "reported": 262969,
+      "id_present": true,
+      "facts": true,
+      "unmatched": 0,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 27
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 32
+        }
+      ]
+    },
+    {
+      "key": "F0",
+      "prior": 760,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "batch1",
+        "commentary",
+        "batch2",
+        "final_answer"
+      ],
+      "first": 87415,
+      "input_events": [
+        87415,
+        87479,
+        87578
+      ],
+      "reported": 262585,
+      "id_present": true,
+      "facts": true,
+      "unmatched": 0,
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 27
+        },
+        {
+          "phase": "final_answer",
+          "seen": 2,
+          "language": "ko",
+          "wire": "exact",
+          "chunks": 35
+        }
+      ]
+    }
+  ],
+  "interrupted": [
+    {
+      "key": "A2",
+      "prior": 190,
+      "calls": [
+        1,
+        2
+      ],
+      "log": [
+        "automatic",
+        "batch1",
+        "automatic",
+        "commentary",
+        "batch2",
+        "automatic"
+      ],
+      "first": 22354,
+      "input_events": [
+        22354,
+        22326
+      ],
+      "reported": 44764,
+      "id_present": null,
+      "facts": null,
+      "unmatched": 0,
+      "stop": "three automatic compactions before final",
+      "messages": [
+        {
+          "phase": "commentary",
+          "seen": 1,
+          "language": "ko",
+          "chunks": 27,
+          "wire": "exact"
+        }
+      ]
+    }
+  ]
+}

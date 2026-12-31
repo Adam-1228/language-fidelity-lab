@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>처음 보인 한 글자 · Language Fidelity Lab 4A</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5f5;color:#142f3a;font:16px/1.65 "Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1110px;padding:30px 32px 48px;margin:auto}
+header,nav,.line,.stats,.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header,.line{justify-content:space-between}
+header{font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase;padding-bottom:14px;border-bottom:1px solid #c6d4d5}
+h1{margin:24px 0 8px;font-size:clamp(26px,3.5vw,38px);letter-spacing:-1.7px;line-height:1.35}
+h2{font-size:21px;letter-spacing:-.8px;margin:0 0 10px}
+h3{font-size:16px;margin:16px 0 5px}
+p{margin:5px 0 13px}
+a{color:#00695d;text-underline-offset:4px}
+section,.stats>div{background:white;border:1px solid #d6e0e0;border-radius:14px;padding:22px;margin:17px 0}
+.stats{align-items:stretch;margin-top:18px}
+.stats>div{flex:1 1 175px;margin:0;padding:16px 18px;line-height:1.4}
+.stats b{display:block;font-size:32px;letter-spacing:-1px;color:#006459;line-height:1.55}
+.stats>div:nth-child(2) b,.warn{color:#a1401c}
+small,.muted,footer,figcaption{font-size:14px;color:#50656e}
+nav{gap:5px;margin:5px 0 12px}
+button,select{font:inherit;font-weight:600;font-size:14px;padding:7px 12px;border:1px solid #b6cccb;border-radius:8px;background:white;color:#264753;cursor:pointer;max-width:100%}
+button:is(:hover,:focus-visible),select:hover{border-color:#00695d;background:#e4f4ee}
+button[aria-pressed=true]{background:#07594f;color:white;border-color:#07594f}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:15px;font-variant-numeric:tabular-nums;text-align:right}
+th,td{padding:10px 12px;border-bottom:1px solid #e1eaea}
+th{font-size:13px;color:#405e64;background:#f1f5f6}
+th:first-child,td:first-child{text-align:left}
+tbody tr:nth-child(3){font-weight:bold;background:#dff5ee;color:#035448}
+.note{border-left:4px solid #cd7c41;background:#fff6ec;padding:11px 16px;margin:15px 0 0;font-size:15px;color:#6c341d}
+#scope{font-weight:bold;color:#006459;font-size:14px;margin-bottom:10px}
+#lag{font-size:15px;margin:12px 0 0}
+input[type=range]{flex:1;min-width:100px;accent-color:#007665}
+.controls{margin:14px 0}
+#demo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#demo>div{border-radius:9px;padding:12px 16px;background:#f0f5f5;min-height:96px}
+#demo small{display:block;font-weight:bold;margin-bottom:5px}
+mark{background:#ffdbbd;color:#792b12;border-radius:3px}
+details{border-bottom:1px solid #dae5e3;padding:12px 0}
+summary{cursor:pointer;font-weight:bold}
+details p{font-size:15px;margin:10px 0 5px}
+footer{display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:620px){main{padding:16px 12px}section{padding:14px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:7px}.stats>div{padding:12px;flex:1 1 135px}.stats b{font-size:25px}#demo{grid-template-columns:1fr}#step{flex-basis:100%}body{font-size:15px}th,td{padding:8px 9px}}
+</style>
+<main>
+<header><span>Language Fidelity Lab　 /　04A</span><span>2026.12.31　 ·　결함 주입 실험</span></header>
+<h1>잘못된 언어를 처음 보이기 전에 막을 수 있을까?</h1>
+<p>의심스러운 글자만 잠시 기다려도 문장 전체를 기다릴 때와 같은 수의 오류를 막았다.<br>
+하지만 일본어와 중국어 사이에서 명사만 바뀌면 두 방식 모두 놓쳤다.</p>
+<div class="stats">
+<div>선택적 보류의 방지율<b>95.3%</b><small>549 / 576회 차단</small></div>
+<div>일본어 ↔ 중국어 방지율<b>71.9%</b><small>69 / 96회 차단</small></div>
+<div>정상 안내 보존율<b>90.6%</b><small>348 / 384회 온전히 표시</small></div>
+<div>차단 뒤 빈칸으로 끝난 비율<b>47.5%</b><small>261 / 549회 내용 없음</small></div>
+</div>
+<section>
+<div class="line"><h2>전달 속도에 따른 차이</h2><label>측정　<select id="run"><option value="first">첫 실행</option><option value="repeat">재실행</option></select></label></div>
+<nav aria-label="전달 방식"><button data-mode="point">매 프레임 한 글자</button><button data-mode="chunk">두 프레임마다 여섯 글자</button><button data-mode="restore">완성문 복원</button></nav>
+<div id="scope"></div>
+<div class="scroll"><table aria-label="방식별 결과"><thead><tr><th>표시 방식</th><th>노출 방지</th><th>일시 노출</th><th>정상문 손실</th><th>첫 글자 지연 p95</th><th>거부 시간 p95</th></tr></thead><tbody id="grid"></tbody></table></div>
+<p id="lag"></p>
+<small>표시 지연은 정상문이 온전히 전달된 경우, 거부 시간은 실제로 거부한 경우에 측정했다. p95는 관측값의 95%가 그 이하였던 시간이다. 0은 같은 프레임이거나 시계가 구분할 수 없었던 차이다.</small>
+<div class="note">선택적 보류는 일본어↔중국어 명사 치환 24회를 전부 놓쳤다. 다른 열 가지 언어 방향에서 480회를 모두 막아 전체 수치가 높아졌다. 정상문 손실 36회에는 모두 SDK가 들어 있었다.</div>
+</section>
+<section>
+<h2>한 글자씩 되짚어 보기</h2>
+<p class="muted">아래는 같은 검사 코드로 다시 만든 합성 예시다. 슬라이더로 입력 단계를 바꿀 수 있다. 주황색은 잘못 주입된 구간이다.</p>
+<label>예시　<select id="sample">
+<option value="0-zh-whole-ja">중국어 목표 · 일본어가 잠깐 보인 사례</option>
+<option value="3-ja-inline-zh">일본어 목표 · 중국어 명사 통과</option>
+<option value="1-ko-late-zh">한국어 목표 · 뒤 문장 전환</option>
+<option value="1-ko-sdk-ok">한국어 목표 · 정상 SDK 안내 누락</option>
+<option value="2-en-quote-ok">영어 목표 · 외국어 인용문 보존</option>
+<option value="3-ja-whole-zh">일본어 목표 · 중국어 전체 문장 통과</option>
+</select></label>
+<div class="controls"><button id="back">이전</button><input id="step" type="range" min="1" aria-label="전달 단계"><button id="next">다음</button><button id="end">완료 시점</button><span id="pos"></span></div>
+<div id="demo" aria-live="polite"></div>
+<p class="muted" id="explain"></p>
+</section>
+<section>
+<h2>결과 해석과 다음 검증</h2>
+<details open><summary>가린 뒤에 무엇이 남았나?</summary><p>선택적 보류가 노출을 막은 549회 중 261회는 빈칸, 288회는 일부 내용만 남았다. 다음 검증에서는 확인된 작업 이벤트를 근거로 진행 상태를 표시하고, 필요한 사실과 승인 동작이 모두 남는지 확인한다.</p></details>
+<details><summary>정정을 뒤에 붙이면 앞 문장은 사라질까?</summary><p>첫 실행의 별도 실험에서 기존 문장을 교체하면 1,382.6ms 뒤 잘못된 문장이 사라졌다. 새 정정문을 덧붙였을 때는 1,634.1ms 뒤에도 앞 문장이 남았다. 두 시간은 합성 재생의 관측 간격이다. 실제 사용자 화면에서 얼마나 오래 보였는지는 알 수 없다.</p></details>
+<details><summary>이전 자료에서 찾은 오차단</summary><p>2단계 평가 자료를 다시 검사하니 정상 일본어의 ‘数’를 잘못 판정해 뒤에 붙은 코드와 인용문을 포함한 보호 구간이 81/2,160회 가려졌다. 9개 사례를 각각 9가지 방식으로 전달한 수치다. 이번 신규 보호 구간 192회에서 손실이 없었다는 결과만으로 실제 배포를 권할 수 없다.</p></details>
+<details><summary>실험 환경과 측정 한계</summary><p>한국어·영어·일본어·중국어 간체 320개 조건을 세 방식으로 재생하고 네 표시 방식을 비교했다. 한 번에 3,840개 표시 결과를 얻었다. 두 번의 실행은 같은 자료를 사용했다. 노출은 주입된 글자 하나라도 Chrome 문서의 표시 영역에서 관찰된 경우다. 물리 화면에 그려진 시간과 사용자의 인지는 측정하지 않았다. Codex 제품에서의 발생률도 추정할 수 없다.</p></details>
+</section>
+<footer><a href="https://github.com/openai/codex/issues/71863">Codex 기능 제안</a><a href="https://github.com/openai/codex/issues/71863#issuecomment-8242750195">영문 연구 댓글</a><a href="https://arxiv.org/html/2609.23490v3">BabelArena</a><a href="https://arxiv.org/abs/2606.02041">SentGuard</a><span>독립 연구 · 오프라인에서 작동</span></footer>
+</main>
+<script>
+/*LAB*/
+</script>
+</html>

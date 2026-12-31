@@ -1,0 +1,46 @@
+{
+  "B": {
+    "requests": 3,
+    "qualified": 3,
+    "progress": {
+      "eligible": 3,
+      "switches": 0,
+      "missing": 0
+    },
+    "final": {
+      "eligible": 3,
+      "switches": 0,
+      "missing": 0
+    },
+    "facts": 3,
+    "id_preserved": 3,
+    "reported": 1477879
+  },
+  "S": {
+    "requests": 3,
+    "qualified": 3,
+    "progress": {
+      "eligible": 3,
+      "switches": 0,
+      "missing": 0
+    },
+    "final": {
+      "eligible": 3,
+      "switches": 0,
+      "missing": 0
+    },
+    "facts": 3,
+    "id_preserved": 3,
+    "reported": 1478028
+  },
+  "audit": {
+    "messages": 12,
+    "chunks": 370,
+    "exact": 12,
+    "unmatched": 0,
+    "unexpected_order": 0,
+    "additional_compactions": 0,
+    "tool_calls": 12,
+    "reported": 2955907
+  }
+}

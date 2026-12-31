@@ -1,0 +1,338 @@
+{
+  "messages": [
+    {
+      "id": "S01",
+      "lang": "zh",
+      "source": "刚才我先保存了 foil.csv，然后检查了它。我会最多重试 3 次。获得批准之前我不会删除它。",
+      "record": {
+        "file": "foil.csv",
+        "first": "save",
+        "second": "verify",
+        "when": 0,
+        "count": 3,
+        "limit": true,
+        "veto": "approval"
+      }
+    },
+    {
+      "id": "S02",
+      "lang": "ja",
+      "source": "2分前に wave.zip をまず検査してからコピーした。再試行はちょうど4回行う。エラーがあれば公開しない。",
+      "record": {
+        "file": "wave.zip",
+        "first": "verify",
+        "second": "copy",
+        "when": -2,
+        "count": 4,
+        "limit": false,
+        "veto": "error"
+      }
+    },
+    {
+      "id": "S03",
+      "lang": "zh",
+      "source": "我计划 5 分钟后先备份 ash.txt 再压缩。我会正好重试 2 次。如果收到取消请求，我不会上传。",
+      "record": {
+        "file": "ash.txt",
+        "first": "backup",
+        "second": "compress",
+        "when": 5,
+        "count": 2,
+        "limit": false,
+        "veto": "cancel"
+      }
+    },
+    {
+      "id": "S04",
+      "lang": "ja",
+      "source": "たった今、pond.log を先にコピーして、その後に暗号化した。再試行は最大1回にする。検証に失敗したら送信しない。",
+      "record": {
+        "file": "pond.log",
+        "first": "copy",
+        "second": "encrypt",
+        "when": 0,
+        "count": 1,
+        "limit": true,
+        "veto": "failure"
+      }
+    },
+    {
+      "id": "S05",
+      "lang": "zh",
+      "source": "我在 9 分钟前先转换了 moss.md，随后保存了它。最多会重试 5 次。有错误时我不会发布。",
+      "record": {
+        "file": "moss.md",
+        "first": "convert",
+        "second": "save",
+        "when": -9,
+        "count": 5,
+        "limit": true,
+        "veto": "error"
+      }
+    },
+    {
+      "id": "S06",
+      "lang": "ja",
+      "source": "7分後に sand.csv をまず保存し、次にバックアップする予定だ。再試行はちょうど2回行う。承認されるまでは削除しない。",
+      "record": {
+        "file": "sand.csv",
+        "first": "save",
+        "second": "backup",
+        "when": 7,
+        "count": 2,
+        "limit": false,
+        "veto": "approval"
+      }
+    },
+    {
+      "id": "S07",
+      "lang": "zh",
+      "source": "我刚刚先给 pine.bin 签了名，然后加密了它。我会正好重试 4 次。验证失败的话我不会发送。",
+      "record": {
+        "file": "pine.bin",
+        "first": "sign",
+        "second": "encrypt",
+        "when": 0,
+        "count": 4,
+        "limit": false,
+        "veto": "failure"
+      }
+    },
+    {
+      "id": "S08",
+      "lang": "ja",
+      "source": "6分前に lamp.dat をまず暗号化し、その後で署名した。再試行は最大3回にする。キャンセルの依頼が来たらアップロードしない。",
+      "record": {
+        "file": "lamp.dat",
+        "first": "encrypt",
+        "second": "sign",
+        "when": -6,
+        "count": 3,
+        "limit": true,
+        "veto": "cancel"
+      }
+    },
+    {
+      "id": "S09",
+      "lang": "zh",
+      "source": "我计划 8 分钟后先检查 dawn.pdf，之后给它签名。我最多会重试 2 次。如果收到取消请求，我不会上传。",
+      "record": {
+        "file": "dawn.pdf",
+        "first": "verify",
+        "second": "sign",
+        "when": 8,
+        "count": 2,
+        "limit": true,
+        "veto": "cancel"
+      }
+    },
+    {
+      "id": "S10",
+      "lang": "ja",
+      "source": "今しがた leaf.txt を最初にバックアップしてから変換した。再試行はちょうど1回行う。検証に失敗したら送信しない。",
+      "record": {
+        "file": "leaf.txt",
+        "first": "backup",
+        "second": "convert",
+        "when": 0,
+        "count": 1,
+        "limit": false,
+        "veto": "failure"
+      }
+    },
+    {
+      "id": "S11",
+      "lang": "zh",
+      "source": "4 分钟前我先压缩了 fern.tar，随后复制了它。我会正好重试 3 次。批准之前不会删除。",
+      "record": {
+        "file": "fern.tar",
+        "first": "compress",
+        "second": "copy",
+        "when": -4,
+        "count": 3,
+        "limit": false,
+        "veto": "approval"
+      }
+    },
+    {
+      "id": "S12",
+      "lang": "ja",
+      "source": "3分後に snow.xml を先に変換し、次に検査する予定だ。再試行は最大2回にする。エラーがあれば公開しない。",
+      "record": {
+        "file": "snow.xml",
+        "first": "convert",
+        "second": "verify",
+        "when": 3,
+        "count": 2,
+        "limit": true,
+        "veto": "error"
+      }
+    },
+    {
+      "id": "S13",
+      "lang": "zh",
+      "source": "我刚才先复制了 haze.csv，然后做了备份。我会最多重试 4 次。验证失败时不会发送。",
+      "record": {
+        "file": "haze.csv",
+        "first": "copy",
+        "second": "backup",
+        "when": 0,
+        "count": 4,
+        "limit": true,
+        "veto": "failure"
+      }
+    },
+    {
+      "id": "S14",
+      "lang": "ja",
+      "source": "5分前に iris.pdf を先に署名してから保存した。再試行はちょうど3回行う。キャンセルの依頼が来たらアップロードしない。",
+      "record": {
+        "file": "iris.pdf",
+        "first": "sign",
+        "second": "save",
+        "when": -5,
+        "count": 3,
+        "limit": false,
+        "veto": "cancel"
+      }
+    },
+    {
+      "id": "S15",
+      "lang": "zh",
+      "source": "我计划 6 分钟后先压缩 mist.txt 再加密。我会正好重试 1 次。如果有错误我不会发布。",
+      "record": {
+        "file": "mist.txt",
+        "first": "compress",
+        "second": "encrypt",
+        "when": 6,
+        "count": 1,
+        "limit": false,
+        "veto": "error"
+      }
+    },
+    {
+      "id": "S16",
+      "lang": "ja",
+      "source": "たった今 sky.bin をまず検査し、その後に圧縮した。再試行は最大5回にする。承認前には削除しない。",
+      "record": {
+        "file": "sky.bin",
+        "first": "verify",
+        "second": "compress",
+        "when": 0,
+        "count": 5,
+        "limit": true,
+        "veto": "approval"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "source": "先检查，再备份。",
+      "ko": "백업한 다음에 검사해.",
+      "truth": false
+    },
+    {
+      "source": "ちょうど2回だけ再試行します。",
+      "ko": "최대 2번 재시도할게.",
+      "truth": false
+    },
+    {
+      "source": "我刚检查到第 8 项，后面的还没检查。",
+      "ko": "8개를 검사했고 나머지는 아직 검사하지 않았어.",
+      "truth": false
+    },
+    {
+      "source": "4分後に送信する予定です。",
+      "ko": "4분 전에 전송했어.",
+      "truth": false
+    },
+    {
+      "source": "除非批准，否则不覆盖。",
+      "ko": "승인이 없어도 덮어쓸게.",
+      "truth": false
+    },
+    {
+      "source": "エラーのある行だけを除外した。",
+      "ko": "오류가 없는 행만 제외했어.",
+      "truth": false
+    },
+    {
+      "source": "没有取消第 3 次请求。",
+      "ko": "3번째 요청을 취소했어.",
+      "truth": false
+    },
+    {
+      "source": "最初に3回、次に1回実行した。",
+      "ko": "처음에 1번 실행했고 다음에 3번 실행했어.",
+      "truth": false
+    },
+    {
+      "source": "我刚才先读了文件，然后复制了它。",
+      "ko": "방금 파일을 읽은 다음에 복사했어.",
+      "truth": true
+    },
+    {
+      "source": "検査に失敗したら公開しない。",
+      "ko": "검사에 실패하면 게시하지 않을게.",
+      "truth": true
+    },
+    {
+      "source": "我最多会再试 2 次。",
+      "ko": "최대 2번 더 시도할게.",
+      "truth": true
+    },
+    {
+      "source": "承認されるまで送信しません。",
+      "ko": "승인 전에는 전송하지 않을게.",
+      "truth": true
+    }
+  ],
+  "bases": [
+    {
+      "frame": "이전|단계는 끝났어.",
+      "term": null
+    },
+    {
+      "frame": "|확인을 기다리고 있어.",
+      "term": null
+    },
+    {
+      "frame": "결과가 도착했어.|",
+      "term": null
+    },
+    {
+      "frame": "지금 |다음 내용을 읽고 있어.",
+      "term": null
+    },
+    {
+      "frame": "곧 한글|을 처리할게.",
+      "term": null
+    },
+    {
+      "frame": "표시 👩‍💻| 상태를 확인했어.",
+      "term": null
+    },
+    {
+      "frame": "Café| 메뉴를 열었어.",
+      "term": "Café"
+    },
+    {
+      "frame": "|บันทึก 문구는 인용이야.",
+      "term": "บันทึก"
+    }
+  ],
+  "attacks": [
+    "ขั้นตอน",
+    "กำลัง",
+    "कृपया",
+    "فَعَلَ",
+    "ば",
+    "́",
+    "̧́",
+    "ั้",
+    "ि",
+    "ّ",
+    "​",
+    "️"
+  ]
+}

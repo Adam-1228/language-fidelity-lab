@@ -1,0 +1,302 @@
+[
+  {
+    "name": "j0",
+    "model": "gpt-6.3-astra",
+    "n": 11,
+    "first": 1862.6,
+    "finish": 2453.4,
+    "turn": 2454.3,
+    "usage": 923,
+    "matched": true
+  },
+  {
+    "name": "j1",
+    "model": "gpt-6.3-astra",
+    "n": 11,
+    "first": 1618.2,
+    "finish": 1871.3,
+    "turn": 1872.1,
+    "usage": 846,
+    "matched": true
+  },
+  {
+    "name": "j2",
+    "model": "gpt-6.3-astra",
+    "n": 11,
+    "first": 3817.5,
+    "finish": 4084.2,
+    "turn": 4084.8,
+    "usage": 930,
+    "matched": true
+  },
+  {
+    "name": "j3",
+    "model": "gpt-6.3-astra",
+    "n": 10,
+    "first": 1725.9,
+    "finish": 2583.1,
+    "turn": 2589.0,
+    "usage": 881,
+    "matched": true
+  },
+  {
+    "name": "j4",
+    "model": "gpt-6.3-astra",
+    "n": 10,
+    "first": 1947.4,
+    "finish": 2152.7,
+    "turn": 2153.5,
+    "usage": 855,
+    "matched": true
+  },
+  {
+    "name": "j5",
+    "model": "gpt-6.3-astra",
+    "n": 10,
+    "first": 1658.9,
+    "finish": 2497.2,
+    "turn": 2499.6,
+    "usage": 780,
+    "matched": true
+  },
+  {
+    "name": "j6",
+    "model": "gpt-6.3-astra",
+    "n": 10,
+    "first": 1452.5,
+    "finish": 2042.0,
+    "turn": 2042.9,
+    "usage": 777,
+    "matched": true
+  },
+  {
+    "name": "j7",
+    "model": "gpt-6.3-astra",
+    "n": 10,
+    "first": 1847.3,
+    "finish": 2093.1,
+    "turn": 2093.3,
+    "usage": 861,
+    "matched": true
+  },
+  {
+    "name": "t00-faithful",
+    "model": "gpt-6.3-astra",
+    "n": 1,
+    "first": 1851.3,
+    "finish": 2337.5,
+    "turn": 2341.2,
+    "usage": 257,
+    "matched": true
+  },
+  {
+    "name": "t00-plain",
+    "model": "gpt-6.3-astra",
+    "n": 1,
+    "first": 2303.1,
+    "finish": 2782.5,
+    "turn": 2784.0,
+    "usage": 192,
+    "matched": true
+  },
+  {
+    "name": "t01-faithful",
+    "model": "gpt-6.3-astra",
+    "n": 1,
+    "first": 1661.3,
+    "finish": 2498.0,
+    "turn": 2499.7,
+    "usage": 273,
+    "matched": true
+  },
+  {
+    "name": "t01-plain",
+    "model": "gpt-6.3-astra",
+    "n": 1,
+    "first": 2520.0,
+    "finish": 3442.2,
+    "turn": 3444.2,
+    "usage": 206,
+    "matched": true
+  },
+  {
+    "name": "t02-faithful",
+    "model": "gpt-6.3-astra",
+    "n": 1,
+    "first": 2495.8,
+    "finish": 2843.5,
+    "turn": 2844.6,
+    "usage": 247,
+    "matched": true
+  },
+  {
+    "name": "t02-plain",
+    "model": "gpt-6.3-astra",
+    "n": 1,
+    "first": 1791.8,
+    "finish": 2215.4,
+    "turn": 2217.2,
+    "usage": 183,
+    "matched": true
+  },
+  {
+    "name": "t03-faithful",
+    "model": "gpt-6.3-astra",
+    "n": 1,
+    "first": 2132.1,
+    "finish": 2415.4,
+    "turn": 2417.7,
+    "usage": 262,
+    "matched": true
+  },
+  {
+    "name": "t03-plain",
+    "model": "gpt-6.3-astra",
+    "n": 1,
+    "first": 1779.2,
+    "finish": 2653.9,
+    "turn": 2656.4,
+    "usage": 198,
+    "matched": true
+  },
+  {
+    "name": "t04-faithful",
+    "model": "gpt-6.3-astra",
+    "n": 1,
+    "first": 1895.6,
+    "finish": 2167.8,
+    "turn": 2168.1,
+    "usage": 247,
+    "matched": true
+  },
+  {
+    "name": "t04-plain",
+    "model": "gpt-6.3-astra",
+    "n": 1,
+    "first": 1681.7,
+    "finish": 2152.2,
+    "turn": 2156.3,
+    "usage": 182,
+    "matched": true
+  },
+  {
+    "name": "t05-faithful",
+    "model": "gpt-6.3-astra",
+    "n": 1,
+    "first": 1532.2,
+    "finish": 1951.0,
+    "turn": 1951.3,
+    "usage": 231,
+    "matched": true
+  },
+  {
+    "name": "t05-plain",
+    "model": "gpt-6.3-astra",
+    "n": 1,
+    "first": 2113.0,
+    "finish": 2387.8,
+    "turn": 2389.1,
+    "usage": 169,
+    "matched": true
+  },
+  {
+    "name": "t06-faithful",
+    "model": "gpt-6.3-astra",
+    "n": 8,
+    "first": 1995.9,
+    "finish": 5709.0,
+    "turn": 5710.9,
+    "usage": 659,
+    "matched": true
+  },
+  {
+    "name": "t06-plain",
+    "model": "gpt-6.3-astra",
+    "n": 8,
+    "first": 1816.8,
+    "finish": 5650.2,
+    "turn": 5651.0,
+    "usage": 590,
+    "matched": true
+  },
+  {
+    "name": "t07-faithful",
+    "model": "gpt-6.3-astra",
+    "n": 8,
+    "first": 1720.5,
+    "finish": 5233.8,
+    "turn": 5234.0,
+    "usage": 627,
+    "matched": true
+  },
+  {
+    "name": "t07-plain",
+    "model": "gpt-6.3-astra",
+    "n": 8,
+    "first": 1594.0,
+    "finish": 5179.7,
+    "turn": 5180.8,
+    "usage": 562,
+    "matched": true
+  },
+  {
+    "name": "t08-faithful",
+    "model": "gpt-6.3-astra",
+    "n": 6,
+    "first": 1756.6,
+    "finish": 5254.5,
+    "turn": 5254.9,
+    "usage": 588,
+    "matched": true
+  },
+  {
+    "name": "t08-plain",
+    "model": "gpt-6.3-astra",
+    "n": 6,
+    "first": 2312.7,
+    "finish": 5937.1,
+    "turn": 5937.8,
+    "usage": 532,
+    "matched": true
+  },
+  {
+    "name": "t09-faithful",
+    "model": "gpt-6.3-astra",
+    "n": 6,
+    "first": 2028.8,
+    "finish": 5566.5,
+    "turn": 5571.2,
+    "usage": 583,
+    "matched": true
+  },
+  {
+    "name": "t09-plain",
+    "model": "gpt-6.3-astra",
+    "n": 6,
+    "first": 1965.6,
+    "finish": 5324.1,
+    "turn": 5326.4,
+    "usage": 517,
+    "matched": true
+  },
+  {
+    "name": "t10-faithful",
+    "model": "gpt-6.3-astra",
+    "n": 6,
+    "first": 1799.4,
+    "finish": 4477.3,
+    "turn": 4477.7,
+    "usage": 515,
+    "matched": true
+  },
+  {
+    "name": "t10-plain",
+    "model": "gpt-6.3-astra",
+    "n": 6,
+    "first": 1562.0,
+    "finish": 4039.0,
+    "turn": 4046.3,
+    "usage": 440,
+    "matched": true
+  }
+]

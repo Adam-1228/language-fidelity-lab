@@ -1,0 +1,5 @@
+# Phase 4F · Additional position sensitivity check
+
+This secondary test was designed after the main results. Keep all 16 Korean messages, the trusted filename and the same strict guard from 63cde12. Insert the letters OK with a combining acute accent before or after them at every Unicode code point boundary including the initial and terminal gaps. These are synthetic insertions, including an adversarial leading mark. The timestamp, numeric retry limit, punctuation, filename and other sentence regions can all be affected.
+
+Shift the bound filename start for insertions at or before its start. For intrusions inside the filename the host still supplies one complete literal. Check all increasing prefixes and flush. Count zero exposure plus exact final identity, field agreement from the fixed Korean recognizer, and mismatches that this recognizer would miss. Group positions by filename interior, immediately before an ASCII digit, and all other gaps. Retain every failing output for inspection. These related variants are a sensitivity analysis, with no extra independent messages or additional model judgments.

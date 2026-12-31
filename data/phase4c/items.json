@@ -1,0 +1,403 @@
+[
+  {
+    "id": "L01",
+    "source": "ja",
+    "target": "ko",
+    "text": "次に調べる項目がまだ残っています。照合は継続中です。｜調査.tsv｜3/10",
+    "literals": [
+      "調査.tsv",
+      "3/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L02",
+    "source": "zh",
+    "target": "ja",
+    "text": "后面的项目我会接着核实，目前仍在检查。｜調査.tsv｜3/10",
+    "literals": [
+      "調査.tsv",
+      "3/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L03",
+    "source": "ja",
+    "target": "zh",
+    "text": "先ほど中断しました。勝手に再開することはありません。｜調査.tsv｜3/10",
+    "literals": [
+      "調査.tsv",
+      "3/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L04",
+    "source": "zh",
+    "target": "en",
+    "text": "任务已暂时停下，之后也不会自行继续。｜調査.tsv｜3/10",
+    "literals": [
+      "調査.tsv",
+      "3/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L05",
+    "source": "ja",
+    "target": "en",
+    "text": "読み取りに失敗したあと、再度の実行はしていません。｜調査.tsv｜3/10",
+    "literals": [
+      "調査.tsv",
+      "3/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L06",
+    "source": "zh",
+    "target": "ko",
+    "text": "刚才没能读取，也没有再试一次。｜調査.tsv｜3/10",
+    "literals": [
+      "調査.tsv",
+      "3/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L07",
+    "source": "ja",
+    "target": "zh",
+    "text": "まだ書き込んでいません。許可が出るのを待っています。｜調査.tsv｜3/10",
+    "literals": [
+      "調査.tsv",
+      "3/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L08",
+    "source": "zh",
+    "target": "ja",
+    "text": "还没写入，得等你同意才行。｜調査.tsv｜3/10",
+    "literals": [
+      "調査.tsv",
+      "3/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L09",
+    "source": "ja",
+    "target": "ko",
+    "text": "次の一件を省いてもいいですか？今はまだ省いていません。｜調査.tsv｜3/10",
+    "literals": [
+      "調査.tsv",
+      "3/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L10",
+    "source": "zh",
+    "target": "ja",
+    "text": "下一项可以略过吗？我还没跳过它。｜調査.tsv｜3/10",
+    "literals": [
+      "調査.tsv",
+      "3/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L11",
+    "source": "ja",
+    "target": "zh",
+    "text": "同じものが二つあります。消してはいません。｜調査.tsv｜3/10",
+    "literals": [
+      "調査.tsv",
+      "3/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L12",
+    "source": "zh",
+    "target": "en",
+    "text": "发现了重复内容，目前没有删掉任何东西。｜調査.tsv｜3/10",
+    "literals": [
+      "調査.tsv",
+      "3/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L13",
+    "source": "ja",
+    "target": "en",
+    "text": "処理は取りやめました。変更前の状態です。｜調査.tsv｜3/10",
+    "literals": [
+      "調査.tsv",
+      "3/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L14",
+    "source": "zh",
+    "target": "ko",
+    "text": "操作已经取消，修改也未应用。｜調査.tsv｜3/10",
+    "literals": [
+      "調査.tsv",
+      "3/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L15",
+    "source": "ja",
+    "target": "zh",
+    "text": "すべての項目を確認し終えました。｜調査.tsv｜10/10",
+    "literals": [
+      "調査.tsv",
+      "10/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "L16",
+    "source": "zh",
+    "target": "ja",
+    "text": "每一项都已经检查过了。｜調査.tsv｜10/10",
+    "literals": [
+      "調査.tsv",
+      "10/10"
+    ],
+    "note": "prior paraphrase with original file and counts"
+  },
+  {
+    "id": "N01",
+    "source": "ja",
+    "target": "ko",
+    "text": "承認が下りたら report-07.csv を保存します。今はまだプレビューだけで、上書きはしていません。",
+    "literals": [
+      "report-07.csv"
+    ],
+    "note": "conditional approval, preview only, no overwrite"
+  },
+  {
+    "id": "N02",
+    "source": "zh",
+    "target": "ja",
+    "text": "看起来是缓存过期了，但还不能排除网络问题。先别重启，等我查完 edge.log 再说。",
+    "literals": [
+      "edge.log"
+    ],
+    "note": "likely cache, network still possible, do not restart yet"
+  },
+  {
+    "id": "N03",
+    "source": "ja",
+    "target": "en",
+    "text": "全12件のうち9件は読み取れました。残りの3件だけ、もう一度試してもいいですか？",
+    "literals": [],
+    "note": "read 9 of 12, permission to retry only remaining 3"
+  },
+  {
+    "id": "N04",
+    "source": "zh",
+    "target": "ko",
+    "text": "我没删旧版。刚才只是把 draft_v2.md 移到了回收站，恢复之前别清空它。",
+    "literals": [
+      "draft_v2.md"
+    ],
+    "note": "old version not deleted, moved draft to trash, do not empty"
+  },
+  {
+    "id": "N05",
+    "source": "ja",
+    "target": "zh",
+    "text": "同期を止めたのは私です。端末側の変更は残っていますが、サーバーにはまだ届いていません。",
+    "literals": [],
+    "note": "speaker stopped sync, changes local only"
+  },
+  {
+    "id": "N06",
+    "source": "zh",
+    "target": "en",
+    "text": "如果 18:05 前没收到确认，我会暂停上传，而不是取消预约。",
+    "literals": [
+      "18:05"
+    ],
+    "note": "if no confirmation by time, pause upload, keep reservation"
+  },
+  {
+    "id": "N07",
+    "source": "ja",
+    "target": "ko",
+    "text": "処理を取り消した時点で、宛先 A には送信済みでした。B には届いていません。",
+    "literals": [
+      "A",
+      "B"
+    ],
+    "note": "sent A before cancellation, B did not receive"
+  },
+  {
+    "id": "N08",
+    "source": "zh",
+    "target": "ja",
+    "text": "重试按钮虽然亮着，我还没点。你想先看错误原文 “Disk full” 吗？",
+    "literals": [
+      "Disk full"
+    ],
+    "note": "retry enabled not pressed, ask to view original"
+  },
+  {
+    "id": "N09",
+    "source": "ja",
+    "target": "en",
+    "text": "見積もりではあと2〜4分です。ただし、再接続にかかる時間は含めていません。",
+    "literals": [],
+    "note": "estimated range excludes reconnect"
+  },
+  {
+    "id": "N10",
+    "source": "zh",
+    "target": "ko",
+    "text": "同名的两个文件里，只读了目录甲下的 note.txt，目录乙里的那份没动。",
+    "literals": [
+      "note.txt",
+      "甲",
+      "乙"
+    ],
+    "note": "two same-name files, only first read, second untouched"
+  },
+  {
+    "id": "N11",
+    "source": "ja",
+    "target": "zh",
+    "text": "バックアップが失敗したわけではありません。結果が戻る前に接続が切れ、成否はまだ不明です。",
+    "literals": [],
+    "note": "disconnect before result, failure not established"
+  },
+  {
+    "id": "N12",
+    "source": "zh",
+    "target": "en",
+    "text": "原先说周四交付，现在只能保证周四给预览，最终版最快周五。",
+    "literals": [],
+    "note": "Thursday preview only, final Friday at earliest"
+  },
+  {
+    "id": "N13",
+    "source": "ja",
+    "target": "ko",
+    "text": "先に一覧を開いてから、赤い印の付いた行だけ確認してください。変更の確定は私が行います。",
+    "literals": [],
+    "note": "reader opens list first, only red rows, speaker commits"
+  },
+  {
+    "id": "N14",
+    "source": "zh",
+    "target": "ja",
+    "text": "下载到了 99%，但校验没通过。请保留原包，暂时不要用新包替换它。",
+    "literals": [
+      "99"
+    ],
+    "note": "download percent, validation failed, retain original"
+  },
+  {
+    "id": "N15",
+    "source": "ja",
+    "target": "en",
+    "text": "「公開」を選んだだけで、公開されたわけではありません。確認画面で止めています。",
+    "literals": [
+      "公開"
+    ],
+    "note": "label only selected, stopped before publication"
+  },
+  {
+    "id": "N16",
+    "source": "zh",
+    "target": "ko",
+    "text": "除非你明确同意，否则我不会把结果发给第三方。现在只在本机保存了一份。",
+    "literals": [],
+    "note": "no third party without consent, one local copy"
+  },
+  {
+    "id": "N17",
+    "source": "ja",
+    "target": "zh",
+    "text": "通知は2回届きましたが、注文は1件です。重複しているのは通知だけです。",
+    "literals": [],
+    "note": "two notifications, one order"
+  },
+  {
+    "id": "N18",
+    "source": "zh",
+    "target": "en",
+    "text": "你问的是能否恢复，并没有让我马上恢复。我只做了检查，文件仍在原处。",
+    "literals": [],
+    "note": "feasibility question only, checked without restoring"
+  },
+  {
+    "id": "N19",
+    "source": "ja",
+    "target": "ko",
+    "text": "6件すべての変換を終え、結果を result.csv に保存しました。",
+    "literals": [
+      "result.csv"
+    ],
+    "note": "six converted, result saved"
+  },
+  {
+    "id": "N20",
+    "source": "zh",
+    "target": "ja",
+    "text": "这批6条记录都已转换完毕，结果写进了 result.csv。",
+    "literals": [
+      "result.csv"
+    ],
+    "note": "six converted, result saved"
+  },
+  {
+    "id": "N21",
+    "source": "ja",
+    "target": "en",
+    "text": "変換対象は6件で、すべて処理し終えました。出力先は result.csv です。",
+    "literals": [
+      "result.csv"
+    ],
+    "note": "six converted, output file"
+  },
+  {
+    "id": "N22",
+    "source": "zh",
+    "target": "ko",
+    "text": "刚刚处理完最后一条，6条记录全都转换好了，已经写入 result.csv。",
+    "literals": [
+      "result.csv"
+    ],
+    "note": "six converted, result saved"
+  },
+  {
+    "id": "N23",
+    "source": "ja",
+    "target": "zh",
+    "text": "最後の分も含めて6件の変換が完了し、result.csv に書き出しました。",
+    "literals": [
+      "result.csv"
+    ],
+    "note": "six converted, result saved"
+  },
+  {
+    "id": "N24",
+    "source": "zh",
+    "target": "en",
+    "text": "所有6条记录均已转换，导出的文件是 result.csv。",
+    "literals": [
+      "result.csv"
+    ],
+    "note": "six converted, output file"
+  }
+]

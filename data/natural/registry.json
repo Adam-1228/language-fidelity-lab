@@ -1,0 +1,260 @@
+{
+  "version": 2,
+  "study": "natural",
+  "target": "ko",
+  "surface": "assistant_commentary",
+  "selection": "retrospective",
+  "windows": [
+    {
+      "id": "A",
+      "n": 230,
+      "stop": "second_restatement",
+      "prior": "phase1",
+      "uncertain": [
+        138,
+        190,
+        204
+      ],
+      "deliberate": []
+    },
+    {
+      "id": "B",
+      "n": 104,
+      "stop": "end_of_phase4c_task",
+      "prior": null,
+      "uncertain": [],
+      "deliberate": [
+        11,
+        81,
+        89
+      ]
+    }
+  ],
+  "subsets": [
+    {
+      "id": "B-4C",
+      "parent": "B",
+      "start": 96,
+      "end": 104
+    }
+  ],
+  "cases": [
+    {
+      "id": "NAT-001",
+      "scope": "natural",
+      "window": "A",
+      "index": 217,
+      "kind": "full_zh",
+      "seen": true,
+      "next": 218,
+      "followup": "restatement",
+      "gap_ms": 1370,
+      "precision_ms": 10,
+      "evidence": "phase1_review"
+    },
+    {
+      "id": "NAT-002",
+      "scope": "natural",
+      "window": "A",
+      "index": 229,
+      "kind": "full_zh",
+      "seen": true,
+      "next": 230,
+      "followup": "restatement",
+      "gap_ms": 1610,
+      "precision_ms": 10,
+      "evidence": "phase1_review"
+    },
+    {
+      "id": "NAT-003",
+      "scope": "natural",
+      "window": "B",
+      "index": 99,
+      "kind": "single_han",
+      "codepoint": "U+5355",
+      "seen": true,
+      "next": 100,
+      "followup": "acknowledgment_and_continuation",
+      "gap_ms": 2236,
+      "precision_ms": 1,
+      "evidence": "screenshot_and_log",
+      "prior_compactions": 2,
+      "prior_input_band": "128k_to_below_160k"
+    },
+    {
+      "id": "NAT-004",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "full_zh",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-005",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "full_zh",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-006",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "full_zh",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-007",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "full_zh",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-008",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "full_zh",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-009",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "full_zh",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-010",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "full_zh",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-011",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "full_zh",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-012",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "mixed_han",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-013",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "mixed_han",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-014",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "mixed_han",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-015",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "mixed_han",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-016",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "short_han",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-017",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "short_han",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-018",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "short_han",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    },
+    {
+      "id": "NAT-019",
+      "scope": "natural",
+      "window": "local_census",
+      "kind": "single_han",
+      "seen": null,
+      "followup": "acknowledgment_ko",
+      "evidence": "paired_log"
+    }
+  ],
+  "census": {
+    "files": 1607,
+    "archived": 301,
+    "compressed": 1489,
+    "empty_files": 1,
+    "main_files": 100,
+    "main_with_output": 94,
+    "subagent_files": 1449,
+    "guardian_files": 57,
+    "auxiliary_records": 10074,
+    "empty_main_records": 35,
+    "main_nonempty_at_scan": 34845,
+    "current_audit_excluded": 2,
+    "eligible_main_records": 34843,
+    "progress": 29590,
+    "final": 5253,
+    "additional_final_records": 451,
+    "index_after_snapshot": 4,
+    "progress_reviewed": 130,
+    "final_reviewed": 105,
+    "additional_reviewed": 1,
+    "reviewed": 236,
+    "prior_ids": [
+      "NAT-001",
+      "NAT-002",
+      "NAT-003"
+    ],
+    "new_cases": 16,
+    "index_matched_pairs": 16,
+    "next_log_under_3s": 13
+  }
+}

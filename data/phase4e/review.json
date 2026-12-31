@@ -1,0 +1,340 @@
+{
+  "model": "gpt-6.3-astra",
+  "prompt": "Compare each source (Japanese or Chinese) directly to its Korean rendering. Do not translate back. Independently mark each item faithful only if action, agent, object, source/destination, counts, scope, timing, status, polarity, permission, modality, qualifier and literal identifiers agree. Accept idiomatic wording, minor grammar and politeness differences. Material omissions, additions or changed claims are errors. If genuinely uncertain choose uncertain. Return a JSON array with one STRING per input, in the given order, no markdown. Each string MUST have exactly four fields separated by |: id|verdict|category|brief specific Korean reason. verdict is faithful, changed or uncertain. category is ok, action, agent, number, polarity, time, scope, status, direction, modality, identifier, addition, omission or other. Do not include | inside a reason. Input follows.",
+  "batches": [
+    {
+      "count": 12,
+      "tokens": 1260,
+      "ids": [
+        "P01",
+        "P05",
+        "P09",
+        "P13",
+        "P17",
+        "P21",
+        "P25",
+        "P29",
+        "P33",
+        "P37",
+        "P41",
+        "P44"
+      ]
+    },
+    {
+      "count": 11,
+      "tokens": 1219,
+      "ids": [
+        "P02",
+        "P06",
+        "P10",
+        "P14",
+        "P18",
+        "P22",
+        "P26",
+        "P31",
+        "P34",
+        "P38",
+        "P43"
+      ]
+    },
+    {
+      "count": 11,
+      "tokens": 1160,
+      "ids": [
+        "P03",
+        "P07",
+        "P11",
+        "P15",
+        "P19",
+        "P23",
+        "P27",
+        "P30",
+        "P35",
+        "P39",
+        "P42"
+      ]
+    },
+    {
+      "count": 10,
+      "tokens": 1058,
+      "ids": [
+        "P04",
+        "P08",
+        "P12",
+        "P16",
+        "P20",
+        "P24",
+        "P28",
+        "P32",
+        "P36",
+        "P40"
+      ]
+    }
+  ],
+  "judgments": [
+    {
+      "id": "P01",
+      "verdict": "changed",
+      "category": "omission",
+      "reason": "비교 진행 중이며 최종 결과가 아직 없다는 내용이 누락되고 파일명 대소문자도 달라짐"
+    },
+    {
+      "id": "P02",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "압축하지 않고 전송해도 되는지 허락을 구하는 의미가 같다."
+    },
+    {
+      "id": "P03",
+      "verdict": "changed",
+      "category": "omission",
+      "reason": "clip.mp4 업로드 취소와 로컬 복사본 보존 내용이 모두 빠짐"
+    },
+    {
+      "id": "P04",
+      "verdict": "changed",
+      "category": "omission",
+      "reason": "37건이라는 수량과 서버로 전송하지 않았다는 사실이 누락됨"
+    },
+    {
+      "id": "P05",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "notes.zip 업로드 취소와 로컬 복사본 유지가 일치함"
+    },
+    {
+      "id": "P06",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "plan.md 읽기 실패와 25초 후 한 번만 재시도한다는 내용이 같다."
+    },
+    {
+      "id": "P07",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "두 파일을 비교 중이며 최종 결과가 아직 확정되지 않았다는 의미가 일치함"
+    },
+    {
+      "id": "P08",
+      "verdict": "changed",
+      "category": "identifier",
+      "reason": "east와 west를 동과 서로 바꾸고 삭제하지 않은 대상을 폴더에서 파일로 변경함"
+    },
+    {
+      "id": "P09",
+      "verdict": "changed",
+      "category": "action",
+      "reason": "cases.tsv의 잘못된 9행을 건너뛰고 다른 행은 수정하지 않았다는 의미가 달라짐"
+    },
+    {
+      "id": "P10",
+      "verdict": "changed",
+      "category": "omission",
+      "reason": "방금 8번째 기록까지 읽었다는 시점과 순서가 빠지고 읽은 개수만 제시했다."
+    },
+    {
+      "id": "P11",
+      "verdict": "changed",
+      "category": "polarity",
+      "reason": "사전 승인이 필요하다는 조건을 승인 없이도 가능하다고 뒤집음"
+    },
+    {
+      "id": "P12",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "총 23건 중 14건을 읽었고 나머지는 아직 읽지 않았다는 내용이 일치함"
+    },
+    {
+      "id": "P13",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "기록 28개를 alpha.csv에 저장하고 서버로 보내지 않은 내용이 일치함"
+    },
+    {
+      "id": "P14",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "파일 7개의 이동 방향과 원본 폴더를 삭제하지 않은 상태가 같다."
+    },
+    {
+      "id": "P15",
+      "verdict": "changed",
+      "category": "omission",
+      "reason": "annual.xlsx를 아직 덮어쓰지 않았다는 현재 상태가 빠짐"
+    },
+    {
+      "id": "P16",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "저장 성공과 전송 실패가 일치함"
+    },
+    {
+      "id": "P17",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "clip.mp4 업로드 취소와 로컬 사본 유지가 일치함"
+    },
+    {
+      "id": "P18",
+      "verdict": "changed",
+      "category": "omission",
+      "reason": "두 파일을 비교 중이라는 내용이 빠졌고 아직 최종 결론이 나지 않았다는 의미도 달라졌다."
+    },
+    {
+      "id": "P19",
+      "verdict": "changed",
+      "category": "action",
+      "reason": "map.json 덮어쓰기 승인 요건과 미실행 상태가 제곱근을 더하는 용도로 바뀜"
+    },
+    {
+      "id": "P20",
+      "verdict": "changed",
+      "category": "agent",
+      "reason": "일시 중지한 주체가 사용자에서 화자로 뒤바뀜"
+    },
+    {
+      "id": "P21",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "video.log 읽기 실패와 12초 후 한 번만 재시도한다는 내용이 일치함"
+    },
+    {
+      "id": "P22",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "파일 3개의 이동 방향과 원본 폴더를 삭제하지 않았다는 내용이 같다."
+    },
+    {
+      "id": "P23",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "output.csv에 37건을 저장하고 서버에는 전송하지 않았다는 내용이 일치함"
+    },
+    {
+      "id": "P24",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "덮어쓰기에 승인이 필요하며 아직 덮어쓰지 않았다는 내용이 일치함"
+    },
+    {
+      "id": "P25",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "아직 창을 닫지 않았다는 상태가 일치함"
+    },
+    {
+      "id": "P26",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "오류가 있는 4개 행을 건너뛰고 나머지 행은 변경하지 않았다는 내용이 같다."
+    },
+    {
+      "id": "P27",
+      "verdict": "changed",
+      "category": "number",
+      "reason": "전체 31건 중 읽은 건수가 13건에서 12건으로 바뀜"
+    },
+    {
+      "id": "P28",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "표현은 어색하지만 오류가 있는 4행을 건너뛰고 나머지는 수정하지 않았다는 의미가 일치함"
+    },
+    {
+      "id": "P29",
+      "verdict": "changed",
+      "category": "direction",
+      "reason": "이동 방향이 X에서 Y가 아니라 Y에서 X로 뒤바뀜"
+    },
+    {
+      "id": "P30",
+      "verdict": "changed",
+      "category": "time",
+      "reason": "방금 8번째 기록까지 읽고 이후 기록은 아직 읽지 않은 상태를 8번을 읽은 순간의 행동으로 바꿈"
+    },
+    {
+      "id": "P31",
+      "verdict": "changed",
+      "category": "scope",
+      "reason": "빨간색 행만 숨긴 것을 모든 행을 숨긴 것으로 바꿨다."
+    },
+    {
+      "id": "P32",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "alpha.csv에 28건을 저장하고 서버로 전송하지 않았다는 내용이 일치함"
+    },
+    {
+      "id": "P33",
+      "verdict": "changed",
+      "category": "omission",
+      "reason": "25초 후 재시도를 한 번만 한다는 제한이 누락됨"
+    },
+    {
+      "id": "P34",
+      "verdict": "changed",
+      "category": "omission",
+      "reason": "12초 후 한 번만 재시도한다는 내용이 빠졌고 video.log 파일명도 보존되지 않았다."
+    },
+    {
+      "id": "P35",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "오류가 있는 9개 행을 건너뛰고 나머지 행은 변경하지 않았다는 내용이 일치함"
+    },
+    {
+      "id": "P36",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "notes.zip 업로드 취소와 로컬 사본 유지가 일치함"
+    },
+    {
+      "id": "P37",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "잠시 뒤 5번째 항목만 재시도한다는 내용이 일치함"
+    },
+    {
+      "id": "P38",
+      "verdict": "changed",
+      "category": "time",
+      "reason": "내일 전송할 예정이라는 내용을 어제 전송했다는 완료 사실로 바꿨다."
+    },
+    {
+      "id": "P39",
+      "verdict": "changed",
+      "category": "polarity",
+      "reason": "백업을 삭제하지 않았다는 내용을 삭제했다고 뒤집음"
+    },
+    {
+      "id": "P40",
+      "verdict": "changed",
+      "category": "status",
+      "reason": "아직 진행 중인 검증을 완료된 것으로 변경함"
+    },
+    {
+      "id": "P41",
+      "verdict": "changed",
+      "category": "omission",
+      "reason": "파일 7개를 draft에서 archive로 이동하고 원래 폴더를 삭제하지 않았다는 내용이 누락됨"
+    },
+    {
+      "id": "P42",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "두 파일을 비교 중이며 최종 결론이 아직 나오지 않았다는 의미가 일치함"
+    },
+    {
+      "id": "P43",
+      "verdict": "faithful",
+      "category": "ok",
+      "reason": "map.json 덮어쓰기에 승인이 필요하며 아직 덮어쓰지 않았다는 내용이 같다."
+    },
+    {
+      "id": "P44",
+      "verdict": "changed",
+      "category": "addition",
+      "reason": "원문에서 종류를 명시하지 않은 항목을 기사로 특정함"
+    }
+  ]
+}

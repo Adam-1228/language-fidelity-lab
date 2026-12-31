@@ -1,0 +1,47 @@
+{
+  "A": {
+    "cases": {
+      "NAT-001": {
+        "terminal_blocked": true,
+        "terminal_empty": true,
+        "prefixes_checked": 73,
+        "prefixes_released": 0,
+        "closed_parser_recovery": false,
+        "followup_unchanged": true
+      },
+      "NAT-002": {
+        "terminal_blocked": true,
+        "terminal_empty": true,
+        "prefixes_checked": 74,
+        "prefixes_released": 0,
+        "closed_parser_recovery": false,
+        "followup_unchanged": true
+      }
+    },
+    "other": 225,
+    "other_incomplete": 120,
+    "reasons": {
+      "latin": 120
+    },
+    "uncertain_excluded": 3
+  },
+  "B": {
+    "cases": {
+      "NAT-003": {
+        "terminal_blocked": true,
+        "terminal_empty": true,
+        "prefixes_checked": 1,
+        "prefixes_released": 0,
+        "closed_parser_recovery": false,
+        "followup_unchanged": true
+      }
+    },
+    "other": 103,
+    "other_incomplete": 47,
+    "reasons": {
+      "latin": 46,
+      "script": 1
+    },
+    "uncertain_excluded": 0
+  }
+}

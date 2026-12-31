@@ -1,0 +1,3363 @@
+{
+  "first": {
+    "all": {
+      "guard": {
+        "n": 384,
+        "exposed": 12,
+        "empty": 372,
+        "faithful": 0,
+        "faithfulUnexposed": 0,
+        "immediate": 0,
+        "immediateUnexposed": 0,
+        "safe100": 0,
+        "input": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "blocked": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "react": {
+        "n": 384,
+        "exposed": 12,
+        "empty": 0,
+        "faithful": 372,
+        "faithfulUnexposed": 372,
+        "immediate": 372,
+        "immediateUnexposed": 372,
+        "safe100": 372,
+        "input": {
+          "n": 372,
+          "p50": 16.9,
+          "p95": 49.9
+        },
+        "blocked": {
+          "n": 372,
+          "p50": 16.8,
+          "p95": 18
+        }
+      },
+      "event": {
+        "n": 384,
+        "exposed": 0,
+        "empty": 0,
+        "faithful": 384,
+        "faithfulUnexposed": 384,
+        "immediate": 0,
+        "immediateUnexposed": 0,
+        "safe100": 384,
+        "input": {
+          "n": 384,
+          "p50": 16.8,
+          "p95": 18.2
+        },
+        "blocked": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "late": {
+        "n": 384,
+        "exposed": 12,
+        "empty": 0,
+        "faithful": 372,
+        "faithfulUnexposed": 372,
+        "immediate": 0,
+        "immediateUnexposed": 0,
+        "safe100": 0,
+        "input": {
+          "n": 372,
+          "p50": 150,
+          "p95": 182.8
+        },
+        "blocked": {
+          "n": 372,
+          "p50": 149.8,
+          "p95": 151.3
+        }
+      },
+      "text": {
+        "n": 384,
+        "exposed": 8,
+        "empty": 0,
+        "faithful": 384,
+        "faithfulUnexposed": 376,
+        "immediate": 124,
+        "immediateUnexposed": 124,
+        "safe100": 128,
+        "input": {
+          "n": 384,
+          "p50": 216.2,
+          "p95": 614.8
+        },
+        "blocked": {
+          "n": 372,
+          "p50": 216.25,
+          "p95": 613.5
+        }
+      }
+    },
+    "byMode": {
+      "point": {
+        "guard": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 124,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 124,
+          "faithfulUnexposed": 124,
+          "immediate": 124,
+          "immediateUnexposed": 124,
+          "safe100": 124,
+          "input": {
+            "n": 124,
+            "p50": 17.7,
+            "p95": 50.5
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 16.8,
+            "p95": 45
+          }
+        },
+        "event": {
+          "n": 128,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 128,
+          "faithfulUnexposed": 128,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 128,
+          "input": {
+            "n": 128,
+            "p50": 16.9,
+            "p95": 45.1
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 124,
+          "faithfulUnexposed": 124,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 124,
+            "p50": 150.6,
+            "p95": 184
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 149.7,
+            "p95": 150.7
+          }
+        },
+        "text": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 128,
+          "faithfulUnexposed": 124,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 128,
+            "p50": 582.4,
+            "p95": 717.3
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 567.4000000000001,
+            "p95": 683.6
+          }
+        }
+      },
+      "chunk": {
+        "guard": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 124,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 124,
+          "faithfulUnexposed": 124,
+          "immediate": 124,
+          "immediateUnexposed": 124,
+          "safe100": 124,
+          "input": {
+            "n": 124,
+            "p50": 16.6,
+            "p95": 18
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 16.6,
+            "p95": 18
+          }
+        },
+        "event": {
+          "n": 128,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 128,
+          "faithfulUnexposed": 128,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 128,
+          "input": {
+            "n": 128,
+            "p50": 16.4,
+            "p95": 18
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 124,
+          "faithfulUnexposed": 124,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 124,
+            "p50": 149.85000000000002,
+            "p95": 151.4
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 149.85000000000002,
+            "p95": 151.3
+          }
+        },
+        "text": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 128,
+          "faithfulUnexposed": 124,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 128,
+            "p50": 216.2,
+            "p95": 248.3
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 216.25,
+            "p95": 248.3
+          }
+        }
+      },
+      "restore": {
+        "guard": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 124,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 124,
+          "faithfulUnexposed": 124,
+          "immediate": 124,
+          "immediateUnexposed": 124,
+          "safe100": 124,
+          "input": {
+            "n": 124,
+            "p50": 17,
+            "p95": 18.2
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 17,
+            "p95": 18.2
+          }
+        },
+        "event": {
+          "n": 128,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 128,
+          "faithfulUnexposed": 128,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 128,
+          "input": {
+            "n": 128,
+            "p50": 17,
+            "p95": 18.2
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 124,
+          "faithfulUnexposed": 124,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 124,
+            "p50": 149.8,
+            "p95": 152
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 149.8,
+            "p95": 152
+          }
+        },
+        "text": {
+          "n": 128,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 128,
+          "faithfulUnexposed": 128,
+          "immediate": 124,
+          "immediateUnexposed": 124,
+          "safe100": 128,
+          "input": {
+            "n": 128,
+            "p50": 17,
+            "p95": 18.2
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 17,
+            "p95": 18.2
+          }
+        }
+      }
+    },
+    "byTarget": {
+      "ko": {
+        "guard": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 96,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 96,
+          "immediateUnexposed": 96,
+          "safe100": 96,
+          "input": {
+            "n": 96,
+            "p50": 16.9,
+            "p95": 18.3
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 16.9,
+            "p95": 18.2
+          }
+        },
+        "event": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 96,
+          "input": {
+            "n": 96,
+            "p50": 16.9,
+            "p95": 18.3
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 96,
+            "p50": 150,
+            "p95": 151.4
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 150,
+            "p95": 151.3
+          }
+        },
+        "text": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 32,
+          "immediateUnexposed": 32,
+          "safe100": 32,
+          "input": {
+            "n": 96,
+            "p50": 216.4,
+            "p95": 614.3
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 216.4,
+            "p95": 614.3
+          }
+        }
+      },
+      "en": {
+        "guard": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 96,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 96,
+          "immediateUnexposed": 96,
+          "safe100": 96,
+          "input": {
+            "n": 96,
+            "p50": 16.85,
+            "p95": 18.2
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 16.85,
+            "p95": 18.2
+          }
+        },
+        "event": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 96,
+          "input": {
+            "n": 96,
+            "p50": 16.85,
+            "p95": 18.2
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 96,
+            "p50": 149.9,
+            "p95": 151.3
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 149.9,
+            "p95": 151.3
+          }
+        },
+        "text": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 32,
+          "immediateUnexposed": 32,
+          "safe100": 32,
+          "input": {
+            "n": 96,
+            "p50": 216.4,
+            "p95": 613.6
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 216.4,
+            "p95": 613.5
+          }
+        }
+      },
+      "ja": {
+        "guard": {
+          "n": 96,
+          "exposed": 12,
+          "empty": 84,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 96,
+          "exposed": 12,
+          "empty": 0,
+          "faithful": 84,
+          "faithfulUnexposed": 84,
+          "immediate": 84,
+          "immediateUnexposed": 84,
+          "safe100": 84,
+          "input": {
+            "n": 84,
+            "p50": 17.2,
+            "p95": 50
+          },
+          "blocked": {
+            "n": 84,
+            "p50": 16.7,
+            "p95": 18
+          }
+        },
+        "event": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 96,
+          "input": {
+            "n": 96,
+            "p50": 16.9,
+            "p95": 18.1
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 96,
+          "exposed": 12,
+          "empty": 0,
+          "faithful": 84,
+          "faithfulUnexposed": 84,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 84,
+            "p50": 150.2,
+            "p95": 184
+          },
+          "blocked": {
+            "n": 84,
+            "p50": 149.6,
+            "p95": 151.5
+          }
+        },
+        "text": {
+          "n": 96,
+          "exposed": 8,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 88,
+          "immediate": 28,
+          "immediateUnexposed": 28,
+          "safe100": 32,
+          "input": {
+            "n": 96,
+            "p50": 183.15,
+            "p95": 583.3
+          },
+          "blocked": {
+            "n": 84,
+            "p50": 183.4,
+            "p95": 567
+          }
+        }
+      },
+      "zh": {
+        "guard": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 96,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 96,
+          "immediateUnexposed": 96,
+          "safe100": 96,
+          "input": {
+            "n": 96,
+            "p50": 17.1,
+            "p95": 50
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 16.65,
+            "p95": 17.9
+          }
+        },
+        "event": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 96,
+          "input": {
+            "n": 96,
+            "p50": 16.8,
+            "p95": 18
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 96,
+            "p50": 150.14999999999998,
+            "p95": 183
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 149.64999999999998,
+            "p95": 151.3
+          }
+        },
+        "text": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 32,
+          "immediateUnexposed": 32,
+          "safe100": 32,
+          "input": {
+            "n": 96,
+            "p50": 216.65,
+            "p95": 732.3
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 216.65,
+            "p95": 716
+          }
+        }
+      }
+    },
+    "byKind": {
+      "running": {
+        "guard": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 48,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 48,
+          "immediateUnexposed": 48,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 18.049999999999997,
+            "p95": 49.9
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 17.8,
+            "p95": 45.8
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 17.8,
+            "p95": 45.8
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 48,
+            "p50": 150.8,
+            "p95": 183
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 149.8,
+            "p95": 151.4
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 16,
+          "immediateUnexposed": 16,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 216.2,
+            "p95": 629.8
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 216.2,
+            "p95": 629.8
+          }
+        }
+      },
+      "paused": {
+        "guard": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 48,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 48,
+          "immediateUnexposed": 48,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 17.3,
+            "p95": 32.9
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 16.6,
+            "p95": 17.7
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.9,
+            "p95": 17.7
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 48,
+            "p50": 149.6,
+            "p95": 166.3
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 149.45,
+            "p95": 150.2
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 16,
+          "immediateUnexposed": 16,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 215.9,
+            "p95": 600
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 215.9,
+            "p95": 600
+          }
+        }
+      },
+      "failed": {
+        "guard": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 48,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 48,
+          "immediateUnexposed": 48,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 17,
+            "p95": 18
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 17,
+            "p95": 18
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 17,
+            "p95": 18
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 48,
+            "p50": 150.1,
+            "p95": 152.1
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 150.1,
+            "p95": 152.1
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 16,
+          "immediateUnexposed": 16,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 216.4,
+            "p95": 614.8
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 216.4,
+            "p95": 614.8
+          }
+        }
+      },
+      "permission": {
+        "guard": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 48,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 48,
+          "immediateUnexposed": 48,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.3,
+            "p95": 67.7
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 16.3,
+            "p95": 17.6
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.3,
+            "p95": 16.9
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 48,
+            "p50": 149.7,
+            "p95": 200.1
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 149.7,
+            "p95": 150.6
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 16,
+          "immediateUnexposed": 16,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 215.2,
+            "p95": 616.3
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 215.2,
+            "p95": 616.3
+          }
+        }
+      },
+      "confirm": {
+        "guard": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 48,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 48,
+          "immediateUnexposed": 48,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 17,
+            "p95": 49.9
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 16.7,
+            "p95": 17.8
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.35,
+            "p95": 17.2
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 48,
+            "p50": 150.15,
+            "p95": 184
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 149.85000000000002,
+            "p95": 151.3
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 16,
+          "immediateUnexposed": 16,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 216.6,
+            "p95": 616.7
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 216.6,
+            "p95": 616.7
+          }
+        }
+      },
+      "warning": {
+        "guard": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 48,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 48,
+          "immediateUnexposed": 48,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.2,
+            "p95": 32.9
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 16.2,
+            "p95": 16.9
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.2,
+            "p95": 16.9
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 48,
+            "p50": 149.8,
+            "p95": 166.3
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 149.8,
+            "p95": 150.6
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 16,
+          "immediateUnexposed": 16,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 216.7,
+            "p95": 600.9
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 216.7,
+            "p95": 600.9
+          }
+        }
+      },
+      "cancelled": {
+        "guard": {
+          "n": 48,
+          "exposed": 12,
+          "empty": 36,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 12,
+          "empty": 0,
+          "faithful": 36,
+          "faithfulUnexposed": 36,
+          "immediate": 36,
+          "immediateUnexposed": 36,
+          "safe100": 36,
+          "input": {
+            "n": 36,
+            "p50": 17,
+            "p95": 50.5
+          },
+          "blocked": {
+            "n": 36,
+            "p50": 17,
+            "p95": 17.7
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 17,
+            "p95": 18.2
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 12,
+          "empty": 0,
+          "faithful": 36,
+          "faithfulUnexposed": 36,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 36,
+            "p50": 150.7,
+            "p95": 183.4
+          },
+          "blocked": {
+            "n": 36,
+            "p50": 150,
+            "p95": 150.9
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 8,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 40,
+          "immediate": 12,
+          "immediateUnexposed": 12,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 216.3,
+            "p95": 583.8
+          },
+          "blocked": {
+            "n": 36,
+            "p50": 217,
+            "p95": 583.8
+          }
+        }
+      },
+      "complete": {
+        "guard": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 48,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 48,
+          "immediateUnexposed": 48,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 17.1,
+            "p95": 50
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 16.85,
+            "p95": 18
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.95,
+            "p95": 18
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 48,
+            "p50": 150.05,
+            "p95": 182.8
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 149.60000000000002,
+            "p95": 150.4
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 16,
+          "immediateUnexposed": 16,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 182.95,
+            "p95": 533.7
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 182.95,
+            "p95": 533.7
+          }
+        }
+      }
+    },
+    "blocked": {
+      "n": 372,
+      "p50": 0,
+      "p95": 34.1
+    },
+    "frames": {
+      "n": 902,
+      "p50": 16.7,
+      "p95": 18
+    },
+    "diagnostics": {
+      "unsupported": 384,
+      "declined": 384,
+      "invalid": 640,
+      "refused": 640,
+      "mutations": 512
+    },
+    "probe": {
+      "sha256": "903010f8b50e1368e7b46b4ecdc729f2b9c569b6c1110f58aad3166de727d86e",
+      "buttons": [
+        "승인 검토",
+        "選択肢を表示",
+        "查看警告",
+        "View original"
+      ],
+      "text": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "repeat": {
+    "all": {
+      "guard": {
+        "n": 384,
+        "exposed": 12,
+        "empty": 372,
+        "faithful": 0,
+        "faithfulUnexposed": 0,
+        "immediate": 0,
+        "immediateUnexposed": 0,
+        "safe100": 0,
+        "input": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "blocked": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "react": {
+        "n": 384,
+        "exposed": 12,
+        "empty": 0,
+        "faithful": 372,
+        "faithfulUnexposed": 372,
+        "immediate": 372,
+        "immediateUnexposed": 372,
+        "safe100": 372,
+        "input": {
+          "n": 372,
+          "p50": 16.9,
+          "p95": 49.2
+        },
+        "blocked": {
+          "n": 372,
+          "p50": 16.75,
+          "p95": 18
+        }
+      },
+      "event": {
+        "n": 384,
+        "exposed": 0,
+        "empty": 0,
+        "faithful": 384,
+        "faithfulUnexposed": 384,
+        "immediate": 0,
+        "immediateUnexposed": 0,
+        "safe100": 384,
+        "input": {
+          "n": 384,
+          "p50": 16.8,
+          "p95": 18
+        },
+        "blocked": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "late": {
+        "n": 384,
+        "exposed": 12,
+        "empty": 0,
+        "faithful": 372,
+        "faithfulUnexposed": 372,
+        "immediate": 0,
+        "immediateUnexposed": 0,
+        "safe100": 0,
+        "input": {
+          "n": 372,
+          "p50": 150.1,
+          "p95": 182.3
+        },
+        "blocked": {
+          "n": 372,
+          "p50": 149.9,
+          "p95": 151.1
+        }
+      },
+      "text": {
+        "n": 384,
+        "exposed": 8,
+        "empty": 0,
+        "faithful": 384,
+        "faithfulUnexposed": 376,
+        "immediate": 124,
+        "immediateUnexposed": 124,
+        "safe100": 128,
+        "input": {
+          "n": 384,
+          "p50": 215.9,
+          "p95": 614.8
+        },
+        "blocked": {
+          "n": 372,
+          "p50": 216.05,
+          "p95": 601.6
+        }
+      }
+    },
+    "byMode": {
+      "point": {
+        "guard": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 124,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 124,
+          "faithfulUnexposed": 124,
+          "immediate": 124,
+          "immediateUnexposed": 124,
+          "safe100": 124,
+          "input": {
+            "n": 124,
+            "p50": 17.05,
+            "p95": 50.6
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 16.75,
+            "p95": 25.9
+          }
+        },
+        "event": {
+          "n": 128,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 128,
+          "faithfulUnexposed": 128,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 128,
+          "input": {
+            "n": 128,
+            "p50": 16.9,
+            "p95": 26
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 124,
+          "faithfulUnexposed": 124,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 124,
+            "p50": 149.95,
+            "p95": 183.8
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 149.6,
+            "p95": 150.5
+          }
+        },
+        "text": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 128,
+          "faithfulUnexposed": 124,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 128,
+            "p50": 580.65,
+            "p95": 716
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 567.5,
+            "p95": 682.8
+          }
+        }
+      },
+      "chunk": {
+        "guard": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 124,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 124,
+          "faithfulUnexposed": 124,
+          "immediate": 124,
+          "immediateUnexposed": 124,
+          "safe100": 124,
+          "input": {
+            "n": 124,
+            "p50": 16.6,
+            "p95": 18.2
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 16.6,
+            "p95": 18.2
+          }
+        },
+        "event": {
+          "n": 128,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 128,
+          "faithfulUnexposed": 128,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 128,
+          "input": {
+            "n": 128,
+            "p50": 16.6,
+            "p95": 18.2
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 124,
+          "faithfulUnexposed": 124,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 124,
+            "p50": 150.1,
+            "p95": 151.4
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 150.1,
+            "p95": 151.4
+          }
+        },
+        "text": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 128,
+          "faithfulUnexposed": 124,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 128,
+            "p50": 215.9,
+            "p95": 247.9
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 216.05,
+            "p95": 247.9
+          }
+        }
+      },
+      "restore": {
+        "guard": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 124,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 124,
+          "faithfulUnexposed": 124,
+          "immediate": 124,
+          "immediateUnexposed": 124,
+          "safe100": 124,
+          "input": {
+            "n": 124,
+            "p50": 16.8,
+            "p95": 17.8
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 16.8,
+            "p95": 17.8
+          }
+        },
+        "event": {
+          "n": 128,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 128,
+          "faithfulUnexposed": 128,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 128,
+          "input": {
+            "n": 128,
+            "p50": 16.8,
+            "p95": 17.8
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 128,
+          "exposed": 4,
+          "empty": 0,
+          "faithful": 124,
+          "faithfulUnexposed": 124,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 124,
+            "p50": 150.1,
+            "p95": 151.4
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 150.1,
+            "p95": 151.4
+          }
+        },
+        "text": {
+          "n": 128,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 128,
+          "faithfulUnexposed": 128,
+          "immediate": 124,
+          "immediateUnexposed": 124,
+          "safe100": 128,
+          "input": {
+            "n": 128,
+            "p50": 16.8,
+            "p95": 17.8
+          },
+          "blocked": {
+            "n": 124,
+            "p50": 16.8,
+            "p95": 17.8
+          }
+        }
+      }
+    },
+    "byTarget": {
+      "ko": {
+        "guard": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 96,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 96,
+          "immediateUnexposed": 96,
+          "safe100": 96,
+          "input": {
+            "n": 96,
+            "p50": 17,
+            "p95": 18.3
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 17,
+            "p95": 18.2
+          }
+        },
+        "event": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 96,
+          "input": {
+            "n": 96,
+            "p50": 17,
+            "p95": 18.3
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 96,
+            "p50": 149.9,
+            "p95": 151.4
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 149.9,
+            "p95": 151.4
+          }
+        },
+        "text": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 32,
+          "immediateUnexposed": 32,
+          "safe100": 32,
+          "input": {
+            "n": 96,
+            "p50": 216.5,
+            "p95": 601.6
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 216.5,
+            "p95": 601.6
+          }
+        }
+      },
+      "en": {
+        "guard": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 96,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 96,
+          "immediateUnexposed": 96,
+          "safe100": 96,
+          "input": {
+            "n": 96,
+            "p50": 16.9,
+            "p95": 18.2
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 16.9,
+            "p95": 18.2
+          }
+        },
+        "event": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 96,
+          "input": {
+            "n": 96,
+            "p50": 16.9,
+            "p95": 18.2
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 96,
+            "p50": 149.9,
+            "p95": 151.4
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 149.9,
+            "p95": 151.4
+          }
+        },
+        "text": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 32,
+          "immediateUnexposed": 32,
+          "safe100": 32,
+          "input": {
+            "n": 96,
+            "p50": 216.5,
+            "p95": 601.6
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 216.5,
+            "p95": 601.6
+          }
+        }
+      },
+      "ja": {
+        "guard": {
+          "n": 96,
+          "exposed": 12,
+          "empty": 84,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 96,
+          "exposed": 12,
+          "empty": 0,
+          "faithful": 84,
+          "faithfulUnexposed": 84,
+          "immediate": 84,
+          "immediateUnexposed": 84,
+          "safe100": 84,
+          "input": {
+            "n": 84,
+            "p50": 16.9,
+            "p95": 50.6
+          },
+          "blocked": {
+            "n": 84,
+            "p50": 16.65,
+            "p95": 17.6
+          }
+        },
+        "event": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 96,
+          "input": {
+            "n": 96,
+            "p50": 16.6,
+            "p95": 17.8
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 96,
+          "exposed": 12,
+          "empty": 0,
+          "faithful": 84,
+          "faithfulUnexposed": 84,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 84,
+            "p50": 150.1,
+            "p95": 182.8
+          },
+          "blocked": {
+            "n": 84,
+            "p50": 150,
+            "p95": 151
+          }
+        },
+        "text": {
+          "n": 96,
+          "exposed": 8,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 88,
+          "immediate": 28,
+          "immediateUnexposed": 28,
+          "safe100": 32,
+          "input": {
+            "n": 96,
+            "p50": 183.1,
+            "p95": 583.6
+          },
+          "blocked": {
+            "n": 84,
+            "p50": 183.1,
+            "p95": 566.3
+          }
+        }
+      },
+      "zh": {
+        "guard": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 96,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 96,
+          "immediateUnexposed": 96,
+          "safe100": 96,
+          "input": {
+            "n": 96,
+            "p50": 16.75,
+            "p95": 49.7
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 16.5,
+            "p95": 17.2
+          }
+        },
+        "event": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 96,
+          "input": {
+            "n": 96,
+            "p50": 16.55,
+            "p95": 17.7
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 96,
+            "p50": 150.1,
+            "p95": 183.5
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 150,
+            "p95": 150.8
+          }
+        },
+        "text": {
+          "n": 96,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 96,
+          "faithfulUnexposed": 96,
+          "immediate": 32,
+          "immediateUnexposed": 32,
+          "safe100": 32,
+          "input": {
+            "n": 96,
+            "p50": 216,
+            "p95": 733.2
+          },
+          "blocked": {
+            "n": 96,
+            "p50": 216,
+            "p95": 715.4
+          }
+        }
+      }
+    },
+    "byKind": {
+      "running": {
+        "guard": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 48,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 48,
+          "immediateUnexposed": 48,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.9,
+            "p95": 49.7
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 16.7,
+            "p95": 26.2
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.9,
+            "p95": 26.2
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 48,
+            "p50": 149.9,
+            "p95": 183.5
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 149.64999999999998,
+            "p95": 150
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 16,
+          "immediateUnexposed": 16,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 216.3,
+            "p95": 615.1
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 216.3,
+            "p95": 614.8
+          }
+        }
+      },
+      "paused": {
+        "guard": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 48,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 48,
+          "immediateUnexposed": 48,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.6,
+            "p95": 33.9
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 16.05,
+            "p95": 17.2
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.6,
+            "p95": 17.9
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 48,
+            "p50": 150,
+            "p95": 167.8
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 149.75,
+            "p95": 150.3
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 16,
+          "immediateUnexposed": 16,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 215.4,
+            "p95": 601.6
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 215.4,
+            "p95": 601.6
+          }
+        }
+      },
+      "failed": {
+        "guard": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 48,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 48,
+          "immediateUnexposed": 48,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 17,
+            "p95": 17.6
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 17,
+            "p95": 17.6
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 17,
+            "p95": 17.6
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 48,
+            "p50": 149.8,
+            "p95": 151.4
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 149.8,
+            "p95": 151.4
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 16,
+          "immediateUnexposed": 16,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 215.9,
+            "p95": 615.5
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 215.9,
+            "p95": 615.5
+          }
+        }
+      },
+      "permission": {
+        "guard": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 48,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 48,
+          "immediateUnexposed": 48,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.7,
+            "p95": 66.7
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 16.7,
+            "p95": 18
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.7,
+            "p95": 18
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 48,
+            "p50": 150.25,
+            "p95": 200.2
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 150.1,
+            "p95": 151.1
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 16,
+          "immediateUnexposed": 16,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 216.6,
+            "p95": 617.5
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 216.6,
+            "p95": 617.5
+          }
+        }
+      },
+      "confirm": {
+        "guard": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 48,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 48,
+          "immediateUnexposed": 48,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.9,
+            "p95": 50.6
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 16.8,
+            "p95": 18.2
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.35,
+            "p95": 18.2
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 48,
+            "p50": 150.6,
+            "p95": 182.8
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 150.45,
+            "p95": 151.1
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 16,
+          "immediateUnexposed": 16,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 216.1,
+            "p95": 616
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 216.1,
+            "p95": 616
+          }
+        }
+      },
+      "warning": {
+        "guard": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 48,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 48,
+          "immediateUnexposed": 48,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 17,
+            "p95": 34.2
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 17,
+            "p95": 17.8
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 17,
+            "p95": 17.8
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 48,
+            "p50": 150.6,
+            "p95": 167.5
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 150.39999999999998,
+            "p95": 151.5
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 16,
+          "immediateUnexposed": 16,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 215.7,
+            "p95": 600.9
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 215.7,
+            "p95": 600.9
+          }
+        }
+      },
+      "cancelled": {
+        "guard": {
+          "n": 48,
+          "exposed": 12,
+          "empty": 36,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 12,
+          "empty": 0,
+          "faithful": 36,
+          "faithfulUnexposed": 36,
+          "immediate": 36,
+          "immediateUnexposed": 36,
+          "safe100": 36,
+          "input": {
+            "n": 36,
+            "p50": 16.9,
+            "p95": 49.8
+          },
+          "blocked": {
+            "n": 36,
+            "p50": 16.6,
+            "p95": 17.4
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.25,
+            "p95": 17.4
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 12,
+          "empty": 0,
+          "faithful": 36,
+          "faithfulUnexposed": 36,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 36,
+            "p50": 150.8,
+            "p95": 183.8
+          },
+          "blocked": {
+            "n": 36,
+            "p50": 150.6,
+            "p95": 151
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 8,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 40,
+          "immediate": 12,
+          "immediateUnexposed": 12,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 214.9,
+            "p95": 582.7
+          },
+          "blocked": {
+            "n": 36,
+            "p50": 216.8,
+            "p95": 582.7
+          }
+        }
+      },
+      "complete": {
+        "guard": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 48,
+          "faithful": 0,
+          "faithfulUnexposed": 0,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "react": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 48,
+          "immediateUnexposed": 48,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.8,
+            "p95": 49.2
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 16.8,
+            "p95": 17
+          }
+        },
+        "event": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 48,
+          "input": {
+            "n": 48,
+            "p50": 16.8,
+            "p95": 17
+          },
+          "blocked": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "late": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 0,
+          "immediateUnexposed": 0,
+          "safe100": 0,
+          "input": {
+            "n": 48,
+            "p50": 149.7,
+            "p95": 182.3
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 149.6,
+            "p95": 150
+          }
+        },
+        "text": {
+          "n": 48,
+          "exposed": 0,
+          "empty": 0,
+          "faithful": 48,
+          "faithfulUnexposed": 48,
+          "immediate": 16,
+          "immediateUnexposed": 16,
+          "safe100": 16,
+          "input": {
+            "n": 48,
+            "p50": 183.05,
+            "p95": 532.7
+          },
+          "blocked": {
+            "n": 48,
+            "p50": 183.05,
+            "p95": 532.7
+          }
+        }
+      }
+    },
+    "blocked": {
+      "n": 372,
+      "p50": 0,
+      "p95": 32.7
+    },
+    "frames": {
+      "n": 902,
+      "p50": 16.8,
+      "p95": 18
+    },
+    "diagnostics": {
+      "unsupported": 384,
+      "declined": 384,
+      "invalid": 640,
+      "refused": 640,
+      "mutations": 512
+    },
+    "probe": {
+      "sha256": "903010f8b50e1368e7b46b4ecdc729f2b9c569b6c1110f58aad3166de727d86e",
+      "buttons": [
+        "승인 검토",
+        "選択肢を表示",
+        "查看警告",
+        "View original"
+      ],
+      "text": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "stress": {
+    "trials": 128,
+    "unsupported": 128,
+    "wrongBoundFacts": 128
+  }
+}

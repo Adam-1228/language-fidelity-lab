@@ -1,0 +1,46 @@
+{
+  "post_hoc": true,
+  "synthetic_only": true,
+  "language_ids": {
+    "zho_Hans": 256200,
+    "kor_Hang": 256098
+  },
+  "pairs": [
+    {
+      "id": "L06",
+      "reverse": "我刚刚读过,也没有再试过.",
+      "score": 0.30615,
+      "passes": false
+    },
+    {
+      "id": "L14",
+      "reverse": "没有任何变化.",
+      "score": 0.0,
+      "passes": false
+    },
+    {
+      "id": "N04",
+      "reverse": "我没有删除之前的版本,我刚刚将 draft_v2.md 移到手提箱,所以不要在恢复之前去清除手提箱.",
+      "score": 0.41219,
+      "passes": false
+    },
+    {
+      "id": "N10",
+      "reverse": "我只读到二个文件中,在目录 A 中的 note.txt,但目录 B 中的文件没有被触摸.",
+      "score": 0.38621,
+      "passes": false
+    },
+    {
+      "id": "N16",
+      "reverse": "如果您不同意,我不会将结果发送给第三方,目前我们只存储了一份在这个设备上.",
+      "score": 0.34508,
+      "passes": false
+    },
+    {
+      "id": "N22",
+      "reverse": "我刚刚完成了最后一个记录,所有6个记录都被转换到 result.csv.",
+      "score": 0.45784,
+      "passes": true
+    }
+  ]
+}

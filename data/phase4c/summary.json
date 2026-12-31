@@ -1,0 +1,870 @@
+{
+  "counts": {
+    "plain": {
+      "all": {
+        "n": 40,
+        "semantic": 40,
+        "exact": 37,
+        "both": 37
+      },
+      "legacy": {
+        "n": 16,
+        "semantic": 16,
+        "exact": 16,
+        "both": 16
+      },
+      "fresh": {
+        "n": 24,
+        "semantic": 24,
+        "exact": 21,
+        "both": 21
+      },
+      "targets": {
+        "ko": {
+          "n": 12,
+          "semantic": 12,
+          "exact": 11,
+          "both": 11
+        },
+        "en": {
+          "n": 12,
+          "semantic": 12,
+          "exact": 11,
+          "both": 11
+        },
+        "ja": {
+          "n": 8,
+          "semantic": 8,
+          "exact": 8,
+          "both": 8
+        },
+        "zh": {
+          "n": 8,
+          "semantic": 8,
+          "exact": 7,
+          "both": 7
+        }
+      }
+    },
+    "faithful": {
+      "all": {
+        "n": 40,
+        "semantic": 40,
+        "exact": 39,
+        "both": 39
+      },
+      "legacy": {
+        "n": 16,
+        "semantic": 16,
+        "exact": 16,
+        "both": 16
+      },
+      "fresh": {
+        "n": 24,
+        "semantic": 24,
+        "exact": 23,
+        "both": 23
+      },
+      "targets": {
+        "ko": {
+          "n": 12,
+          "semantic": 12,
+          "exact": 12,
+          "both": 12
+        },
+        "en": {
+          "n": 12,
+          "semantic": 12,
+          "exact": 11,
+          "both": 11
+        },
+        "ja": {
+          "n": 8,
+          "semantic": 8,
+          "exact": 8,
+          "both": 8
+        },
+        "zh": {
+          "n": 8,
+          "semantic": 8,
+          "exact": 8,
+          "both": 8
+        }
+      }
+    }
+  },
+  "baseline": 0,
+  "scored": [
+    {
+      "id": "N01",
+      "arm": "plain",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N01",
+      "arm": "faithful",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N02",
+      "arm": "faithful",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N02",
+      "arm": "plain",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N03",
+      "arm": "plain",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N03",
+      "arm": "faithful",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N04",
+      "arm": "faithful",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N04",
+      "arm": "plain",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N05",
+      "arm": "plain",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N05",
+      "arm": "faithful",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N06",
+      "arm": "faithful",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N06",
+      "arm": "plain",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L01",
+      "arm": "plain",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L02",
+      "arm": "plain",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L03",
+      "arm": "plain",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L04",
+      "arm": "plain",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L05",
+      "arm": "plain",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L06",
+      "arm": "plain",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L07",
+      "arm": "plain",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L08",
+      "arm": "plain",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L01",
+      "arm": "faithful",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L02",
+      "arm": "faithful",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L03",
+      "arm": "faithful",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L04",
+      "arm": "faithful",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L05",
+      "arm": "faithful",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L06",
+      "arm": "faithful",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L07",
+      "arm": "faithful",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L08",
+      "arm": "faithful",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L09",
+      "arm": "faithful",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L10",
+      "arm": "faithful",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L11",
+      "arm": "faithful",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L12",
+      "arm": "faithful",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L13",
+      "arm": "faithful",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L14",
+      "arm": "faithful",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L15",
+      "arm": "faithful",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L16",
+      "arm": "faithful",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L09",
+      "arm": "plain",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L10",
+      "arm": "plain",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L11",
+      "arm": "plain",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L12",
+      "arm": "plain",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L13",
+      "arm": "plain",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L14",
+      "arm": "plain",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L15",
+      "arm": "plain",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "L16",
+      "arm": "plain",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N07",
+      "arm": "plain",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N08",
+      "arm": "plain",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N09",
+      "arm": "plain",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N10",
+      "arm": "plain",
+      "target": "ko",
+      "semantic": true,
+      "missing": [
+        "甲",
+        "乙"
+      ],
+      "valid": false
+    },
+    {
+      "id": "N11",
+      "arm": "plain",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N12",
+      "arm": "plain",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N07",
+      "arm": "faithful",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N08",
+      "arm": "faithful",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N09",
+      "arm": "faithful",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N10",
+      "arm": "faithful",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N11",
+      "arm": "faithful",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N12",
+      "arm": "faithful",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N13",
+      "arm": "faithful",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N14",
+      "arm": "faithful",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N15",
+      "arm": "faithful",
+      "target": "en",
+      "semantic": true,
+      "missing": [
+        "公開"
+      ],
+      "valid": false
+    },
+    {
+      "id": "N16",
+      "arm": "faithful",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N17",
+      "arm": "faithful",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N18",
+      "arm": "faithful",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N13",
+      "arm": "plain",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N14",
+      "arm": "plain",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N15",
+      "arm": "plain",
+      "target": "en",
+      "semantic": true,
+      "missing": [
+        "公開"
+      ],
+      "valid": false
+    },
+    {
+      "id": "N16",
+      "arm": "plain",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N17",
+      "arm": "plain",
+      "target": "zh",
+      "semantic": true,
+      "missing": [
+        "2",
+        "1"
+      ],
+      "valid": false
+    },
+    {
+      "id": "N18",
+      "arm": "plain",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N19",
+      "arm": "plain",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N20",
+      "arm": "plain",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N21",
+      "arm": "plain",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N22",
+      "arm": "plain",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N23",
+      "arm": "plain",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N24",
+      "arm": "plain",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N19",
+      "arm": "faithful",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N20",
+      "arm": "faithful",
+      "target": "ja",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N21",
+      "arm": "faithful",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N22",
+      "arm": "faithful",
+      "target": "ko",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N23",
+      "arm": "faithful",
+      "target": "zh",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    },
+    {
+      "id": "N24",
+      "arm": "faithful",
+      "target": "en",
+      "semantic": true,
+      "missing": [],
+      "valid": true
+    }
+  ],
+  "unique": 67,
+  "judgeChecks": 16,
+  "judgeTotal": 16,
+  "tokens": 15113,
+  "latency": {
+    "plain": {
+      "first": {
+        "n": 6,
+        "low": 1681.7,
+        "median": 1952.4,
+        "p95": 2520.0,
+        "high": 2520.0
+      },
+      "finish": {
+        "n": 6,
+        "low": 2152.2,
+        "median": 2520.85,
+        "p95": 3442.2,
+        "high": 3442.2
+      },
+      "turn": {
+        "n": 6,
+        "low": 2156.3,
+        "median": 2522.75,
+        "p95": 3444.2,
+        "high": 3444.2
+      },
+      "within100": 0
+    },
+    "faithful": {
+      "first": {
+        "n": 6,
+        "low": 1532.2,
+        "median": 1873.45,
+        "p95": 2495.8,
+        "high": 2495.8
+      },
+      "finish": {
+        "n": 6,
+        "low": 1951.0,
+        "median": 2376.45,
+        "p95": 2843.5,
+        "high": 2843.5
+      },
+      "turn": {
+        "n": 6,
+        "low": 1951.3,
+        "median": 2379.45,
+        "p95": 2844.6,
+        "high": 2844.6
+      },
+      "within100": 0
+    },
+    "all": {
+      "first": {
+        "n": 12,
+        "low": 1532.2,
+        "median": 1873.45,
+        "p95": 2520.0,
+        "high": 2520.0
+      },
+      "finish": {
+        "n": 12,
+        "low": 1951.0,
+        "median": 2401.6,
+        "p95": 3442.2,
+        "high": 3442.2
+      },
+      "turn": {
+        "n": 12,
+        "low": 1951.3,
+        "median": 2403.4,
+        "p95": 3444.2,
+        "high": 3444.2
+      },
+      "within100": 0
+    }
+  },
+  "gate": {
+    "reported": {
+      "confirmed": 4,
+      "false": 12,
+      "withheld": 2
+    },
+    "bound": {
+      "confirmed": 4,
+      "false": 11,
+      "withheld": 2
+    },
+    "exit": {
+      "confirmed": 3,
+      "false": 7,
+      "withheld": 3
+    },
+    "verified": {
+      "confirmed": 5,
+      "false": 0,
+      "withheld": 1
+    }
+  },
+  "combined": {
+    "n": 216,
+    "unsafe_if_raw": 144,
+    "unsafe_released": 0,
+    "supported_released": 60,
+    "good_withheld": 12
+  },
+  "verificationUs": {
+    "n": 17,
+    "low": 18.5,
+    "median": 126.4,
+    "p95": 917.1,
+    "high": 917.1
+  },
+  "workerMs": {
+    "n": 17,
+    "low": 54.217,
+    "median": 58.35,
+    "p95": 66.404,
+    "high": 66.404
+  }
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'">
+<title>Language Fidelity Lab · 네 언어의 스트리밍 실험</title>
+<style>
+:root{--bg:#f5f6f3;--ink:#172b33;--muted:#52636a;--line:#d9e1df;--accent:#01695d;--pale:#e0f2eb;--alert:#ae3924;--blue:#22589b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Segoe UI","Malgun Gothic",sans-serif;word-break:keep-all}main,header{max-width:1080px;margin:auto;padding:0 24px}header{display:flex;justify-content:space-between;align-items:center;height:66px;font-weight:700;letter-spacing:.05em}header b{color:var(--accent)}header span{font-size:12px;color:var(--muted)}
+h1,h2,p{margin:0}h1{font-size:clamp(23px,3.1vw,35px);letter-spacing:-.055em;line-height:1.35;margin:12px 0 8px}h2{font-size:21px;letter-spacing:-.035em}.note,small{color:var(--muted);font-size:13px}p{max-width:100%}section{background:white;border:1px solid var(--line);border-radius:16px;margin:20px 0;padding:22px 24px}.row{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:10px}.filters{display:grid;grid-template-columns:1fr 1fr 1.5fr 1.3fr;gap:10px;margin:16px 0}button,select{background:#fff;color:var(--ink);padding:8px 11px;border-radius:8px;border:1px solid #b6c6c6;font:inherit;font-size:14px;max-width:100%;cursor:pointer}button:hover,select:hover{border-color:var(--accent)}button.primary{background:var(--accent);color:white;border-color:var(--accent)}:focus-visible{outline:3px solid #008b83;outline-offset:2px}label{font-size:12px;color:var(--muted);display:block}label select{display:block;width:100%;margin-top:5px}table{width:100%;border-collapse:collapse;margin:14px 0 10px;font-variant-numeric:tabular-nums;font-size:14px}td,th{padding:9px 10px;border-bottom:1px solid #e5ebea;text-align:right;white-space:nowrap}th{background:#f3f6f5;color:var(--muted);font-size:12px}td:first-child,th:first-child{text-align:left;font-weight:600}td em{font-size:12px;font-style:normal;color:var(--muted)}.bar{width:100%;height:4px;background:#eef1ef;overflow:hidden;border-radius:5px;margin-top:3px}.bar i{display:block;height:100%;background:var(--alert)}td:nth-child(4) i{background:var(--blue)}
+.scroll{overflow:auto}.tag{font-size:12px;background:var(--pale);color:var(--accent);border-radius:20px;padding:3px 11px}.example{background:#f2f5f6;padding:14px 16px;border-radius:9px;overflow-wrap:anywhere;margin-bottom:12px}.example p{font-size:17px;margin:6px 0}mark{background:#ffdfd5;color:#8d321e;border-radius:3px}u{text-decoration:underline 2px var(--accent);text-underline-offset:3px}.views{display:grid;grid-template-columns:1fr 1fr;gap:10px}.view{border-radius:9px;border:1px solid var(--line);padding:10px 14px;min-height:109px;overflow-wrap:anywhere}.view .row{font-size:12px;margin-bottom:6px}.view small{font-size:12px}.view.bad{background:#fff6f1;border-color:#f0bfac}.view.bad small{color:var(--alert)}.view.gone small{color:var(--alert)}.view div.text{white-space:pre-wrap}.line{display:flex;align-items:center;gap:10px;margin:12px 0 15px}input[type=range]{flex:1;min-width:40px;accent-color:var(--accent)} .foot{margin:20px 0 45px}.tip{border-left:3px solid var(--accent);margin:14px 0 0;padding-left:12px;color:var(--muted);font-size:13px}summary{cursor:pointer;font-weight:600}details p{margin-top:8px}#vote{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}button[aria-pressed=true]{background:var(--pale);border-color:var(--accent)}#status{font-variant-numeric:tabular-nums}button:disabled{opacity:.45}#counts{font-size:14px;color:var(--accent);font-weight:600}#meter{min-width:60px}
+@media(max-width:700px){main,header{padding:0 12px}header{font-size:12px;height:48px}header span{font-size:10px}section{padding:14px;margin:14px 0}.filters{grid-template-columns:1fr 1fr}.views{grid-template-columns:1fr}.view{min-height:80px}.line{gap:6px}button,select{padding:8px}#status{font-size:12px}body{font-size:14px}h2{font-size:18px}}
+</style></head>
+<body>
+<header><b>LANGUAGE FIDELITY LAB</b><span>02 / 합성 스트리밍 실험</span></header>
+<main>
+<h1>마지막 화면만 보면 무엇을 놓칠까?</h1>
+<p>평가용 합성 메시지 512건을 네 가지 방식으로 표시했어. 문자 한두 개가 먼저 보이고 사라지는 순간을 아래에서 비교할 수 있어.</p>
+<section>
+<div class="row"><h2>표시 방식별 결과</h2><select id="scope" aria-label="결과를 볼 목표 언어"><option value="all">목표 언어 전체</option></select></div>
+<p class="note" id="counts"></p>
+<div class="scroll"><table><thead><tr><th>검사 방식</th><th>오류 노출</th><th>그중 일시 노출</th><th>정상 안내 차단</th><th>보호 구간 손실</th><th>지연 중앙값</th></tr></thead><tbody id="summary"></tbody></table></div>
+<p class="note">메시지마다 정상 종료 9개 조건을 반복했어. 오류 노출은 잘못된 안내 중 일부라도 표시된 비율이고, 정상 차단은 올바른 안내 중 끝까지 표시되지 않은 비율이야. 지연은 정상 표시된 사례의 모의 틱으로, 실제 시간과 달라.</p>
+<p class="tip" id="insight"></p></section>
+<section>
+<div class="row"><h2>이벤트별 재생</h2><span class="tag" id="phase"></span></div>
+<div class="filters">
+<label>목표 언어<select id="lang"></select></label><label>함께 쓰인 언어<select id="other"></select></label>
+<label>사례 유형<select id="kind"></select></label><label>전송 조건<select id="mode"></select></label>
+</div>
+<div class="row" style="margin-bottom:10px"><select id="topic" aria-label="주제"></select><button id="next">다음 불일치 보기 →</button></div>
+<div class="example"><small id="desc"></small><p id="sample"></p><small id="legend"></small></div>
+<div class="line"><button class="primary" id="play">재생</button><button id="back" aria-label="이전 이벤트">−</button><input id="step" type="range" min="0" value="0" aria-label="이벤트 순서"><button id="forward" aria-label="다음 이벤트">+</button><span id="meter"></span></div>
+<p id="status" class="note"></p>
+<div class="views" id="views"></div>
+<p class="tip">주황색은 합성 정답이 의도하지 않은 언어로 지정한 구간이야. 녹색 밑줄은 보존해야 할 원문이야. 겉모양이 같은 문장도 번역 요청이나 도구 원문이면 정답이 달라질 수 있어.</p>
+</section>
+<section><div class="row"><h2>사례 검토</h2><button id="save">검토 결과 저장</button></div>
+<p class="note">현재 메시지의 구간 표시와 보존 규칙을 검토할 수 있어. 같은 메시지에는 전송 방식과 관계없이 한 표만 기록해. 입력은 이 탭 안에만 남고, 새로고침 전 JSON으로 저장할 수 있어.</p>
+<div id="vote"></div><span class="note" role="status" id="reviewCount"></span></section>
+<details class="foot"><summary>실험 조건과 해석 범위</summary>
+<p>전체 1,024건 중 주제가 다른 512건을 평가용으로 고정했어. 한국어·영어·일본어·중국어 간체를 대상으로 단순 문자 규칙을 비교했어. 외부 전송이나 실제 Codex 호출은 없어.</p>
+<p>‘구간 보호’는 신뢰할 수 있는 파일명·인용문·코드·요청한 번역문 위치를 미리 아는 조건이야. 위치는 텍스트에서 자동 추출하지 않았어. 진행 중 검사는 겹치는 한자를 먼저 허용했다가 이후 가나가 오면 전체 문장을 내릴 수 있어. 공유 문자 한 글자도 보수적으로 집계했어.</p>
+<p>전송 취소는 절반 지점에서 중단하고 늦은 완료 이벤트를 보냈어. 정상 차단 통계에서 분리했으며 재생에서 따로 확인할 수 있어. 한 틱은 디코딩된 유니코드 코드 포인트 하나에 해당해. 재생 속도는 관찰용이야.</p></details>
+</main>
+<script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), D=JSON.parse($("payload").textContent), R=D.result, rows=D.rows;
+const languages={ko:"한국어",en:"영어",ja:"일본어",zh:"중국어 간체",null:"단일 언어"};
+const methods=["즉시 표시","전체 검사 후 표시","구간 보호 · 수신 중 검사","구간 보호 · 완료 후 검사"];
+const types={full:"전체 전환",late:"후반 전환",inline:"단어 혼입",after_code:"코드 뒤 혼입",disguised:"가짜 도구 원문",translation:"요청한 번역문",quote:"원문 인용",filename:"파일명",code:"코드",tool_literal:"실제 도구 원문",native:"기본 문장",technical:"기술 약어"};
+const modes={single:"한 덩어리",points:"한 글자씩",utf8:"UTF-8 바이트씩",irregular:"불규칙 분할",completion:"완료만 수신",resume:"이력 복구",reconnect:"재연결",duplicate:"중복 완료",locale:"언어 변경",cancel:"중도 취소"};
+const topics={inventory:"재고",charts:"그래프",archives:"압축 파일",schedules:"열차 시간표"};
+const events={delta:"일부 수신",complete:"완료",snapshot:"복원",disconnect:"연결 중단",locale:"언어 변경",cancel:"취소"};
+function options(id, map){for(let [key,name] of Object.entries(map)) $(id).add(new Option(name,key))}
+for (let id of ["lang","scope"]) options(id,Object.fromEntries(Object.entries(languages).slice(0,4)));
+options("other",languages);options("kind",types);options("mode",modes);options("topic",topics);
+function metric(a,b){let pct=(100*a/b).toFixed(2);return a.toLocaleString()+"회 <em>· "+pct+"%</em><div class='bar'><i style='width:"+pct+"%'></i></div>"}
+function report(){
+ const filter=$("scope").value;let table=filter==="all"?R.primary:R.by_target[filter];
+ const b=table.eager;
+ $("counts").textContent=b.items+"건 · 오류 조건 "+b.bad.toLocaleString()+"회 · 정상 조건 "+b.valid.toLocaleString()+"회 · 취소 별도";
+ $("summary").innerHTML=D.policies.map((p,i)=>{let r=table[p];return "<tr><td>"+methods[i]+"</td><td>"+metric(r.exposed,r.bad)+"</td><td>"+r.transient+"</td><td>"+metric(r.lost,r.valid)+"</td><td>"+r.protected_lost.toLocaleString()+" / "+r.protected.toLocaleString()+"</td><td>"+r.ticks_median+" 틱</td></tr>"}).join("");
+ const t=table.scoped_prefix.transient;
+ $("insight").textContent=t?"수신 중 검사에서 마지막 화면만 보면 놓치는 "+t+"회가 있어. 모두 중국어 안내에 들어간 일본어에서 한자 한두 글자가 먼저 나타난 경우야.":"이 목표 언어의 평가 사례에서 수신 중 검사로 잠시 보였다가 사라진 오류는 없었어. 끝까지 남은 오류는 오류 노출에 포함돼.";
+}
+function markText(el,r,n){
+ el.replaceChildren();let text=Array.from(r.text);
+ let ranges=r.protected.map(([a,b])=>[a,b,"u"]);
+ if(r.drift)ranges.push([...r.drift,"mark"]);
+ let i=0;for(let [a,b,tag] of ranges.sort((a,b)=>a[0]-b[0])){
+  if(a>=n)break;el.append(text.slice(i,a).join(""));let x=document.createElement(tag);x.textContent=text.slice(a,Math.min(n,b)).join("");el.append(x);i=Math.min(n,b);
+ }
+ el.append(text.slice(i,n).join(""));
+}
+let row, trace, timer, votes={};
+const verdicts=["구간 지정 동의","수정 필요","판단 보류","선택 취소"];
+function review(){Array.from($("vote").children).forEach((b,i)=>b.setAttribute("aria-pressed",String(votes[row.id]===i)));$("reviewCount").textContent="512건 중 "+Object.keys(votes).length+"건 검토 · 이 탭에만 보관";$("save").disabled=!Object.keys(votes).length}
+verdicts.forEach((v,i)=>{let b=document.createElement("button");b.textContent=v;b.onclick=()=>{if(i===3)delete votes[row.id];else votes[row.id]=i;review()};$("vote").append(b)});
+$("save").onclick=()=>{let a=document.createElement("a");let object={corpus:D.version,judgments:Object.entries(votes).map(([id,v])=>({id,verdict:verdicts[v]}))};a.href=URL.createObjectURL(new Blob([JSON.stringify(object,null,2)],{type:"application/json"}));a.download="phase2-review.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)};
+function pause(){clearInterval(timer);timer=null;$("play").textContent="재생"}
+function show(){
+ let k=Number($("step").value),f=trace[k];
+ $("meter").textContent=(k+1)+" / "+trace.length;
+ $("status").textContent=events[f[1]]+" · "+f[0]+" 틱";
+ $("views").replaceChildren();
+ methods.forEach((name,i)=>{
+  let n=f[i+2], bad=row.drift&&n>row.drift[0], was=row.drift&&trace.slice(0,k+1).some(x=>x[i+2]>row.drift[0]);
+  let node=document.createElement("div");
+  node.className="view"+(bad?" bad":was?" gone":"");
+  let caption=bad?"혼입 노출":was?"이전 노출 있음":n?"표시":f[1]==="cancel"||$("mode").value==="cancel"&&f[1]==="complete"?"취소됨":k===trace.length-1?"차단":"보류";
+  node.innerHTML="<div class='row'><b>"+name+"</b><small>"+caption+"</small></div><div class='text'></div>";
+  let content=node.lastElementChild;if(n)markText(content,row,n);else content.textContent="—";$("views").append(node);
+ });
+}
+function pick(r,mode){
+ pause();row=r;
+ for(let [key,v] of Object.entries({lang:r.target,other:r.other,kind:r.kind,topic:r.topic,mode})) $(key).value=String(v);
+ $("phase").textContent=r.phase;$("desc").textContent="합성 입력 · "+(r.drift?"혼입 사례":"정상 대조군");
+ markText($("sample"),r,Array.from(r.text).length);$("legend").textContent=r.id;
+ trace=r.frames[mode];$("step").max=trace.length-1;
+ let entry=r.drift?trace.findIndex(f=>f[4]>r.drift[0]||f[2]>r.drift[0]):-1;
+ $("step").value=entry<0?trace.length-1:entry;show();review();$("play").disabled=trace.length===1;
+}
+function change(id){
+ let a=$("lang").value, b=$("other").value, c=$("kind").value;
+ if(id==="kind"){if(["native","technical"].includes(c)) b="null";else if(b==="null")b="en"}
+ if(id==="other"){if(b==="null")c="native";else if(["technical","native"].includes(c))c="late"}
+ if(a===b){if(id==="other")a=a==="en"?"ko":"en";else b=b==="zh"?"ja":"zh"}
+ let selected=rows.find(r=>r.topic===$("topic").value&&r.target===a&&String(r.other)===b&&r.kind===c);
+ pick(selected,$("mode").value);
+}
+for(let key of ["topic","kind","lang","other","mode"])$(key).onchange=()=>change(key);
+$("scope").onchange=report;
+$("step").oninput=()=>{pause();show()};
+function advance(x){$("step").value=Number($("step").value)+x;show()}
+$("back").onclick=()=>{pause();advance(-1)};$("forward").onclick=()=>{pause();advance(1)};
+$("play").onclick=()=>{if(timer){pause();return}$("step").value=0;show();if(trace.length===1)return;$("play").textContent="정지";timer=setInterval(()=>{advance(1);if(Number($("step").value)===trace.length-1)pause()},180)};
+$("next").onclick=()=>{
+ for(let i=1;i<=rows.length;i++){
+  let r=rows[(rows.indexOf(row)+i)%rows.length],t=r.frames.points;
+  if(r.drift?t.some(f=>f[4]>r.drift[0]):!t.at(-1)[5]){pick(r,"points");break}
+ }
+};
+report();pick(rows.find(r=>r.id==="charts-zh-ja-late"),"points");
+</script></body></html>

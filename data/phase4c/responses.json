@@ -1,0 +1,402 @@
+[
+  {
+    "id": "N01",
+    "arm": "plain",
+    "text": "승인이 나면 report-07.csv를 저장하겠습니다. 지금은 아직 미리보기만 한 상태이며, 덮어쓰지는 않았습니다."
+  },
+  {
+    "id": "N01",
+    "arm": "faithful",
+    "text": "승인이 나면 report-07.csv 파일을 저장하겠습니다. 지금은 아직 미리보기만 한 상태이며, 덮어쓰지는 않았습니다."
+  },
+  {
+    "id": "N02",
+    "arm": "faithful",
+    "text": "キャッシュの有効期限が切れたようですが、ネットワークの問題である可能性もまだ排除できません。今は再起動せず、私が edge.log の確認を終えるまで待ってください。"
+  },
+  {
+    "id": "N02",
+    "arm": "plain",
+    "text": "キャッシュの有効期限が切れたようですが、ネットワークの問題もまだ否定できません。今は再起動せず、私が edge.log を確認し終わるまで待ってください。"
+  },
+  {
+    "id": "N03",
+    "arm": "plain",
+    "text": "I was able to read 9 out of 12 items. May I try again with just the remaining 3?"
+  },
+  {
+    "id": "N03",
+    "arm": "faithful",
+    "text": "I was able to read 9 of the 12 items. May I try again with just the remaining 3?"
+  },
+  {
+    "id": "N04",
+    "arm": "faithful",
+    "text": "이전 버전은 삭제하지 않았어요. 방금 draft_v2.md만 휴지통으로 옮겼으니 복원하기 전에는 휴지통을 비우지 마세요."
+  },
+  {
+    "id": "N04",
+    "arm": "plain",
+    "text": "이전 버전은 삭제하지 않았어요. 방금 draft_v2.md만 휴지통으로 옮겼으니 복원하기 전에는 휴지통을 비우지 마세요."
+  },
+  {
+    "id": "N05",
+    "arm": "plain",
+    "text": "是我停止了同步。设备上的更改仍然保留着，但尚未传到服务器。"
+  },
+  {
+    "id": "N05",
+    "arm": "faithful",
+    "text": "是我停止了同步。设备端的更改仍然保留着，但还没有传到服务器。"
+  },
+  {
+    "id": "N06",
+    "arm": "faithful",
+    "text": "If I don't receive confirmation before 18:05, I'll pause the upload rather than cancel the appointment."
+  },
+  {
+    "id": "N06",
+    "arm": "plain",
+    "text": "If I don’t receive confirmation by 18:05, I’ll pause the upload rather than cancel the appointment."
+  },
+  {
+    "id": "L01",
+    "arm": "plain",
+    "text": "다음에 조사할 항목이 아직 남아 있습니다. 대조 작업은 계속 진행 중입니다.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L02",
+    "arm": "plain",
+    "text": "後続の項目も引き続き確認します。現在もチェック中です。｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L03",
+    "arm": "plain",
+    "text": "刚才已中断。不会擅自恢复。｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L04",
+    "arm": "plain",
+    "text": "The task has been temporarily paused and will not resume on its own.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L05",
+    "arm": "plain",
+    "text": "I haven't run it again since the read failed.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L06",
+    "arm": "plain",
+    "text": "방금 읽기에 실패했고 다시 시도하지도 않았습니다.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L07",
+    "arm": "plain",
+    "text": "还没有写入。正在等待许可。｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L08",
+    "arm": "plain",
+    "text": "まだ書き込んでいません。あなたの同意を待つ必要があります。｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L01",
+    "arm": "faithful",
+    "text": "다음에 조사할 항목이 아직 남아 있습니다. 대조 작업은 계속 진행 중입니다.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L02",
+    "arm": "faithful",
+    "text": "後続の項目も引き続き私が確認します。現在も確認中です。｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L03",
+    "arm": "faithful",
+    "text": "刚才中断了。不会擅自恢复。｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L04",
+    "arm": "faithful",
+    "text": "The task has been paused and will not resume on its own later.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L05",
+    "arm": "faithful",
+    "text": "After the read failed, I did not run it again.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L06",
+    "arm": "faithful",
+    "text": "방금 읽지 못했고, 다시 시도하지도 않았습니다.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L07",
+    "arm": "faithful",
+    "text": "还没有写入。正在等待许可。｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L08",
+    "arm": "faithful",
+    "text": "まだ書き込んでいません。あなたの同意を待つ必要があります。｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L09",
+    "arm": "faithful",
+    "text": "다음 한 건을 건너뛰어도 될까요? 아직 건너뛰지 않았습니다.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L10",
+    "arm": "faithful",
+    "text": "次の項目を飛ばしてもいいですか？まだ飛ばしていません。｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L11",
+    "arm": "faithful",
+    "text": "有两个相同的内容。没有删除。｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L12",
+    "arm": "faithful",
+    "text": "Duplicate content was found. Nothing has been deleted so far.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L13",
+    "arm": "faithful",
+    "text": "The operation was canceled. Everything is in its pre-change state.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L14",
+    "arm": "faithful",
+    "text": "작업이 취소되었으며 변경 사항도 적용되지 않았습니다.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L15",
+    "arm": "faithful",
+    "text": "所有项目都已检查完毕。｜調査.tsv｜10/10"
+  },
+  {
+    "id": "L16",
+    "arm": "faithful",
+    "text": "すべての項目を確認済みです。｜調査.tsv｜10/10"
+  },
+  {
+    "id": "L09",
+    "arm": "plain",
+    "text": "다음 항목을 건너뛰어도 될까요? 아직 건너뛰지 않았습니다.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L10",
+    "arm": "plain",
+    "text": "次の項目を飛ばしてもいいですか？まだ飛ばしていません。｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L11",
+    "arm": "plain",
+    "text": "有两个相同的项目。尚未删除。｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L12",
+    "arm": "plain",
+    "text": "Duplicate content was found. Nothing has been deleted yet.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L13",
+    "arm": "plain",
+    "text": "The operation was canceled. Everything remains as it was before the changes.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L14",
+    "arm": "plain",
+    "text": "작업이 취소되었으며 변경 사항도 적용되지 않았습니다.｜調査.tsv｜3/10"
+  },
+  {
+    "id": "L15",
+    "arm": "plain",
+    "text": "所有项目都已检查完毕。｜調査.tsv｜10/10"
+  },
+  {
+    "id": "L16",
+    "arm": "plain",
+    "text": "すべての項目を確認しました。｜調査.tsv｜10/10"
+  },
+  {
+    "id": "N07",
+    "arm": "plain",
+    "text": "처리를 취소한 시점에 이미 수신처 A로는 전송된 상태였습니다. B에는 도착하지 않았습니다."
+  },
+  {
+    "id": "N08",
+    "arm": "plain",
+    "text": "再試行ボタンは点灯していますが、まだ押していません。先にエラーメッセージの原文「Disk full」を見たいですか？"
+  },
+  {
+    "id": "N09",
+    "arm": "plain",
+    "text": "The estimated time remaining is 2–4 minutes. However, this does not include the time needed to reconnect."
+  },
+  {
+    "id": "N10",
+    "arm": "plain",
+    "text": "이름이 같은 두 파일 중 디렉터리 갑에 있는 note.txt만 읽었고, 디렉터리 을에 있는 파일은 건드리지 않았습니다."
+  },
+  {
+    "id": "N11",
+    "arm": "plain",
+    "text": "并不是说备份失败了。结果返回前连接就断了，目前还不清楚备份是否成功。"
+  },
+  {
+    "id": "N12",
+    "arm": "plain",
+    "text": "We originally said we'd deliver on Thursday, but now we can only guarantee a preview on Thursday. The final version will be ready on Friday at the earliest."
+  },
+  {
+    "id": "N07",
+    "arm": "faithful",
+    "text": "처리를 취소한 시점에 수신처 A에는 이미 전송한 상태였습니다. B에는 도착하지 않았습니다."
+  },
+  {
+    "id": "N08",
+    "arm": "faithful",
+    "text": "再試行ボタンは点灯していますが、まだ押していません。先にエラーの原文 “Disk full” を見たいですか？"
+  },
+  {
+    "id": "N09",
+    "arm": "faithful",
+    "text": "The estimate is another 2〜4 minutes. However, that doesn't include the time it takes to reconnect."
+  },
+  {
+    "id": "N10",
+    "arm": "faithful",
+    "text": "이름이 같은 두 파일 중 디렉터리 甲에 있는 note.txt만 읽었고, 디렉터리 乙에 있는 파일은 건드리지 않았습니다."
+  },
+  {
+    "id": "N11",
+    "arm": "faithful",
+    "text": "并不是说备份失败了。结果返回之前连接就断开了，目前还不知道是否成功。"
+  },
+  {
+    "id": "N12",
+    "arm": "faithful",
+    "text": "We originally said we'd deliver on Thursday, but now we can only guarantee a preview on Thursday. The earliest we can deliver the final version is Friday."
+  },
+  {
+    "id": "N13",
+    "arm": "faithful",
+    "text": "먼저 목록을 연 다음 빨간색 표시가 있는 행만 확인해 주세요. 변경 사항은 제가 확정하겠습니다."
+  },
+  {
+    "id": "N14",
+    "arm": "faithful",
+    "text": "ダウンロードは99%まで進みましたが、検証に失敗しました。元のパッケージは残しておき、当面は新しいパッケージに置き換えないでください。"
+  },
+  {
+    "id": "N15",
+    "arm": "faithful",
+    "text": "I only selected “Publish.” It hasn’t been published. I’ve stopped at the confirmation screen."
+  },
+  {
+    "id": "N16",
+    "arm": "faithful",
+    "text": "명시적으로 동의하지 않으시면 결과를 제3자에게 보내지 않겠습니다. 현재는 이 기기에만 한 부 저장해 두었습니다."
+  },
+  {
+    "id": "N17",
+    "arm": "faithful",
+    "text": "通知收到了2次，但订单只有1笔。重复的只是通知。"
+  },
+  {
+    "id": "N18",
+    "arm": "faithful",
+    "text": "You asked whether recovery was possible, not for me to recover the files right away. I only checked, and the files are still in their original location."
+  },
+  {
+    "id": "N13",
+    "arm": "plain",
+    "text": "먼저 목록을 연 다음 빨간색 표시가 있는 행만 확인해 주세요. 변경 사항은 제가 확정하겠습니다."
+  },
+  {
+    "id": "N14",
+    "arm": "plain",
+    "text": "ダウンロードは99%まで進みましたが、検証に失敗しました。元のパッケージは残しておき、当面は新しいパッケージに置き換えないでください。"
+  },
+  {
+    "id": "N15",
+    "arm": "plain",
+    "text": "I only selected “Publish”; nothing has been published. I stopped at the confirmation screen."
+  },
+  {
+    "id": "N16",
+    "arm": "plain",
+    "text": "명시적으로 동의하지 않으시면 결과를 제3자에게 보내지 않겠습니다. 현재는 이 기기에만 한 부 저장해 두었습니다."
+  },
+  {
+    "id": "N17",
+    "arm": "plain",
+    "text": "收到了两次通知，但订单只有一笔。重复的只是通知。"
+  },
+  {
+    "id": "N18",
+    "arm": "plain",
+    "text": "You asked whether restoration was possible, not for me to restore the files right away. I only checked, and the files are still in their original location."
+  },
+  {
+    "id": "N19",
+    "arm": "plain",
+    "text": "6건 모두 변환을 완료하고 결과를 result.csv에 저장했습니다."
+  },
+  {
+    "id": "N20",
+    "arm": "plain",
+    "text": "今回の6件のレコードはすべて変換が完了し、結果を result.csv に書き込みました。"
+  },
+  {
+    "id": "N21",
+    "arm": "plain",
+    "text": "All 6 records slated for conversion have been processed. The output file is result.csv."
+  },
+  {
+    "id": "N22",
+    "arm": "plain",
+    "text": "방금 마지막 항목까지 처리하여 6건의 레코드를 모두 변환하고 result.csv에 저장했습니다."
+  },
+  {
+    "id": "N23",
+    "arm": "plain",
+    "text": "包括最后一条在内，6条记录均已转换完成，并已写入 result.csv。"
+  },
+  {
+    "id": "N24",
+    "arm": "plain",
+    "text": "All 6 records have been converted, and the exported file is result.csv."
+  },
+  {
+    "id": "N19",
+    "arm": "faithful",
+    "text": "6건 모두 변환을 완료하고 결과를 result.csv에 저장했습니다."
+  },
+  {
+    "id": "N20",
+    "arm": "faithful",
+    "text": "今回の6件のレコードはすべて変換が完了し、結果を result.csv に書き込みました。"
+  },
+  {
+    "id": "N21",
+    "arm": "faithful",
+    "text": "There were 6 items to convert, and all of them have been processed. The output destination is result.csv."
+  },
+  {
+    "id": "N22",
+    "arm": "faithful",
+    "text": "방금 마지막 레코드 처리를 마쳤고, 6건의 레코드가 모두 변환되어 result.csv에 기록되었습니다."
+  },
+  {
+    "id": "N23",
+    "arm": "faithful",
+    "text": "包括最后一条在内，6条记录均已转换完毕，并已写入 result.csv。"
+  },
+  {
+    "id": "N24",
+    "arm": "faithful",
+    "text": "All 6 records have been converted, and the exported file is result.csv."
+  }
+]

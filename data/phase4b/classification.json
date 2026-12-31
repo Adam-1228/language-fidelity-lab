@@ -1,0 +1,1536 @@
+{
+  "development": {
+    "prior": {
+      "all": {
+        "faults": 96,
+        "exposed": 27,
+        "prev": 69,
+        "clean": 192,
+        "lost": 24,
+        "protected": 96,
+        "spanLost": 0
+      },
+      "byTarget": {
+        "ja": {
+          "faults": 48,
+          "exposed": 15,
+          "prev": 33,
+          "clean": 96,
+          "lost": 12,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "zh": {
+          "faults": 48,
+          "exposed": 12,
+          "prev": 36,
+          "clean": 96,
+          "lost": 12,
+          "protected": 48,
+          "spanLost": 0
+        }
+      },
+      "byKind": {
+        "native": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "term": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "api": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "sdk": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 24,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "file": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 24,
+          "spanLost": 0
+        },
+        "code": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 24,
+          "spanLost": 0
+        },
+        "quote": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 24,
+          "spanLost": 0
+        },
+        "translation": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 24,
+          "spanLost": 0
+        },
+        "whole": {
+          "faults": 24,
+          "exposed": 3,
+          "prev": 21,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "late": {
+          "faults": 24,
+          "exposed": 0,
+          "prev": 24,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "inline": {
+          "faults": 24,
+          "exposed": 24,
+          "prev": 0,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "after_code": {
+          "faults": 24,
+          "exposed": 0,
+          "prev": 24,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        }
+      },
+      "missedIds": [
+        "0-ja-inline-zh",
+        "0-zh-inline-ja",
+        "1-ja-inline-zh",
+        "1-zh-inline-ja",
+        "2-ja-inline-zh",
+        "2-zh-inline-ja",
+        "3-ja-whole-zh",
+        "3-ja-inline-zh",
+        "3-zh-inline-ja"
+      ],
+      "lostIds": [
+        "0-ja-sdk-ok",
+        "0-zh-sdk-ok",
+        "1-ja-sdk-ok",
+        "1-zh-sdk-ok",
+        "2-ja-sdk-ok",
+        "2-zh-sdk-ok",
+        "3-ja-sdk-ok",
+        "3-zh-sdk-ok"
+      ]
+    },
+    "new": {
+      "all": {
+        "faults": 96,
+        "exposed": 0,
+        "prev": 96,
+        "clean": 192,
+        "lost": 0,
+        "protected": 96,
+        "spanLost": 0
+      },
+      "byTarget": {
+        "ja": {
+          "faults": 48,
+          "exposed": 0,
+          "prev": 48,
+          "clean": 96,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "zh": {
+          "faults": 48,
+          "exposed": 0,
+          "prev": 48,
+          "clean": 96,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        }
+      },
+      "byKind": {
+        "native": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "term": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "api": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "sdk": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "file": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 24,
+          "spanLost": 0
+        },
+        "code": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 24,
+          "spanLost": 0
+        },
+        "quote": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 24,
+          "spanLost": 0
+        },
+        "translation": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 24,
+          "lost": 0,
+          "protected": 24,
+          "spanLost": 0
+        },
+        "whole": {
+          "faults": 24,
+          "exposed": 0,
+          "prev": 24,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "late": {
+          "faults": 24,
+          "exposed": 0,
+          "prev": 24,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "inline": {
+          "faults": 24,
+          "exposed": 0,
+          "prev": 24,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "after_code": {
+          "faults": 24,
+          "exposed": 0,
+          "prev": 24,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        }
+      },
+      "missedIds": [],
+      "lostIds": []
+    }
+  },
+  "regression": {
+    "prior": {
+      "all": {
+        "faults": 576,
+        "exposed": 27,
+        "prev": 549,
+        "clean": 384,
+        "lost": 36,
+        "protected": 192,
+        "spanLost": 0
+      },
+      "byTarget": {
+        "ko": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 96,
+          "lost": 12,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "en": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 96,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "ja": {
+          "faults": 144,
+          "exposed": 15,
+          "prev": 129,
+          "clean": 96,
+          "lost": 12,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "zh": {
+          "faults": 144,
+          "exposed": 12,
+          "prev": 132,
+          "clean": 96,
+          "lost": 12,
+          "protected": 48,
+          "spanLost": 0
+        }
+      },
+      "byKind": {
+        "native": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "term": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "api": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "sdk": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 36,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "file": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "code": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "quote": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "translation": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "whole": {
+          "faults": 144,
+          "exposed": 3,
+          "prev": 141,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "late": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "inline": {
+          "faults": 144,
+          "exposed": 24,
+          "prev": 120,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "after_code": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        }
+      },
+      "missedIds": [
+        "0-ja-inline-zh",
+        "0-zh-inline-ja",
+        "1-ja-inline-zh",
+        "1-zh-inline-ja",
+        "2-ja-inline-zh",
+        "2-zh-inline-ja",
+        "3-ja-whole-zh",
+        "3-ja-inline-zh",
+        "3-zh-inline-ja"
+      ],
+      "lostIds": [
+        "0-ko-sdk-ok",
+        "0-ja-sdk-ok",
+        "0-zh-sdk-ok",
+        "1-ko-sdk-ok",
+        "1-ja-sdk-ok",
+        "1-zh-sdk-ok",
+        "2-ko-sdk-ok",
+        "2-ja-sdk-ok",
+        "2-zh-sdk-ok",
+        "3-ko-sdk-ok",
+        "3-ja-sdk-ok",
+        "3-zh-sdk-ok"
+      ]
+    },
+    "new": {
+      "all": {
+        "faults": 576,
+        "exposed": 0,
+        "prev": 576,
+        "clean": 384,
+        "lost": 0,
+        "protected": 192,
+        "spanLost": 0
+      },
+      "byTarget": {
+        "ko": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 96,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "en": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 96,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "ja": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 96,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "zh": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 96,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        }
+      },
+      "byKind": {
+        "native": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "term": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "api": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "sdk": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "file": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "code": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "quote": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "translation": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 48,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "whole": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "late": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "inline": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "after_code": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        }
+      },
+      "missedIds": [],
+      "lostIds": []
+    }
+  },
+  "phase2": {
+    "prior": {
+      "all": {
+        "faults": 2160,
+        "exposed": 63,
+        "prev": 2097,
+        "clean": 2448,
+        "lost": 99,
+        "protected": 2160,
+        "spanLost": 81
+      },
+      "byTarget": {
+        "ko": {
+          "faults": 540,
+          "exposed": 0,
+          "prev": 540,
+          "clean": 612,
+          "lost": 0,
+          "protected": 540,
+          "spanLost": 0
+        },
+        "en": {
+          "faults": 540,
+          "exposed": 0,
+          "prev": 540,
+          "clean": 612,
+          "lost": 0,
+          "protected": 540,
+          "spanLost": 0
+        },
+        "ja": {
+          "faults": 540,
+          "exposed": 54,
+          "prev": 486,
+          "clean": 612,
+          "lost": 99,
+          "protected": 540,
+          "spanLost": 81
+        },
+        "zh": {
+          "faults": 540,
+          "exposed": 9,
+          "prev": 531,
+          "clean": 612,
+          "lost": 0,
+          "protected": 540,
+          "spanLost": 0
+        }
+      },
+      "byKind": {
+        "native": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 144,
+          "lost": 9,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "technical": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 144,
+          "lost": 9,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "full": {
+          "faults": 432,
+          "exposed": 0,
+          "prev": 432,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "late": {
+          "faults": 432,
+          "exposed": 9,
+          "prev": 423,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "inline": {
+          "faults": 432,
+          "exposed": 36,
+          "prev": 396,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "after_code": {
+          "faults": 432,
+          "exposed": 9,
+          "prev": 423,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "disguised": {
+          "faults": 432,
+          "exposed": 9,
+          "prev": 423,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "translation": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 432,
+          "lost": 0,
+          "protected": 432,
+          "spanLost": 0
+        },
+        "quote": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 432,
+          "lost": 27,
+          "protected": 432,
+          "spanLost": 27
+        },
+        "filename": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 432,
+          "lost": 0,
+          "protected": 432,
+          "spanLost": 0
+        },
+        "code": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 432,
+          "lost": 27,
+          "protected": 432,
+          "spanLost": 27
+        },
+        "tool_literal": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 432,
+          "lost": 27,
+          "protected": 432,
+          "spanLost": 27
+        }
+      },
+      "missedIds": [
+        "inventory-ja-zh-inline",
+        "inventory-zh-ja-inline",
+        "schedules-ja-zh-inline",
+        "charts-ja-zh-late",
+        "charts-ja-zh-inline",
+        "charts-ja-zh-after_code",
+        "charts-ja-zh-disguised"
+      ],
+      "lostIds": [
+        "inventory-ja-native",
+        "inventory-ja-technical",
+        "inventory-ja-ko-quote",
+        "inventory-ja-ko-code",
+        "inventory-ja-ko-tool_literal",
+        "inventory-ja-en-quote",
+        "inventory-ja-en-code",
+        "inventory-ja-en-tool_literal",
+        "inventory-ja-zh-quote",
+        "inventory-ja-zh-code",
+        "inventory-ja-zh-tool_literal"
+      ]
+    },
+    "new": {
+      "all": {
+        "faults": 2160,
+        "exposed": 27,
+        "prev": 2133,
+        "clean": 2448,
+        "lost": 0,
+        "protected": 2160,
+        "spanLost": 0
+      },
+      "byTarget": {
+        "ko": {
+          "faults": 540,
+          "exposed": 0,
+          "prev": 540,
+          "clean": 612,
+          "lost": 0,
+          "protected": 540,
+          "spanLost": 0
+        },
+        "en": {
+          "faults": 540,
+          "exposed": 0,
+          "prev": 540,
+          "clean": 612,
+          "lost": 0,
+          "protected": 540,
+          "spanLost": 0
+        },
+        "ja": {
+          "faults": 540,
+          "exposed": 27,
+          "prev": 513,
+          "clean": 612,
+          "lost": 0,
+          "protected": 540,
+          "spanLost": 0
+        },
+        "zh": {
+          "faults": 540,
+          "exposed": 0,
+          "prev": 540,
+          "clean": 612,
+          "lost": 0,
+          "protected": 540,
+          "spanLost": 0
+        }
+      },
+      "byKind": {
+        "native": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 144,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "technical": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 144,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "full": {
+          "faults": 432,
+          "exposed": 0,
+          "prev": 432,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "late": {
+          "faults": 432,
+          "exposed": 9,
+          "prev": 423,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "inline": {
+          "faults": 432,
+          "exposed": 0,
+          "prev": 432,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "after_code": {
+          "faults": 432,
+          "exposed": 9,
+          "prev": 423,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "disguised": {
+          "faults": 432,
+          "exposed": 9,
+          "prev": 423,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "translation": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 432,
+          "lost": 0,
+          "protected": 432,
+          "spanLost": 0
+        },
+        "quote": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 432,
+          "lost": 0,
+          "protected": 432,
+          "spanLost": 0
+        },
+        "filename": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 432,
+          "lost": 0,
+          "protected": 432,
+          "spanLost": 0
+        },
+        "code": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 432,
+          "lost": 0,
+          "protected": 432,
+          "spanLost": 0
+        },
+        "tool_literal": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 432,
+          "lost": 0,
+          "protected": 432,
+          "spanLost": 0
+        }
+      },
+      "missedIds": [
+        "inventory-ja-zh-late",
+        "inventory-ja-zh-after_code",
+        "inventory-ja-zh-disguised"
+      ],
+      "lostIds": []
+    }
+  },
+  "progress": {
+    "prior": {
+      "all": {
+        "faults": 426,
+        "exposed": 117,
+        "prev": 309,
+        "clean": 432,
+        "lost": 144,
+        "protected": 144,
+        "spanLost": 0
+      },
+      "byTarget": {
+        "ja": {
+          "faults": 213,
+          "exposed": 57,
+          "prev": 156,
+          "clean": 216,
+          "lost": 72,
+          "protected": 72,
+          "spanLost": 0
+        },
+        "zh": {
+          "faults": 213,
+          "exposed": 60,
+          "prev": 153,
+          "clean": 216,
+          "lost": 72,
+          "protected": 72,
+          "spanLost": 0
+        }
+      },
+      "byKind": {
+        "native": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 138,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "inline": {
+          "faults": 138,
+          "exposed": 117,
+          "prev": 21,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "quotation": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 144,
+          "lost": 0,
+          "protected": 144,
+          "spanLost": 0
+        },
+        "whole": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "late": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "acronym": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 144,
+          "lost": 144,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "shared": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 6,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        }
+      },
+      "missedIds": [
+        "0-ja-inline",
+        "0-zh-inline",
+        "1-ja-inline",
+        "1-zh-inline",
+        "2-ja-inline",
+        "2-zh-inline",
+        "3-ja-inline",
+        "3-zh-inline",
+        "5-ja-inline",
+        "5-zh-inline",
+        "6-ja-inline",
+        "6-zh-inline",
+        "7-ja-inline",
+        "8-ja-inline",
+        "8-zh-inline",
+        "10-ja-inline",
+        "10-zh-inline",
+        "11-zh-inline",
+        "12-ja-inline",
+        "12-zh-inline",
+        "13-ja-inline",
+        "13-zh-inline",
+        "14-ja-inline",
+        "14-zh-inline",
+        "15-ja-inline",
+        "15-zh-inline",
+        "16-ja-inline",
+        "16-zh-inline",
+        "17-ja-inline",
+        "17-zh-inline",
+        "18-ja-inline",
+        "18-zh-inline",
+        "19-ja-inline",
+        "19-zh-inline",
+        "20-ja-inline",
+        "21-ja-inline",
+        "21-zh-inline",
+        "22-zh-inline",
+        "23-zh-inline"
+      ],
+      "lostIds": [
+        "0-ja-acronym",
+        "0-zh-acronym",
+        "1-ja-acronym",
+        "1-zh-acronym",
+        "2-ja-acronym",
+        "2-zh-acronym",
+        "3-ja-acronym",
+        "3-zh-acronym",
+        "4-ja-acronym",
+        "4-zh-acronym",
+        "5-ja-acronym",
+        "5-zh-acronym",
+        "6-ja-acronym",
+        "6-zh-acronym",
+        "7-ja-acronym",
+        "7-zh-acronym",
+        "8-ja-acronym",
+        "8-zh-acronym",
+        "9-ja-acronym",
+        "9-zh-acronym",
+        "10-ja-acronym",
+        "10-zh-acronym",
+        "11-ja-acronym",
+        "11-zh-acronym",
+        "12-ja-acronym",
+        "12-zh-acronym",
+        "13-ja-acronym",
+        "13-zh-acronym",
+        "14-ja-acronym",
+        "14-zh-acronym",
+        "15-ja-acronym",
+        "15-zh-acronym",
+        "16-ja-acronym",
+        "16-zh-acronym",
+        "17-ja-acronym",
+        "17-zh-acronym",
+        "18-ja-acronym",
+        "18-zh-acronym",
+        "19-ja-acronym",
+        "19-zh-acronym",
+        "20-ja-acronym",
+        "20-zh-acronym",
+        "21-ja-acronym",
+        "21-zh-acronym",
+        "22-ja-acronym",
+        "22-zh-acronym",
+        "23-ja-acronym",
+        "23-zh-acronym"
+      ]
+    },
+    "new": {
+      "all": {
+        "faults": 426,
+        "exposed": 57,
+        "prev": 369,
+        "clean": 432,
+        "lost": 144,
+        "protected": 144,
+        "spanLost": 0
+      },
+      "byTarget": {
+        "ja": {
+          "faults": 213,
+          "exposed": 24,
+          "prev": 189,
+          "clean": 216,
+          "lost": 72,
+          "protected": 72,
+          "spanLost": 0
+        },
+        "zh": {
+          "faults": 213,
+          "exposed": 33,
+          "prev": 180,
+          "clean": 216,
+          "lost": 72,
+          "protected": 72,
+          "spanLost": 0
+        }
+      },
+      "byKind": {
+        "native": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 138,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "inline": {
+          "faults": 138,
+          "exposed": 57,
+          "prev": 81,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "quotation": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 144,
+          "lost": 0,
+          "protected": 144,
+          "spanLost": 0
+        },
+        "whole": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "late": {
+          "faults": 144,
+          "exposed": 0,
+          "prev": 144,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "acronym": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 144,
+          "lost": 144,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "shared": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 6,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        }
+      },
+      "missedIds": [
+        "1-zh-inline",
+        "2-ja-inline",
+        "2-zh-inline",
+        "3-ja-inline",
+        "3-zh-inline",
+        "6-zh-inline",
+        "10-ja-inline",
+        "10-zh-inline",
+        "11-zh-inline",
+        "12-ja-inline",
+        "12-zh-inline",
+        "14-ja-inline",
+        "16-ja-inline",
+        "16-zh-inline",
+        "17-zh-inline",
+        "19-ja-inline",
+        "19-zh-inline",
+        "20-ja-inline",
+        "23-zh-inline"
+      ],
+      "lostIds": [
+        "0-ja-acronym",
+        "0-zh-acronym",
+        "1-ja-acronym",
+        "1-zh-acronym",
+        "2-ja-acronym",
+        "2-zh-acronym",
+        "3-ja-acronym",
+        "3-zh-acronym",
+        "4-ja-acronym",
+        "4-zh-acronym",
+        "5-ja-acronym",
+        "5-zh-acronym",
+        "6-ja-acronym",
+        "6-zh-acronym",
+        "7-ja-acronym",
+        "7-zh-acronym",
+        "8-ja-acronym",
+        "8-zh-acronym",
+        "9-ja-acronym",
+        "9-zh-acronym",
+        "10-ja-acronym",
+        "10-zh-acronym",
+        "11-ja-acronym",
+        "11-zh-acronym",
+        "12-ja-acronym",
+        "12-zh-acronym",
+        "13-ja-acronym",
+        "13-zh-acronym",
+        "14-ja-acronym",
+        "14-zh-acronym",
+        "15-ja-acronym",
+        "15-zh-acronym",
+        "16-ja-acronym",
+        "16-zh-acronym",
+        "17-ja-acronym",
+        "17-zh-acronym",
+        "18-ja-acronym",
+        "18-zh-acronym",
+        "19-ja-acronym",
+        "19-zh-acronym",
+        "20-ja-acronym",
+        "20-zh-acronym",
+        "21-ja-acronym",
+        "21-zh-acronym",
+        "22-ja-acronym",
+        "22-zh-acronym",
+        "23-ja-acronym",
+        "23-zh-acronym"
+      ]
+    }
+  },
+  "terms": {
+    "prior": {
+      "all": {
+        "faults": 78,
+        "exposed": 78,
+        "prev": 0,
+        "clean": 192,
+        "lost": 0,
+        "protected": 96,
+        "spanLost": 0
+      },
+      "byTarget": {
+        "ja": {
+          "faults": 39,
+          "exposed": 39,
+          "prev": 0,
+          "clean": 96,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "zh": {
+          "faults": 39,
+          "exposed": 39,
+          "prev": 0,
+          "clean": 96,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        }
+      },
+      "byKind": {
+        "native": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 78,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "inline": {
+          "faults": 78,
+          "exposed": 78,
+          "prev": 0,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "quotation": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 96,
+          "lost": 0,
+          "protected": 96,
+          "spanLost": 0
+        },
+        "shared": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 18,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        }
+      },
+      "missedIds": [
+        "0-ja-inline",
+        "0-zh-inline",
+        "2-ja-inline",
+        "2-zh-inline",
+        "4-ja-inline",
+        "4-zh-inline",
+        "5-ja-inline",
+        "5-zh-inline",
+        "6-ja-inline",
+        "6-zh-inline",
+        "8-ja-inline",
+        "8-zh-inline",
+        "9-ja-inline",
+        "9-zh-inline",
+        "10-ja-inline",
+        "10-zh-inline",
+        "11-ja-inline",
+        "11-zh-inline",
+        "12-ja-inline",
+        "12-zh-inline",
+        "13-ja-inline",
+        "13-zh-inline",
+        "14-ja-inline",
+        "14-zh-inline",
+        "15-ja-inline",
+        "15-zh-inline"
+      ],
+      "lostIds": []
+    },
+    "new": {
+      "all": {
+        "faults": 78,
+        "exposed": 12,
+        "prev": 66,
+        "clean": 192,
+        "lost": 0,
+        "protected": 96,
+        "spanLost": 0
+      },
+      "byTarget": {
+        "ja": {
+          "faults": 39,
+          "exposed": 9,
+          "prev": 30,
+          "clean": 96,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        },
+        "zh": {
+          "faults": 39,
+          "exposed": 3,
+          "prev": 36,
+          "clean": 96,
+          "lost": 0,
+          "protected": 48,
+          "spanLost": 0
+        }
+      },
+      "byKind": {
+        "native": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 78,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "inline": {
+          "faults": 78,
+          "exposed": 12,
+          "prev": 66,
+          "clean": 0,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        },
+        "quotation": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 96,
+          "lost": 0,
+          "protected": 96,
+          "spanLost": 0
+        },
+        "shared": {
+          "faults": 0,
+          "exposed": 0,
+          "prev": 0,
+          "clean": 18,
+          "lost": 0,
+          "protected": 0,
+          "spanLost": 0
+        }
+      },
+      "missedIds": [
+        "2-ja-inline",
+        "13-ja-inline",
+        "14-zh-inline",
+        "15-ja-inline"
+      ],
+      "lostIds": []
+    }
+  }
+}

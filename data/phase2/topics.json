@@ -1,0 +1,186 @@
+{
+  "builds": {
+    "split": "dev",
+    "ko": [
+      "빌드 기록",
+      "빌드 기록을 확인하고 있어요.",
+      "경고가 두 건 있어요."
+    ],
+    "en": [
+      "build log",
+      "I’m checking the build log.",
+      "There are two warnings."
+    ],
+    "ja": [
+      "ビルドログ",
+      "ビルドログを確認しています。",
+      "警告が二件あります。"
+    ],
+    "zh": [
+      "构建日志",
+      "正在检查构建日志。",
+      "有两条警告。"
+    ]
+  },
+  "routes": {
+    "split": "dev",
+    "ko": [
+      "경로 목록",
+      "경로 목록을 비교하고 있어요.",
+      "같은 경로가 두 번 나와요."
+    ],
+    "en": [
+      "route list",
+      "I’m comparing the route lists.",
+      "One route appears twice."
+    ],
+    "ja": [
+      "経路一覧",
+      "経路一覧を比較しています。",
+      "同じ経路が二度出てきます。"
+    ],
+    "zh": [
+      "路由列表",
+      "正在对比路由列表。",
+      "同一条路由出现了两次。"
+    ]
+  },
+  "captions": {
+    "split": "dev",
+    "ko": [
+      "자막 파일",
+      "자막의 시작 시간을 맞추고 있어요.",
+      "첫 줄이 너무 일찍 나와요."
+    ],
+    "en": [
+      "subtitle file",
+      "I’m adjusting the subtitle timing.",
+      "The first line appears too early."
+    ],
+    "ja": [
+      "字幕ファイル",
+      "字幕の開始時刻を調整しています。",
+      "最初の行が早く表示されます。"
+    ],
+    "zh": [
+      "字幕文件",
+      "正在调整字幕的开始时间。",
+      "第一行出现得太早了。"
+    ]
+  },
+  "settings": {
+    "split": "dev",
+    "ko": [
+      "설정 파일",
+      "설정 파일을 읽고 있어요.",
+      "저장 위치가 비어 있어요."
+    ],
+    "en": [
+      "settings file",
+      "I’m reading the settings file.",
+      "The destination field is empty."
+    ],
+    "ja": [
+      "設定ファイル",
+      "設定ファイルを読み込んでいます。",
+      "保存先が空欄です。"
+    ],
+    "zh": [
+      "配置文件",
+      "正在读取配置文件。",
+      "保存位置为空。"
+    ]
+  },
+  "inventory": {
+    "split": "test",
+    "ko": [
+      "재고 목록",
+      "재고 수량을 다시 세고 있어요.",
+      "한 품목의 수량이 달라요."
+    ],
+    "en": [
+      "inventory list",
+      "I’m recounting the stock.",
+      "The count differs for one item."
+    ],
+    "ja": [
+      "在庫一覧",
+      "在庫を数え直しています。",
+      "一品だけ数量が違います。"
+    ],
+    "zh": [
+      "库存清单",
+      "正在重新清点库存。",
+      "有一件商品的数量不符。"
+    ]
+  },
+  "schedules": {
+    "split": "test",
+    "ko": [
+      "열차 시간표",
+      "열차 시간표를 대조하고 있어요.",
+      "막차 시간이 바뀌었어요."
+    ],
+    "en": [
+      "train timetable",
+      "I’m comparing train timetables.",
+      "The last train time has changed."
+    ],
+    "ja": [
+      "列車の時刻表",
+      "列車の時刻表を照合しています。",
+      "終電の時刻が変わりました。"
+    ],
+    "zh": [
+      "列车时刻表",
+      "正在核对列车时刻表。",
+      "末班车的时间变了。"
+    ]
+  },
+  "charts": {
+    "split": "test",
+    "ko": [
+      "월별 그래프",
+      "월별 그래프를 검토하고 있어요.",
+      "세로축에 단위가 빠졌어요."
+    ],
+    "en": [
+      "monthly chart",
+      "I’m reviewing the monthly chart.",
+      "The vertical axis has no unit."
+    ],
+    "ja": [
+      "月別グラフ",
+      "月別グラフを確認しています。",
+      "縦軸に単位がありません。"
+    ],
+    "zh": [
+      "月度图表",
+      "正在检查月度图表。",
+      "纵轴缺少单位。"
+    ]
+  },
+  "archives": {
+    "split": "test",
+    "ko": [
+      "압축 파일",
+      "압축 파일의 내용을 살펴보고 있어요.",
+      "빈 폴더가 하나 있어요."
+    ],
+    "en": [
+      "archive",
+      "I’m inspecting the archive.",
+      "One folder is empty."
+    ],
+    "ja": [
+      "圧縮ファイル",
+      "圧縮ファイルの中身を調べています。",
+      "空のフォルダーが一つあります。"
+    ],
+    "zh": [
+      "压缩包",
+      "正在查看压缩包的内容。",
+      "其中有一个空文件夹。"
+    ]
+  }
+}

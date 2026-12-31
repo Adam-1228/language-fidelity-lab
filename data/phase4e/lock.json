@@ -1,0 +1,36 @@
+{
+  "baseline": "e6d93508a135a5495513019e94a5d78353645ffb",
+  "browser": "Chrome 159.0.8154.113",
+  "versions": {
+    "node": "24.14.0",
+    "python": "3.13.13",
+    "torch": "2.11.0+cpu",
+    "transformers": "5.12.1"
+  },
+  "files": {
+    "data/natural/registry.json": "cd894417ef0e2681c3b657ed5c72d2c3e1cf1eab908cb7ba077b3af6b67442ce",
+    "data/phase4d/model.json": "600e81ae4a940dd16a9965f586cbd9b3cca477de472928905320a481cbd0f6b8",
+    "data/phase4e/design.json": "2a7a8837abb727eda84e44186add43fcff303e19d7939a0c9420cd0829b229e5",
+    "docs/phase-4e-protocol.md": "052f69fd9ce2d237d3160bed8df0b6579a6875e608b534d4c234f9871b3e2dc3",
+    "fidelity/state.py": "32018b31862cd738472ba483d1249535373d0b966975bd2d3ca81ae2dec6319e",
+    "fidelity/worker.py": "a4de0539be25aee290590ff99e71686cb1113d8a5930679db3d117462619655a",
+    "lab/phase4d.py": "f39ee591ffa908acd8874f66d800388088964f904e3ce35b47f59b9263db0ab3",
+    "lab/phase4d_source.py": "5a08094cb42bf6a280b530765325292204a3aa066ec52ef7997b35e13e91ab5f",
+    "lab/provenance_scan.py": "3a115c00bacf43a7990b75c3360c7ce580b642016f3a2c1a1e5dfab0dd6fe1a8",
+    "recovery/charset.mjs": "6e48546e756adc0ffb6e3cd6c1789d5f7eb74528428d6e977b43d46315bc0ab8",
+    "recovery/detect.mjs": "20c3123c460a8c637b33b936705d93b4ce64c752beb93a14d5a41370b4a62397",
+    "selective/__init__.py": "7d8ad9f33aa7bc014b5b256397b2173770677085aa75bbb8cd4ca2d938f134c0",
+    "selective/design.py": "54784f3bcee755a388d879bed228678295dab48210bc5b5a228b810d9841bd21",
+    "selective/frames.mjs": "587532bfa10942568706f7d08b8d3298ac26c551b2a24b35b9404c983c8d3c2e",
+    "selective/guard.mjs": "3efd0b0b3262e0a2c0209e41a872420219402494a7252b5de26c7c35e1b9639d",
+    "selective/observe_run.py": "a45f2b01f04bc41f9306eb37b358f82ba6d6df601e27a925eecf80fe11a4917a",
+    "selective/observer.py": "b7f69c57c0b194fa15bfaf91c218a6d69d49c0dc0993e8f40f7828f308cb3b62",
+    "selective/project.mjs": "11f1c17289be273cf8b9c11585c191a80dd832c86df50e6f6f50ea7937577e7c",
+    "selective/regression.py": "26060ab3b2c9b2e86edf0f64eecd4f75a49bc9b3b81536a993b599ecc0b080fb",
+    "selective/render.py": "8f9817dfee5e839d6e407d5b80e3004adb174ecf6ba4ceedcbf1ae30bf283838",
+    "selective/status.mjs": "1bf8c2fd5b9f95ef1bc6a565061a89551e1531764664ff3e10fb9966d2a52c55",
+    "selective/translate.py": "732e26e64fd5a7265bd765af1f60a97e8f73bba9a0d0926bb2a52e7c67aa843d",
+    "tests/test_phase4e.mjs": "516da450d8c1183abc0ecb51c60c587bad42a80dc3fe8ba8829e31284841ed3c",
+    "tests/test_phase4e.py": "fcb0580605711d17a17fb4c16271e4c8b980c6d8e40f968e2b7de6fd14f16bcf"
+  }
+}

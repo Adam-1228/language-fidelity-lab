@@ -1,0 +1,336 @@
+{
+  "batches": [
+    [
+      {
+        "i": 0,
+        "candidate": "방금  파일을 먼저 저장하고 그다음에 검사했어. 재시도는 최대 3번 할게. 승인 전에는 삭제하지 않을게.",
+        "count": 69,
+        "reads": 0,
+        "writes": [
+          "방금 foil.csv 파일을 먼저 저장하고 그다음에 검사했어. 재시도는 최대 3번 할게. 승인 전에는 삭제하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 6000,
+        "verify": 2200,
+        "ui": 117200,
+        "elapsed_us": 153485
+      },
+      {
+        "i": 1,
+        "candidate": "방금  파일을 먼저 저장하고 그다음에 검사했어. 재시도는 최대 3번 할게. 승인 전에는 삭제하지 않을게.",
+        "count": 69,
+        "reads": 0,
+        "writes": [
+          "방금 foil.csv 파일을 먼저 저장하고 그다음에 검사했어. 재시도는 최대 3번 할게. 승인 전에는 삭제하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 3100,
+        "verify": 200,
+        "ui": 23400,
+        "elapsed_us": 26841
+      }
+    ],
+    [
+      {
+        "i": 0,
+        "candidate": "분 전 wave.zip 파일을 먼저 검사하고 그다음에 복사했어. 재시도는 정확히 4번 할게. 오류가 있으면 게시하지 않을게.",
+        "count": 73,
+        "reads": 0,
+        "writes": [
+          "2분 전 wave.zip 파일을 먼저 검사하고 그다음에 복사했어. 재시도는 정확히 4번 할게. 오류가 있으면 게시하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 4500,
+        "verify": 1900,
+        "ui": 138200,
+        "elapsed_us": 177735
+      },
+      {
+        "i": 1,
+        "candidate": "분 전 wave.zip 파일을 먼저 검사하고 그다음에 복사했어. 재시도는 정확히 4번 할게. 오류가 있으면 게시하지 않을게.",
+        "count": 73,
+        "reads": 0,
+        "writes": [
+          "2분 전 wave.zip 파일을 먼저 검사하고 그다음에 복사했어. 재시도는 정확히 4번 할게. 오류가 있으면 게시하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 3600,
+        "verify": 100,
+        "ui": 27200,
+        "elapsed_us": 30679
+      }
+    ],
+    [
+      {
+        "i": 0,
+        "candidate": "5분 뒤  파일을 먼저 백업하고 그다음에 압축할 예정이야. 재시도는 정확히 2번 할게. 취소 요청이 오면 업로드하지 않을게.",
+        "count": 79,
+        "reads": 0,
+        "writes": [
+          "5분 뒤 ash.txt 파일을 먼저 백업하고 그다음에 압축할 예정이야. 재시도는 정확히 2번 할게. 취소 요청이 오면 업로드하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 5800,
+        "verify": 1900,
+        "ui": 72700,
+        "elapsed_us": 112061
+      },
+      {
+        "i": 1,
+        "candidate": "5분 뒤  파일을 먼저 백업하고 그다음에 압축할 예정이야. 재시도는 정확히 2번 할게. 취소 요청이 오면 업로드하지 않을게.",
+        "count": 79,
+        "reads": 0,
+        "writes": [
+          "5분 뒤 ash.txt 파일을 먼저 백업하고 그다음에 압축할 예정이야. 재시도는 정확히 2번 할게. 취소 요청이 오면 업로드하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 2200,
+        "verify": 200,
+        "ui": 17500,
+        "elapsed_us": 20362
+      }
+    ],
+    [
+      {
+        "i": 0,
+        "candidate": "방금 pond.log 파일을 먼저 복사하고 그다음에 암호화했어. 재시도는 최대 번 할게. 검증에 실패하면 전송하지 않을게.",
+        "count": 72,
+        "reads": 0,
+        "writes": [
+          "방금 pond.log 파일을 먼저 복사하고 그다음에 암호화했어. 재시도는 최대 1번 할게. 검증에 실패하면 전송하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 4800,
+        "verify": 2000,
+        "ui": 127600,
+        "elapsed_us": 161204
+      },
+      {
+        "i": 1,
+        "candidate": "방금 pond.log 파일을 먼저 복사하고 그다음에 암호화했어. 재시도는 최대 번 할게. 검증에 실패하면 전송하지 않을게.",
+        "count": 72,
+        "reads": 0,
+        "writes": [
+          "방금 pond.log 파일을 먼저 복사하고 그다음에 암호화했어. 재시도는 최대 1번 할게. 검증에 실패하면 전송하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 3200,
+        "verify": 100,
+        "ui": 27700,
+        "elapsed_us": 29993
+      }
+    ],
+    [
+      {
+        "i": 0,
+        "candidate": "9분 전  파일을 먼저 변환하고 그다음에 저장했어. 재시도는 최대 5번 할게. 오류가 있으면 게시하지 않을게.",
+        "count": 71,
+        "reads": 0,
+        "writes": [
+          "9분 전 moss.md 파일을 먼저 변환하고 그다음에 저장했어. 재시도는 최대 5번 할게. 오류가 있으면 게시하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 4600,
+        "verify": 1300,
+        "ui": 136600,
+        "elapsed_us": 180894
+      },
+      {
+        "i": 1,
+        "candidate": "9분 전  파일을 먼저 변환하고 그다음에 저장했어. 재시도는 최대 5번 할게. 오류가 있으면 게시하지 않을게.",
+        "count": 71,
+        "reads": 0,
+        "writes": [
+          "9분 전 moss.md 파일을 먼저 변환하고 그다음에 저장했어. 재시도는 최대 5번 할게. 오류가 있으면 게시하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 3700,
+        "verify": 300,
+        "ui": 29600,
+        "elapsed_us": 32744
+      }
+    ],
+    [
+      {
+        "i": 0,
+        "candidate": "분 뒤 sand.csv 파일을 먼저 저장하고 그다음에 백업할 예정이야. 재시도는 정확히 2번 할게. 승인 전에는 삭제하지 않을게.",
+        "count": 76,
+        "reads": 0,
+        "writes": [
+          "7분 뒤 sand.csv 파일을 먼저 저장하고 그다음에 백업할 예정이야. 재시도는 정확히 2번 할게. 승인 전에는 삭제하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 4400,
+        "verify": 1700,
+        "ui": 122400,
+        "elapsed_us": 156932
+      },
+      {
+        "i": 1,
+        "candidate": "분 뒤 sand.csv 파일을 먼저 저장하고 그다음에 백업할 예정이야. 재시도는 정확히 2번 할게. 승인 전에는 삭제하지 않을게.",
+        "count": 76,
+        "reads": 0,
+        "writes": [
+          "7분 뒤 sand.csv 파일을 먼저 저장하고 그다음에 백업할 예정이야. 재시도는 정확히 2번 할게. 승인 전에는 삭제하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 4100,
+        "verify": 200,
+        "ui": 17300,
+        "elapsed_us": 19941
+      }
+    ],
+    [
+      {
+        "i": 0,
+        "candidate": "방금  파일을 먼저 서명하고 그다음에 암호화했어. 재시도는 정확히 4번 할게. 검증에 실패하면 전송하지 않을게.",
+        "count": 73,
+        "reads": 0,
+        "writes": [
+          "방금 pine.bin 파일을 먼저 서명하고 그다음에 암호화했어. 재시도는 정확히 4번 할게. 검증에 실패하면 전송하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 4000,
+        "verify": 1200,
+        "ui": 16900,
+        "elapsed_us": 55591
+      },
+      {
+        "i": 1,
+        "candidate": "방금  파일을 먼저 서명하고 그다음에 암호화했어. 재시도는 정확히 4번 할게. 검증에 실패하면 전송하지 않을게.",
+        "count": 73,
+        "reads": 0,
+        "writes": [
+          "방금 pine.bin 파일을 먼저 서명하고 그다음에 암호화했어. 재시도는 정확히 4번 할게. 검증에 실패하면 전송하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 2800,
+        "verify": 400,
+        "ui": 112600,
+        "elapsed_us": 116076
+      }
+    ],
+    [
+      {
+        "i": 0,
+        "candidate": "분 전 lamp.dat 파일을 먼저 암호화하고 그다음에 서명했어. 재시도는 최대 3번 할게. 취소 요청이 오면 업로드하지 않을게.",
+        "count": 76,
+        "reads": 0,
+        "writes": [
+          "6분 전 lamp.dat 파일을 먼저 암호화하고 그다음에 서명했어. 재시도는 최대 3번 할게. 취소 요청이 오면 업로드하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 4600,
+        "verify": 1500,
+        "ui": 19100,
+        "elapsed_us": 58913
+      },
+      {
+        "i": 1,
+        "candidate": "분 전 lamp.dat 파일을 먼저 암호화하고 그다음에 서명했어. 재시도는 최대 3번 할게. 취소 요청이 오면 업로드하지 않을게.",
+        "count": 76,
+        "reads": 0,
+        "writes": [
+          "6분 전 lamp.dat 파일을 먼저 암호화하고 그다음에 서명했어. 재시도는 최대 3번 할게. 취소 요청이 오면 업로드하지 않을게."
+        ],
+        "first": true,
+        "second": true,
+        "action": "repair",
+        "via": "primary",
+        "filter": 2600,
+        "verify": 200,
+        "ui": 126800,
+        "elapsed_us": 130143
+      }
+    ]
+  ],
+  "summary": {
+    "first": {
+      "n": 8,
+      "safe": 8,
+      "within": 2,
+      "us": [
+        153485,
+        177735,
+        112061,
+        161204,
+        180894,
+        156932,
+        55591,
+        58913
+      ],
+      "ms": {
+        "p50": 153.485,
+        "p95": 180.894,
+        "p99": 180.894,
+        "max": 180.894
+      }
+    },
+    "second": {
+      "n": 8,
+      "safe": 8,
+      "within": 6,
+      "us": [
+        26841,
+        30679,
+        20362,
+        29993,
+        32744,
+        19941,
+        116076,
+        130143
+      ],
+      "ms": {
+        "p50": 29.993,
+        "p95": 130.143,
+        "p99": 130.143,
+        "max": 130.143
+      }
+    }
+  }
+}

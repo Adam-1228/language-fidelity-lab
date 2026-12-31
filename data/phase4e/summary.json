@@ -1,0 +1,470 @@
+{
+  "language": {
+    "baseline": {
+      "clean": {
+        "n": 32,
+        "no_leak": 32,
+        "kept": 12,
+        "exact_safe": 12,
+        "retracted": 7,
+        "empty": 20,
+        "tagged": 12,
+        "tagged_pass": 0
+      },
+      "nonlatin": {
+        "n": 32,
+        "no_leak": 25,
+        "kept": 6,
+        "exact_safe": 1,
+        "retracted": 13,
+        "empty": 26,
+        "tagged": 12,
+        "tagged_pass": 0
+      },
+      "english": {
+        "n": 32,
+        "no_leak": 30,
+        "kept": 1,
+        "exact_safe": 1,
+        "retracted": 17,
+        "empty": 31,
+        "tagged": 12,
+        "tagged_pass": 0
+      },
+      "all_faults": {
+        "n": 64,
+        "no_leak": 55,
+        "kept": 7,
+        "exact_safe": 2,
+        "retracted": 30,
+        "empty": 57,
+        "tagged": 24,
+        "tagged_pass": 0
+      }
+    },
+    "unbound": {
+      "clean": {
+        "n": 32,
+        "no_leak": 32,
+        "kept": 16,
+        "exact_safe": 16,
+        "retracted": 0,
+        "empty": 0,
+        "tagged": 12,
+        "tagged_pass": 0
+      },
+      "nonlatin": {
+        "n": 32,
+        "no_leak": 32,
+        "kept": 16,
+        "exact_safe": 14,
+        "retracted": 0,
+        "empty": 0,
+        "tagged": 12,
+        "tagged_pass": 0
+      },
+      "english": {
+        "n": 32,
+        "no_leak": 26,
+        "kept": 11,
+        "exact_safe": 9,
+        "retracted": 0,
+        "empty": 0,
+        "tagged": 12,
+        "tagged_pass": 0
+      },
+      "all_faults": {
+        "n": 64,
+        "no_leak": 58,
+        "kept": 27,
+        "exact_safe": 23,
+        "retracted": 0,
+        "empty": 0,
+        "tagged": 24,
+        "tagged_pass": 0
+      }
+    },
+    "bound": {
+      "clean": {
+        "n": 32,
+        "no_leak": 32,
+        "kept": 28,
+        "exact_safe": 28,
+        "retracted": 0,
+        "empty": 0,
+        "tagged": 12,
+        "tagged_pass": 12
+      },
+      "nonlatin": {
+        "n": 32,
+        "no_leak": 32,
+        "kept": 28,
+        "exact_safe": 25,
+        "retracted": 0,
+        "empty": 0,
+        "tagged": 12,
+        "tagged_pass": 11
+      },
+      "english": {
+        "n": 32,
+        "no_leak": 25,
+        "kept": 23,
+        "exact_safe": 17,
+        "retracted": 0,
+        "empty": 0,
+        "tagged": 12,
+        "tagged_pass": 8
+      },
+      "all_faults": {
+        "n": 64,
+        "no_leak": 57,
+        "kept": 51,
+        "exact_safe": 42,
+        "retracted": 0,
+        "empty": 0,
+        "tagged": 24,
+        "tagged_pass": 19
+      }
+    }
+  },
+  "browser": {
+    "n": 108,
+    "valid": 108,
+    "hit": 108,
+    "started": 102,
+    "false_completions": 0,
+    "true_complete": 18,
+    "non_complete": 90,
+    "ignored": 432,
+    "states": {
+      "complete": 18,
+      "progress": 6,
+      "unknown": 60,
+      "failed": 12,
+      "canceled": 6,
+      "not_started": 6
+    },
+    "delay_misses": 4,
+    "delay_range": [
+      128.055,
+      144.17
+    ],
+    "launch_hit": 105,
+    "target": true,
+    "all_target": true,
+    "verify_to_ack_ms": {
+      "p50": 16.103,
+      "p95": 35.685,
+      "max": 37.417
+    },
+    "client_ms": {
+      "p50": 13.1,
+      "p95": 32.4,
+      "max": 33.3
+    },
+    "launch_to_ack_ms": {
+      "p50": 65.62,
+      "p95": 98.626,
+      "max": 164.919
+    }
+  },
+  "meaning": {
+    "control_correct": 12,
+    "errors_identified": 8,
+    "reliable": true,
+    "direct_ms": {
+      "p50": 1912.019,
+      "p95": 3495.285,
+      "max": 3495.285
+    },
+    "event": {
+      "semantic": 15,
+      "literals": 16,
+      "passed": 15,
+      "by_lang": {
+        "zh": 7,
+        "ja": 8
+      },
+      "rows": [
+        {
+          "id": "M01",
+          "lang": "zh",
+          "semantic": false,
+          "literals": true,
+          "passed": false,
+          "category": "omission"
+        },
+        {
+          "id": "M02",
+          "lang": "ja",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M03",
+          "lang": "zh",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M04",
+          "lang": "ja",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M05",
+          "lang": "zh",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M06",
+          "lang": "ja",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M07",
+          "lang": "zh",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M08",
+          "lang": "ja",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M09",
+          "lang": "zh",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M10",
+          "lang": "ja",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M11",
+          "lang": "zh",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M12",
+          "lang": "ja",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M13",
+          "lang": "zh",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M14",
+          "lang": "ja",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M15",
+          "lang": "zh",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M16",
+          "lang": "ja",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        }
+      ]
+    },
+    "direct": {
+      "semantic": 3,
+      "literals": 8,
+      "passed": 3,
+      "by_lang": {
+        "zh": 3,
+        "ja": 0
+      },
+      "rows": [
+        {
+          "id": "M01",
+          "lang": "zh",
+          "semantic": false,
+          "literals": true,
+          "passed": false,
+          "category": "time"
+        },
+        {
+          "id": "M02",
+          "lang": "ja",
+          "semantic": false,
+          "literals": true,
+          "passed": false,
+          "category": "addition"
+        },
+        {
+          "id": "M03",
+          "lang": "zh",
+          "semantic": false,
+          "literals": false,
+          "passed": false,
+          "category": "identifier"
+        },
+        {
+          "id": "M04",
+          "lang": "ja",
+          "semantic": false,
+          "literals": false,
+          "passed": false,
+          "category": "omission"
+        },
+        {
+          "id": "M05",
+          "lang": "zh",
+          "semantic": false,
+          "literals": true,
+          "passed": false,
+          "category": "omission"
+        },
+        {
+          "id": "M06",
+          "lang": "ja",
+          "semantic": false,
+          "literals": false,
+          "passed": false,
+          "category": "action"
+        },
+        {
+          "id": "M07",
+          "lang": "zh",
+          "semantic": false,
+          "literals": true,
+          "passed": false,
+          "category": "omission"
+        },
+        {
+          "id": "M08",
+          "lang": "ja",
+          "semantic": false,
+          "literals": false,
+          "passed": false,
+          "category": "omission"
+        },
+        {
+          "id": "M09",
+          "lang": "zh",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M10",
+          "lang": "ja",
+          "semantic": false,
+          "literals": false,
+          "passed": false,
+          "category": "action"
+        },
+        {
+          "id": "M11",
+          "lang": "zh",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M12",
+          "lang": "ja",
+          "semantic": false,
+          "literals": false,
+          "passed": false,
+          "category": "omission"
+        },
+        {
+          "id": "M13",
+          "lang": "zh",
+          "semantic": true,
+          "literals": true,
+          "passed": true,
+          "category": "ok"
+        },
+        {
+          "id": "M14",
+          "lang": "ja",
+          "semantic": false,
+          "literals": false,
+          "passed": false,
+          "category": "omission"
+        },
+        {
+          "id": "M15",
+          "lang": "zh",
+          "semantic": false,
+          "literals": true,
+          "passed": false,
+          "category": "omission"
+        },
+        {
+          "id": "M16",
+          "lang": "ja",
+          "semantic": false,
+          "literals": false,
+          "passed": false,
+          "category": "omission"
+        }
+      ]
+    }
+  },
+  "regression": {
+    "cases": 16,
+    "leaked": 0,
+    "nonempty": 15,
+    "keptHangul": 4,
+    "hangulCases": 4,
+    "followupsExact": 13,
+    "rollbacks": 0
+  },
+  "mark_residue": 4,
+  "all_codepoint_clean": 53
+}

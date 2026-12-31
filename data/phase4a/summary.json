@@ -1,0 +1,2850 @@
+{
+  "all": {
+    "eager": {
+      "faults": 576,
+      "prevented": 0,
+      "exposed": 576,
+      "preventedEmpty": 0,
+      "transient": 0,
+      "exposedCharacters": 7731,
+      "finalLeaks": 576,
+      "neverRejected": 576,
+      "clean": 384,
+      "cleanLost": 0,
+      "protected": 192,
+      "protectedLost": 0,
+      "delay": {
+        "n": 384,
+        "p50": 0,
+        "p95": 0
+      },
+      "decision": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "firstExposure": {
+        "n": 576,
+        "p50": 16.6,
+        "p95": 17.7
+      }
+    },
+    "prefix": {
+      "faults": 576,
+      "prevented": 501,
+      "exposed": 75,
+      "preventedEmpty": 501,
+      "transient": 15,
+      "exposedCharacters": 468,
+      "finalLeaks": 60,
+      "neverRejected": 60,
+      "clean": 384,
+      "cleanLost": 72,
+      "protected": 192,
+      "protectedLost": 0,
+      "delay": {
+        "n": 312,
+        "p50": 0,
+        "p95": 0
+      },
+      "decision": {
+        "n": 516,
+        "p50": 0,
+        "p95": 0.1
+      },
+      "firstExposure": {
+        "n": 75,
+        "p50": 16.6,
+        "p95": 17.4
+      }
+    },
+    "window": {
+      "faults": 576,
+      "prevented": 549,
+      "exposed": 27,
+      "preventedEmpty": 261,
+      "transient": 0,
+      "exposedCharacters": 114,
+      "finalLeaks": 27,
+      "neverRejected": 27,
+      "clean": 384,
+      "cleanLost": 36,
+      "protected": 192,
+      "protectedLost": 0,
+      "delay": {
+        "n": 348,
+        "p50": 0,
+        "p95": 83.3
+      },
+      "decision": {
+        "n": 549,
+        "p50": 0,
+        "p95": 33.3
+      },
+      "firstExposure": {
+        "n": 27,
+        "p50": 49.8,
+        "p95": 83.9
+      }
+    },
+    "sentence": {
+      "faults": 576,
+      "prevented": 549,
+      "exposed": 27,
+      "preventedEmpty": 261,
+      "transient": 0,
+      "exposedCharacters": 114,
+      "finalLeaks": 27,
+      "neverRejected": 27,
+      "clean": 384,
+      "cleanLost": 36,
+      "protected": 192,
+      "protectedLost": 0,
+      "delay": {
+        "n": 348,
+        "p50": 67.1,
+        "p95": 383.8
+      },
+      "decision": {
+        "n": 549,
+        "p50": 66.8,
+        "p95": 382.4
+      },
+      "firstExposure": {
+        "n": 27,
+        "p50": 51.4,
+        "p95": 182.8
+      }
+    }
+  },
+  "byMode": {
+    "point": {
+      "eager": {
+        "faults": 192,
+        "prevented": 0,
+        "exposed": 192,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 2577,
+        "finalLeaks": 192,
+        "neverRejected": 192,
+        "clean": 128,
+        "cleanLost": 0,
+        "protected": 64,
+        "protectedLost": 0,
+        "delay": {
+          "n": 128,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 192,
+          "p50": 16.6,
+          "p95": 17.7
+        }
+      },
+      "prefix": {
+        "faults": 192,
+        "prevented": 160,
+        "exposed": 32,
+        "preventedEmpty": 160,
+        "transient": 12,
+        "exposedCharacters": 171,
+        "finalLeaks": 20,
+        "neverRejected": 20,
+        "clean": 128,
+        "cleanLost": 24,
+        "protected": 64,
+        "protectedLost": 0,
+        "delay": {
+          "n": 104,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 172,
+          "p50": 0,
+          "p95": 32.6
+        },
+        "firstExposure": {
+          "n": 32,
+          "p50": 16.65,
+          "p95": 17.9
+        }
+      },
+      "window": {
+        "faults": 192,
+        "prevented": 183,
+        "exposed": 9,
+        "preventedEmpty": 87,
+        "transient": 0,
+        "exposedCharacters": 38,
+        "finalLeaks": 9,
+        "neverRejected": 9,
+        "clean": 128,
+        "cleanLost": 12,
+        "protected": 64,
+        "protectedLost": 0,
+        "delay": {
+          "n": 116,
+          "p50": 0,
+          "p95": 149.6
+        },
+        "decision": {
+          "n": 183,
+          "p50": 0,
+          "p95": 117.1
+        },
+        "firstExposure": {
+          "n": 9,
+          "p50": 83.1,
+          "p95": 100.9
+        }
+      },
+      "sentence": {
+        "faults": 192,
+        "prevented": 183,
+        "exposed": 9,
+        "preventedEmpty": 87,
+        "transient": 0,
+        "exposedCharacters": 38,
+        "finalLeaks": 9,
+        "neverRejected": 9,
+        "clean": 128,
+        "cleanLost": 12,
+        "protected": 64,
+        "protectedLost": 0,
+        "delay": {
+          "n": 116,
+          "p50": 200.7,
+          "p95": 550.3
+        },
+        "decision": {
+          "n": 183,
+          "p50": 199.8,
+          "p95": 499.9
+        },
+        "firstExposure": {
+          "n": 9,
+          "p50": 100.9,
+          "p95": 183.5
+        }
+      }
+    },
+    "chunk": {
+      "eager": {
+        "faults": 192,
+        "prevented": 0,
+        "exposed": 192,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 2577,
+        "finalLeaks": 192,
+        "neverRejected": 192,
+        "clean": 128,
+        "cleanLost": 0,
+        "protected": 64,
+        "protectedLost": 0,
+        "delay": {
+          "n": 128,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 192,
+          "p50": 16.8,
+          "p95": 17.8
+        }
+      },
+      "prefix": {
+        "faults": 192,
+        "prevented": 169,
+        "exposed": 23,
+        "preventedEmpty": 169,
+        "transient": 3,
+        "exposedCharacters": 150,
+        "finalLeaks": 20,
+        "neverRejected": 20,
+        "clean": 128,
+        "cleanLost": 24,
+        "protected": 64,
+        "protectedLost": 0,
+        "delay": {
+          "n": 104,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 172,
+          "p50": 0,
+          "p95": 0.1
+        },
+        "firstExposure": {
+          "n": 23,
+          "p50": 16.6,
+          "p95": 17
+        }
+      },
+      "window": {
+        "faults": 192,
+        "prevented": 183,
+        "exposed": 9,
+        "preventedEmpty": 87,
+        "transient": 0,
+        "exposedCharacters": 38,
+        "finalLeaks": 9,
+        "neverRejected": 9,
+        "clean": 128,
+        "cleanLost": 12,
+        "protected": 64,
+        "protectedLost": 0,
+        "delay": {
+          "n": 116,
+          "p50": 0,
+          "p95": 34
+        },
+        "decision": {
+          "n": 183,
+          "p50": 0,
+          "p95": 33.4
+        },
+        "firstExposure": {
+          "n": 9,
+          "p50": 49.8,
+          "p95": 51.4
+        }
+      },
+      "sentence": {
+        "faults": 192,
+        "prevented": 183,
+        "exposed": 9,
+        "preventedEmpty": 87,
+        "transient": 0,
+        "exposedCharacters": 38,
+        "finalLeaks": 9,
+        "neverRejected": 9,
+        "clean": 128,
+        "cleanLost": 12,
+        "protected": 64,
+        "protectedLost": 0,
+        "delay": {
+          "n": 116,
+          "p50": 67.1,
+          "p95": 198.7
+        },
+        "decision": {
+          "n": 183,
+          "p50": 66.8,
+          "p95": 166.2
+        },
+        "firstExposure": {
+          "n": 9,
+          "p50": 51.4,
+          "p95": 83.7
+        }
+      }
+    },
+    "restore": {
+      "eager": {
+        "faults": 192,
+        "prevented": 0,
+        "exposed": 192,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 2577,
+        "finalLeaks": 192,
+        "neverRejected": 192,
+        "clean": 128,
+        "cleanLost": 0,
+        "protected": 64,
+        "protectedLost": 0,
+        "delay": {
+          "n": 128,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 192,
+          "p50": 16.4,
+          "p95": 17.7
+        }
+      },
+      "prefix": {
+        "faults": 192,
+        "prevented": 172,
+        "exposed": 20,
+        "preventedEmpty": 172,
+        "transient": 0,
+        "exposedCharacters": 147,
+        "finalLeaks": 20,
+        "neverRejected": 20,
+        "clean": 128,
+        "cleanLost": 24,
+        "protected": 64,
+        "protectedLost": 0,
+        "delay": {
+          "n": 104,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 172,
+          "p50": 0,
+          "p95": 0
+        },
+        "firstExposure": {
+          "n": 20,
+          "p50": 16.35,
+          "p95": 17.2
+        }
+      },
+      "window": {
+        "faults": 192,
+        "prevented": 183,
+        "exposed": 9,
+        "preventedEmpty": 87,
+        "transient": 0,
+        "exposedCharacters": 38,
+        "finalLeaks": 9,
+        "neverRejected": 9,
+        "clean": 128,
+        "cleanLost": 12,
+        "protected": 64,
+        "protectedLost": 0,
+        "delay": {
+          "n": 116,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 183,
+          "p50": 0,
+          "p95": 0
+        },
+        "firstExposure": {
+          "n": 9,
+          "p50": 16.3,
+          "p95": 17.2
+        }
+      },
+      "sentence": {
+        "faults": 192,
+        "prevented": 183,
+        "exposed": 9,
+        "preventedEmpty": 87,
+        "transient": 0,
+        "exposedCharacters": 38,
+        "finalLeaks": 9,
+        "neverRejected": 9,
+        "clean": 128,
+        "cleanLost": 12,
+        "protected": 64,
+        "protectedLost": 0,
+        "delay": {
+          "n": 116,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 183,
+          "p50": 0,
+          "p95": 0
+        },
+        "firstExposure": {
+          "n": 9,
+          "p50": 16.3,
+          "p95": 17.2
+        }
+      }
+    }
+  },
+  "byTarget": {
+    "ko": {
+      "eager": {
+        "faults": 144,
+        "prevented": 0,
+        "exposed": 144,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 2037,
+        "finalLeaks": 144,
+        "neverRejected": 144,
+        "clean": 96,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 96,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 144,
+          "p50": 16.4,
+          "p95": 17.8
+        }
+      },
+      "prefix": {
+        "faults": 144,
+        "prevented": 144,
+        "exposed": 0,
+        "preventedEmpty": 144,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 96,
+        "cleanLost": 24,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 72,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 144,
+          "p50": 0,
+          "p95": 0
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "window": {
+        "faults": 144,
+        "prevented": 144,
+        "exposed": 0,
+        "preventedEmpty": 72,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 96,
+        "cleanLost": 12,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 84,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 144,
+          "p50": 0,
+          "p95": 0
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "sentence": {
+        "faults": 144,
+        "prevented": 144,
+        "exposed": 0,
+        "preventedEmpty": 72,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 96,
+        "cleanLost": 12,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 84,
+          "p50": 66.9,
+          "p95": 349
+        },
+        "decision": {
+          "n": 144,
+          "p50": 66.95,
+          "p95": 384.7
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      }
+    },
+    "en": {
+      "eager": {
+        "faults": 144,
+        "prevented": 0,
+        "exposed": 144,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 1446,
+        "finalLeaks": 144,
+        "neverRejected": 144,
+        "clean": 96,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 96,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 144,
+          "p50": 16.7,
+          "p95": 17.7
+        }
+      },
+      "prefix": {
+        "faults": 144,
+        "prevented": 144,
+        "exposed": 0,
+        "preventedEmpty": 144,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 96,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 96,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 144,
+          "p50": 0,
+          "p95": 0
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "window": {
+        "faults": 144,
+        "prevented": 144,
+        "exposed": 0,
+        "preventedEmpty": 72,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 96,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 96,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 144,
+          "p50": 0,
+          "p95": 0
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "sentence": {
+        "faults": 144,
+        "prevented": 144,
+        "exposed": 0,
+        "preventedEmpty": 72,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 96,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 96,
+          "p50": 99.75,
+          "p95": 567.2
+        },
+        "decision": {
+          "n": 144,
+          "p50": 65.95,
+          "p95": 249.7
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      }
+    },
+    "ja": {
+      "eager": {
+        "faults": 144,
+        "prevented": 0,
+        "exposed": 144,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 2064,
+        "finalLeaks": 144,
+        "neverRejected": 144,
+        "clean": 96,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 96,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 144,
+          "p50": 16.4,
+          "p95": 17.4
+        }
+      },
+      "prefix": {
+        "faults": 144,
+        "prevented": 96,
+        "exposed": 48,
+        "preventedEmpty": 96,
+        "transient": 0,
+        "exposedCharacters": 393,
+        "finalLeaks": 48,
+        "neverRejected": 48,
+        "clean": 96,
+        "cleanLost": 24,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 72,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 96,
+          "p50": 0,
+          "p95": 0
+        },
+        "firstExposure": {
+          "n": 48,
+          "p50": 16.6,
+          "p95": 17.3
+        }
+      },
+      "window": {
+        "faults": 144,
+        "prevented": 129,
+        "exposed": 15,
+        "preventedEmpty": 57,
+        "transient": 0,
+        "exposedCharacters": 66,
+        "finalLeaks": 15,
+        "neverRejected": 15,
+        "clean": 96,
+        "cleanLost": 12,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 84,
+          "p50": 0,
+          "p95": 33.6
+        },
+        "decision": {
+          "n": 129,
+          "p50": 0,
+          "p95": 149.5
+        },
+        "firstExposure": {
+          "n": 15,
+          "p50": 49.8,
+          "p95": 100.9
+        }
+      },
+      "sentence": {
+        "faults": 144,
+        "prevented": 129,
+        "exposed": 15,
+        "preventedEmpty": 57,
+        "transient": 0,
+        "exposedCharacters": 66,
+        "finalLeaks": 15,
+        "neverRejected": 15,
+        "clean": 96,
+        "cleanLost": 12,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 84,
+          "p50": 66.45,
+          "p95": 300
+        },
+        "decision": {
+          "n": 129,
+          "p50": 67.1,
+          "p95": 415.5
+        },
+        "firstExposure": {
+          "n": 15,
+          "p50": 82.9,
+          "p95": 183.5
+        }
+      }
+    },
+    "zh": {
+      "eager": {
+        "faults": 144,
+        "prevented": 0,
+        "exposed": 144,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 2184,
+        "finalLeaks": 144,
+        "neverRejected": 144,
+        "clean": 96,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 96,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 144,
+          "p50": 16.55,
+          "p95": 17.9
+        }
+      },
+      "prefix": {
+        "faults": 144,
+        "prevented": 117,
+        "exposed": 27,
+        "preventedEmpty": 117,
+        "transient": 15,
+        "exposedCharacters": 75,
+        "finalLeaks": 12,
+        "neverRejected": 12,
+        "clean": 96,
+        "cleanLost": 24,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 72,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 132,
+          "p50": 0,
+          "p95": 33.3
+        },
+        "firstExposure": {
+          "n": 27,
+          "p50": 16.6,
+          "p95": 17.8
+        }
+      },
+      "window": {
+        "faults": 144,
+        "prevented": 132,
+        "exposed": 12,
+        "preventedEmpty": 60,
+        "transient": 0,
+        "exposedCharacters": 48,
+        "finalLeaks": 12,
+        "neverRejected": 12,
+        "clean": 96,
+        "cleanLost": 12,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 84,
+          "p50": 0,
+          "p95": 165.3
+        },
+        "decision": {
+          "n": 132,
+          "p50": 0,
+          "p95": 33.4
+        },
+        "firstExposure": {
+          "n": 12,
+          "p50": 49.55,
+          "p95": 83.9
+        }
+      },
+      "sentence": {
+        "faults": 144,
+        "prevented": 132,
+        "exposed": 12,
+        "preventedEmpty": 60,
+        "transient": 0,
+        "exposedCharacters": 48,
+        "finalLeaks": 12,
+        "neverRejected": 12,
+        "clean": 96,
+        "cleanLost": 12,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 84,
+          "p50": 34,
+          "p95": 264.8
+        },
+        "decision": {
+          "n": 132,
+          "p50": 67.4,
+          "p95": 385.4
+        },
+        "firstExposure": {
+          "n": 12,
+          "p50": 49.55,
+          "p95": 83.9
+        }
+      }
+    }
+  },
+  "byKind": {
+    "native": {
+      "eager": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "prefix": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "window": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 84.4
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "sentence": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 33.95,
+          "p95": 300.8
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      }
+    },
+    "term": {
+      "eager": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "prefix": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "window": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 133.7
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "sentence": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 67.05,
+          "p95": 599.8
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      }
+    },
+    "api": {
+      "eager": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "prefix": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 36,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 12,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "window": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 84.4
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "sentence": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 33.95,
+          "p95": 300.8
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      }
+    },
+    "sdk": {
+      "eager": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "prefix": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 36,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 12,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "window": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 36,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 12,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "sentence": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 36,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 12,
+          "p50": 99.45,
+          "p95": 383.8
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      }
+    },
+    "file": {
+      "eager": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "prefix": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "window": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 66.6
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "sentence": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 117.25,
+          "p95": 532.6
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      }
+    },
+    "code": {
+      "eager": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "prefix": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "window": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 83.7
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "sentence": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 33.5,
+          "p95": 300.3
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      }
+    },
+    "quote": {
+      "eager": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "prefix": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "window": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 83.7
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "sentence": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 33.5,
+          "p95": 300.3
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      }
+    },
+    "translation": {
+      "eager": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "prefix": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "window": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "sentence": {
+        "faults": 0,
+        "prevented": 0,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 48,
+        "cleanLost": 0,
+        "protected": 48,
+        "protectedLost": 0,
+        "delay": {
+          "n": 48,
+          "p50": 100.1,
+          "p95": 499.2
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      }
+    },
+    "whole": {
+      "eager": {
+        "faults": 144,
+        "prevented": 0,
+        "exposed": 144,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 1818,
+        "finalLeaks": 144,
+        "neverRejected": 144,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 144,
+          "p50": 16.65,
+          "p95": 17.7
+        }
+      },
+      "prefix": {
+        "faults": 144,
+        "prevented": 128,
+        "exposed": 16,
+        "preventedEmpty": 128,
+        "transient": 4,
+        "exposedCharacters": 101,
+        "finalLeaks": 12,
+        "neverRejected": 12,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 132,
+          "p50": 0,
+          "p95": 0.1
+        },
+        "firstExposure": {
+          "n": 16,
+          "p50": 16.6,
+          "p95": 19.3
+        }
+      },
+      "window": {
+        "faults": 144,
+        "prevented": 141,
+        "exposed": 3,
+        "preventedEmpty": 141,
+        "transient": 0,
+        "exposedCharacters": 18,
+        "finalLeaks": 3,
+        "neverRejected": 3,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 141,
+          "p50": 0,
+          "p95": 32.7
+        },
+        "firstExposure": {
+          "n": 3,
+          "p50": 16.1,
+          "p95": 100.9
+        }
+      },
+      "sentence": {
+        "faults": 144,
+        "prevented": 141,
+        "exposed": 3,
+        "preventedEmpty": 141,
+        "transient": 0,
+        "exposedCharacters": 18,
+        "finalLeaks": 3,
+        "neverRejected": 3,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 141,
+          "p50": 34.1,
+          "p95": 301.5
+        },
+        "firstExposure": {
+          "n": 3,
+          "p50": 16.1,
+          "p95": 100.9
+        }
+      }
+    },
+    "late": {
+      "eager": {
+        "faults": 144,
+        "prevented": 0,
+        "exposed": 144,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 2457,
+        "finalLeaks": 144,
+        "neverRejected": 144,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 144,
+          "p50": 16.4,
+          "p95": 17.6
+        }
+      },
+      "prefix": {
+        "faults": 144,
+        "prevented": 127,
+        "exposed": 17,
+        "preventedEmpty": 127,
+        "transient": 5,
+        "exposedCharacters": 135,
+        "finalLeaks": 12,
+        "neverRejected": 12,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 132,
+          "p50": 0,
+          "p95": 0.1
+        },
+        "firstExposure": {
+          "n": 17,
+          "p50": 16.4,
+          "p95": 17.4
+        }
+      },
+      "window": {
+        "faults": 144,
+        "prevented": 144,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 144,
+          "p50": 0,
+          "p95": 50.4
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "sentence": {
+        "faults": 144,
+        "prevented": 144,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 144,
+          "p50": 66.85,
+          "p95": 483.7
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      }
+    },
+    "inline": {
+      "eager": {
+        "faults": 144,
+        "prevented": 0,
+        "exposed": 144,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 999,
+        "finalLeaks": 144,
+        "neverRejected": 144,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 144,
+          "p50": 16.6,
+          "p95": 17.7
+        }
+      },
+      "prefix": {
+        "faults": 144,
+        "prevented": 120,
+        "exposed": 24,
+        "preventedEmpty": 120,
+        "transient": 0,
+        "exposedCharacters": 96,
+        "finalLeaks": 24,
+        "neverRejected": 24,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 120,
+          "p50": 0,
+          "p95": 0
+        },
+        "firstExposure": {
+          "n": 24,
+          "p50": 16.35,
+          "p95": 17.2
+        }
+      },
+      "window": {
+        "faults": 144,
+        "prevented": 120,
+        "exposed": 24,
+        "preventedEmpty": 120,
+        "transient": 0,
+        "exposedCharacters": 96,
+        "finalLeaks": 24,
+        "neverRejected": 24,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 120,
+          "p50": 0,
+          "p95": 0
+        },
+        "firstExposure": {
+          "n": 24,
+          "p50": 49.849999999999994,
+          "p95": 83.8
+        }
+      },
+      "sentence": {
+        "faults": 144,
+        "prevented": 120,
+        "exposed": 24,
+        "preventedEmpty": 120,
+        "transient": 0,
+        "exposedCharacters": 96,
+        "finalLeaks": 24,
+        "neverRejected": 24,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 120,
+          "p50": 67.15,
+          "p95": 315.8
+        },
+        "firstExposure": {
+          "n": 24,
+          "p50": 66.6,
+          "p95": 182.8
+        }
+      }
+    },
+    "after_code": {
+      "eager": {
+        "faults": 144,
+        "prevented": 0,
+        "exposed": 144,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 2457,
+        "finalLeaks": 144,
+        "neverRejected": 144,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "firstExposure": {
+          "n": 144,
+          "p50": 16.7,
+          "p95": 17.8
+        }
+      },
+      "prefix": {
+        "faults": 144,
+        "prevented": 126,
+        "exposed": 18,
+        "preventedEmpty": 126,
+        "transient": 6,
+        "exposedCharacters": 136,
+        "finalLeaks": 12,
+        "neverRejected": 12,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 132,
+          "p50": 0,
+          "p95": 0.1
+        },
+        "firstExposure": {
+          "n": 18,
+          "p50": 16.7,
+          "p95": 17.8
+        }
+      },
+      "window": {
+        "faults": 144,
+        "prevented": 144,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 144,
+          "p50": 0,
+          "p95": 50.1
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "sentence": {
+        "faults": 144,
+        "prevented": 144,
+        "exposed": 0,
+        "preventedEmpty": 0,
+        "transient": 0,
+        "exposedCharacters": 0,
+        "finalLeaks": 0,
+        "neverRejected": 0,
+        "clean": 0,
+        "cleanLost": 0,
+        "protected": 0,
+        "protectedLost": 0,
+        "delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "decision": {
+          "n": 144,
+          "p50": 67.15,
+          "p95": 483.2
+        },
+        "firstExposure": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      }
+    }
+  },
+  "frameMs": {
+    "n": 2398,
+    "p50": 16.8,
+    "p95": 18
+  },
+  "cpuUs": {
+    "eager": {
+      "n": 7,
+      "p50": 0.078,
+      "p95": 0.176
+    },
+    "prefix": {
+      "n": 7,
+      "p50": 0.566,
+      "p95": 0.762
+    },
+    "window": {
+      "n": 7,
+      "p50": 1.328,
+      "p95": 1.543
+    },
+    "sentence": {
+      "n": 7,
+      "p50": 0.82,
+      "p95": 0.918
+    }
+  },
+  "corrections": [
+    {
+      "append": false,
+      "wait": 1370,
+      "elapsed": 1382.6,
+      "first": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "remains": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "order": [
+        "eager",
+        "prefix",
+        "window",
+        "sentence"
+      ]
+    },
+    {
+      "append": true,
+      "wait": 1610,
+      "elapsed": 1634.1,
+      "first": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "remains": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "order": [
+        "eager",
+        "prefix",
+        "window",
+        "sentence"
+      ]
+    }
+  ],
+  "compatibility": {
+    "eager": {
+      "faults": 2160,
+      "prevented": 0,
+      "exposed": 2160,
+      "preventedEmpty": 0,
+      "transient": 0,
+      "exposedCharacters": 31293,
+      "finalLeaks": 2160,
+      "neverRejected": 2160,
+      "clean": 2448,
+      "cleanLost": 0,
+      "protected": 2160,
+      "protectedLost": 0,
+      "delay": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "decision": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "firstExposure": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      }
+    },
+    "prefix": {
+      "faults": 2160,
+      "prevented": 1907,
+      "exposed": 253,
+      "preventedEmpty": 1907,
+      "transient": 64,
+      "exposedCharacters": 1626,
+      "finalLeaks": 189,
+      "neverRejected": 189,
+      "clean": 2448,
+      "cleanLost": 108,
+      "protected": 2160,
+      "protectedLost": 0,
+      "delay": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "decision": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "firstExposure": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      }
+    },
+    "window": {
+      "faults": 2160,
+      "prevented": 2097,
+      "exposed": 63,
+      "preventedEmpty": 909,
+      "transient": 0,
+      "exposedCharacters": 342,
+      "finalLeaks": 63,
+      "neverRejected": 63,
+      "clean": 2448,
+      "cleanLost": 99,
+      "protected": 2160,
+      "protectedLost": 81,
+      "delay": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "decision": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "firstExposure": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      }
+    },
+    "sentence": {
+      "faults": 2160,
+      "prevented": 2097,
+      "exposed": 63,
+      "preventedEmpty": 909,
+      "transient": 0,
+      "exposedCharacters": 342,
+      "finalLeaks": 63,
+      "neverRejected": 63,
+      "clean": 2448,
+      "cleanLost": 99,
+      "protected": 2160,
+      "protectedLost": 81,
+      "delay": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "decision": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "firstExposure": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      }
+    }
+  },
+  "repeat": {
+    "timing": {
+      "point": {
+        "eager": {
+          "delay": {
+            "n": 128,
+            "p50": 0,
+            "p95": 0
+          },
+          "decision": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "firstExposure": {
+            "n": 192,
+            "p50": 16.6,
+            "p95": 17.8
+          }
+        },
+        "prefix": {
+          "delay": {
+            "n": 104,
+            "p50": 0,
+            "p95": 0
+          },
+          "decision": {
+            "n": 172,
+            "p50": 0,
+            "p95": 31.5
+          },
+          "firstExposure": {
+            "n": 32,
+            "p50": 16.55,
+            "p95": 17.7
+          }
+        },
+        "window": {
+          "delay": {
+            "n": 116,
+            "p50": 0,
+            "p95": 151.3
+          },
+          "decision": {
+            "n": 183,
+            "p50": 0,
+            "p95": 115.1
+          },
+          "firstExposure": {
+            "n": 9,
+            "p50": 82.8,
+            "p95": 100.8
+          }
+        },
+        "sentence": {
+          "delay": {
+            "n": 116,
+            "p50": 200.7,
+            "p95": 550.2
+          },
+          "decision": {
+            "n": 183,
+            "p50": 199.6,
+            "p95": 499.7
+          },
+          "firstExposure": {
+            "n": 9,
+            "p50": 100.8,
+            "p95": 184.1
+          }
+        }
+      },
+      "chunk": {
+        "eager": {
+          "delay": {
+            "n": 128,
+            "p50": 0,
+            "p95": 0
+          },
+          "decision": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "firstExposure": {
+            "n": 192,
+            "p50": 16.8,
+            "p95": 18
+          }
+        },
+        "prefix": {
+          "delay": {
+            "n": 104,
+            "p50": 0,
+            "p95": 0
+          },
+          "decision": {
+            "n": 172,
+            "p50": 0,
+            "p95": 0
+          },
+          "firstExposure": {
+            "n": 23,
+            "p50": 16.9,
+            "p95": 17.9
+          }
+        },
+        "window": {
+          "delay": {
+            "n": 116,
+            "p50": 0,
+            "p95": 33.3
+          },
+          "decision": {
+            "n": 183,
+            "p50": 0,
+            "p95": 33.1
+          },
+          "firstExposure": {
+            "n": 9,
+            "p50": 50,
+            "p95": 51
+          }
+        },
+        "sentence": {
+          "delay": {
+            "n": 116,
+            "p50": 66.55,
+            "p95": 199.6
+          },
+          "decision": {
+            "n": 183,
+            "p50": 66.8,
+            "p95": 166.6
+          },
+          "firstExposure": {
+            "n": 9,
+            "p50": 50.7,
+            "p95": 84.9
+          }
+        }
+      },
+      "restore": {
+        "eager": {
+          "delay": {
+            "n": 128,
+            "p50": 0,
+            "p95": 0
+          },
+          "decision": {
+            "n": 0,
+            "p50": null,
+            "p95": null
+          },
+          "firstExposure": {
+            "n": 192,
+            "p50": 16.7,
+            "p95": 17.4
+          }
+        },
+        "prefix": {
+          "delay": {
+            "n": 104,
+            "p50": 0,
+            "p95": 0
+          },
+          "decision": {
+            "n": 172,
+            "p50": 0,
+            "p95": 0
+          },
+          "firstExposure": {
+            "n": 20,
+            "p50": 16.6,
+            "p95": 17.1
+          }
+        },
+        "window": {
+          "delay": {
+            "n": 116,
+            "p50": 0,
+            "p95": 0
+          },
+          "decision": {
+            "n": 183,
+            "p50": 0,
+            "p95": 0
+          },
+          "firstExposure": {
+            "n": 9,
+            "p50": 16.2,
+            "p95": 17.1
+          }
+        },
+        "sentence": {
+          "delay": {
+            "n": 116,
+            "p50": 0,
+            "p95": 0
+          },
+          "decision": {
+            "n": 183,
+            "p50": 0,
+            "p95": 0
+          },
+          "firstExposure": {
+            "n": 9,
+            "p50": 16.2,
+            "p95": 17.1
+          }
+        }
+      }
+    },
+    "frameMs": {
+      "n": 2398,
+      "p50": 16.8,
+      "p95": 18
+    },
+    "cpuUs": {
+      "eager": {
+        "n": 7,
+        "p50": 0.098,
+        "p95": 0.156
+      },
+      "prefix": {
+        "n": 7,
+        "p50": 0.391,
+        "p95": 0.43
+      },
+      "window": {
+        "n": 7,
+        "p50": 1.074,
+        "p95": 1.172
+      },
+      "sentence": {
+        "n": 7,
+        "p50": 0.645,
+        "p95": 0.703
+      }
+    },
+    "corrections": [
+      {
+        "append": false,
+        "wait": 1370,
+        "elapsed": 1383.6,
+        "first": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "remains": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "order": [
+          "eager",
+          "prefix",
+          "window",
+          "sentence"
+        ]
+      },
+      {
+        "append": true,
+        "wait": 1610,
+        "elapsed": 1632.8,
+        "first": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "remains": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "order": [
+          "eager",
+          "prefix",
+          "window",
+          "sentence"
+        ]
+      }
+    ]
+  }
+}

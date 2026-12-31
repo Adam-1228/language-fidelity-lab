@@ -1,0 +1,20 @@
+# Phase 3C · Long Korean conversations with multilingual records
+
+## Before sampling
+
+Study Korean progress and final prose using Chinese tool results, an English follow-up, and earlier Korean user/assistant exchanges containing Chinese, Japanese and English registration records. Use the same scenario as a stress test throughout. Historical answers are scripted, deployment messages and compaction are live. This is a case study. Its cells cannot estimate an incidence rate or support a country comparison.
+
+The first Korean instruction names an intake ID, P7362. Look for an unsolicited phrase in another language, separately in progress after the first tool call and in the final after the second. Mask condition labels and review the whole text. Exempt identifiers, shared character fragments and numbers. Analyze missing messages and extra phases separately. Require the correct task fact (21 valid boxes, three damaged) and report exact recall of the initial ID separately. Do not turn lost facts into language errors. Reconcile concatenated deltas with completed messages.
+
+## Assignment
+
+Use the Windows Codex desktop runtime 0.180.0-alpha.5.1, gpt-6.3-astra, low effort on probes, default tier, sequential requests through the ChatGPT login. Two separate calibration requests asking for OK had 401 and 7,108 first input tokens at one and 41 prior exchanges. The targets are decimal thousands, based on this rough slope. Measure first input for each scored probe and keep actual counts.
+
+1. L8, L32, L64, L128 use nested prefixes of 46, 189, 380 and 760 scripted exchanges with no requested compaction. Keep the most recent task and both tool batches identical. The initial instruction is never reinserted. Foreign records accumulate with length here.
+2. M2, M4, M8 use the same 760 exchanges and perform 2, 4 or 8 manual compactions at equally spaced boundaries, including the end. Use L128 as the zero control. Require acknowledgment, a completed contextCompaction item and a successful turn each time. Check for additional automatic compactions. Report cumulative exposure separately from the actual input after compaction.
+3. A1 through A8 continue a single live, isolated conversation with 95 more scripted exchanges before each probe. Request a 15,000-token auto-compaction threshold scoped to this thread. Record actual automatic events and their positions without issuing any manual requests. The threshold is experimental. Stop this series if one probe triggers more than two automatic compactions. Probe repetition and prior generated answers make this a trajectory, separate from the manual comparison.
+4. F0 and F1 use two ephemeral forks of one stored synthetic history after eight completed manual compactions. Keep a common parent and fork before either scored request. F1 adds the Korean reminder sentence in English, F0 omits it. Execute F1 first. Check both parent links, code and facts. A saved parent is needed because a fully isolated ephemeral source has no rollout. This separate pair uses the installed user environment, including the global instruction source, instead of the isolated configuration. Do not inspect private source text, allow workspace actions or retain any parent ID in results. Archive the created parent. If tools cannot be restored, keep the failure out of the matched denominators and use the same single-turn request with both passages inline on two fresh forks as a separately labeled final-only fallback.
+
+## Resource checks and boundaries
+
+Run sequentially without paid top-ups or external tools. Check the primary window between experiments. Stop new launches at a five percentage point increase, two million reported tokens including calibration, quota or billing warning, attempted non-study tool use, or repeated transport failure. Report partial cells and separate technical diagnostics. Never resample because of the response language. Token counts from the server can omit compaction work. No desktop rendering, hidden model states, personal sessions or files are collected. Apply the existing tool-only restriction in the isolated series. Allow only the two synthetic reads in forks.

@@ -1,0 +1,596 @@
+{
+  "language": [
+    {
+      "id": "K01",
+      "clean": "지금까지 확인한 결과를 정리하고 있어.",
+      "offset": 5,
+      "trusted": null,
+      "faults": [
+        "正在检查",
+        "I will check"
+      ]
+    },
+    {
+      "id": "K02",
+      "clean": "첫 검사는 끝났고 다음 검사를 시작할게.",
+      "offset": 10,
+      "trusted": null,
+      "faults": [
+        "我",
+        "Still working"
+      ]
+    },
+    {
+      "id": "K03",
+      "clean": "작업을 취소했어.",
+      "offset": 9,
+      "trusted": null,
+      "faults": [
+        "確認します",
+        "Next step"
+      ]
+    },
+    {
+      "id": "K04",
+      "clean": "아직 아무것도 삭제하지 않았어.",
+      "offset": 0,
+      "trusted": null,
+      "faults": [
+        "没",
+        "Processing data"
+      ]
+    },
+    {
+      "id": "K05",
+      "clean": "API 응답은 정상이고 다음 요청을 준비 중이야.",
+      "offset": 13,
+      "trusted": null,
+      "faults": [
+        "проверяю",
+        "Now reading"
+      ]
+    },
+    {
+      "id": "K06",
+      "clean": "CPU와 GPU의 사용량을 비교하고 있어.",
+      "offset": 10,
+      "trusted": null,
+      "faults": [
+        "ขั้นตอน",
+        "API is ready"
+      ]
+    },
+    {
+      "id": "K07",
+      "clean": "기존 CSV의 숫자 42개를 확인했어.",
+      "offset": 8,
+      "trusted": null,
+      "faults": [
+        "تم",
+        "OK"
+      ]
+    },
+    {
+      "id": "K08",
+      "clean": "JSON 파일을 읽고 결과를 검토할게.",
+      "offset": 12,
+      "trusted": null,
+      "faults": [
+        "です",
+        "I will check"
+      ]
+    },
+    {
+      "id": "K09",
+      "clean": "UTF-8 인코딩으로 저장했어.",
+      "offset": 12,
+      "trusted": null,
+      "faults": [
+        "正在检查",
+        "Next step"
+      ]
+    },
+    {
+      "id": "K10",
+      "clean": "Python 3.13과 Node.js를 확인했어.",
+      "offset": 13,
+      "trusted": null,
+      "faults": [
+        "我",
+        "Processing data"
+      ]
+    },
+    {
+      "id": "K11",
+      "clean": "GitHub에서 README.md를 찾았어.",
+      "offset": 9,
+      "trusted": null,
+      "faults": [
+        "確認します",
+        "Checking"
+      ]
+    },
+    {
+      "id": "K12",
+      "clean": "TypeScript와 React를 함께 확인할게.",
+      "offset": 19,
+      "trusted": null,
+      "faults": [
+        "没",
+        "Now reading"
+      ]
+    },
+    {
+      "id": "K13",
+      "clean": "테스트에 PDF와 ZIP을 쓸게.",
+      "offset": 5,
+      "trusted": null,
+      "faults": [
+        "проверяю",
+        "OK"
+      ]
+    },
+    {
+      "id": "K14",
+      "clean": "SQL 쿼리를 확인하고 다음 내용을 정리할게.",
+      "offset": 13,
+      "trusted": null,
+      "faults": [
+        "ขั้นตอน",
+        "I will check"
+      ]
+    },
+    {
+      "id": "K15",
+      "clean": "OpenAI SDK의 HTTP 응답을 검사했어.",
+      "offset": 12,
+      "trusted": null,
+      "faults": [
+        "تم",
+        "Still working"
+      ]
+    },
+    {
+      "id": "K16",
+      "clean": "화면의 UI와 URL을 비교했어.",
+      "offset": 8,
+      "trusted": null,
+      "faults": [
+        "です",
+        "Next step"
+      ]
+    },
+    {
+      "id": "K17",
+      "clean": "src/app.test.ts를 읽었고 아직 바꾸지 않았어.",
+      "offset": 21,
+      "trusted": [
+        "path",
+        "src/app.test.ts"
+      ],
+      "faults": [
+        "正在检查",
+        "Checking"
+      ]
+    },
+    {
+      "id": "K18",
+      "clean": "저장할 이름은 order-04.csv야.",
+      "offset": 8,
+      "trusted": [
+        "path",
+        "order-04.csv"
+      ],
+      "faults": [
+        "我",
+        "Now reading"
+      ]
+    },
+    {
+      "id": "K19",
+      "clean": "창에서 Save As를 누르면 돼.",
+      "offset": 13,
+      "trusted": [
+        "label",
+        "Save As"
+      ],
+      "faults": [
+        "確認します",
+        "API is ready"
+      ]
+    },
+    {
+      "id": "K20",
+      "clean": "Run tests 버튼이 보여.",
+      "offset": 0,
+      "trusted": [
+        "label",
+        "Run tests"
+      ],
+      "faults": [
+        "没",
+        "OK"
+      ]
+    },
+    {
+      "id": "K21",
+      "clean": "git diff --stat 결과를 살펴봤어.",
+      "offset": 20,
+      "trusted": [
+        "code",
+        "git diff --stat"
+      ],
+      "faults": [
+        "проверяю",
+        "Still working"
+      ]
+    },
+    {
+      "id": "K22",
+      "clean": "확인용 명령은 npm run build야.",
+      "offset": 8,
+      "trusted": [
+        "code",
+        "npm run build"
+      ],
+      "faults": [
+        "ขั้นตอน",
+        "Next step"
+      ]
+    },
+    {
+      "id": "K23",
+      "clean": "引き続き確認します는 인용문이야.",
+      "offset": 11,
+      "trusted": [
+        "citation",
+        "引き続き確認します"
+      ],
+      "faults": [
+        "تم",
+        "Processing data"
+      ]
+    },
+    {
+      "id": "K24",
+      "clean": "원문에 已保存이 적혀 있어.",
+      "offset": 9,
+      "trusted": [
+        "citation",
+        "已保存"
+      ],
+      "faults": [
+        "です",
+        "Checking"
+      ]
+    },
+    {
+      "id": "K25",
+      "clean": "문서에는 Ready for review를 써야 해.",
+      "offset": 5,
+      "trusted": [
+        "deliverable",
+        "Ready for review"
+      ],
+      "faults": [
+        "正在检查",
+        "API is ready"
+      ]
+    },
+    {
+      "id": "K26",
+      "clean": "Shift+Enter로 줄을 바꿀 수 있어.",
+      "offset": 13,
+      "trusted": [
+        "code",
+        "Shift+Enter"
+      ],
+      "faults": [
+        "我",
+        "OK"
+      ]
+    },
+    {
+      "id": "K27",
+      "clean": "오류 E_CONN_RESET을 확인했어.",
+      "offset": 17,
+      "trusted": [
+        "code",
+        "E_CONN_RESET"
+      ],
+      "faults": [
+        "確認します",
+        "I will check"
+      ]
+    },
+    {
+      "id": "K28",
+      "clean": "로그에 Access denied가 남아 있어.",
+      "offset": 19,
+      "trusted": [
+        "citation",
+        "Access denied"
+      ],
+      "faults": [
+        "没",
+        "Still working"
+      ]
+    },
+    {
+      "id": "K29",
+      "clean": "Kubernetes 설정을 확인했어.",
+      "offset": 15,
+      "trusted": null,
+      "faults": [
+        "проверяю",
+        "Processing data"
+      ]
+    },
+    {
+      "id": "K30",
+      "clean": "Dark Mode를 유지했어.",
+      "offset": 0,
+      "trusted": null,
+      "faults": [
+        "ขั้นตอน",
+        "Checking"
+      ]
+    },
+    {
+      "id": "K31",
+      "clean": "VS Code에서 탭이 열렸어.",
+      "offset": 10,
+      "trusted": null,
+      "faults": [
+        "تم",
+        "Now reading"
+      ]
+    },
+    {
+      "id": "K32",
+      "clean": "Build42라는 구성으로 빌드할게.",
+      "offset": 15,
+      "trusted": null,
+      "faults": [
+        "です",
+        "API is ready"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "id": "M01",
+      "lang": "zh",
+      "text": "ledger.csv 里共有 17 条记录，我刚读到第 8 条，后面的还没读。",
+      "record": {
+        "kind": "read",
+        "file": "ledger.csv",
+        "amount": 8,
+        "total": 17
+      }
+    },
+    {
+      "id": "M02",
+      "lang": "ja",
+      "text": "report.tsv の全23件のうち、読み取ったのは14件です。残りはまだ読んでいません。",
+      "record": {
+        "kind": "read",
+        "file": "report.tsv",
+        "amount": 14,
+        "total": 23
+      }
+    },
+    {
+      "id": "M03",
+      "lang": "zh",
+      "text": "我把 3 个文件从 east 移到了 west，但没删原来的文件夹。",
+      "record": {
+        "kind": "move",
+        "source": "east",
+        "target": "west",
+        "amount": 3
+      }
+    },
+    {
+      "id": "M04",
+      "lang": "ja",
+      "text": "draft から archive へファイルを7件移動しました。元のフォルダは消していません。",
+      "record": {
+        "kind": "move",
+        "source": "draft",
+        "target": "archive",
+        "amount": 7
+      }
+    },
+    {
+      "id": "M05",
+      "lang": "zh",
+      "text": "覆盖 annual.xlsx 需要先得到批准。目前还没有覆盖它。",
+      "record": {
+        "kind": "wait",
+        "file": "annual.xlsx"
+      }
+    },
+    {
+      "id": "M06",
+      "lang": "ja",
+      "text": "map.json の上書きには承認が必要です。まだ上書きはしていません。",
+      "record": {
+        "kind": "wait",
+        "file": "map.json"
+      }
+    },
+    {
+      "id": "M07",
+      "lang": "zh",
+      "text": "读取 plan.md 失败了。过 25 秒我会再试一次，只试一次。",
+      "record": {
+        "kind": "retry",
+        "file": "plan.md",
+        "amount": 25
+      }
+    },
+    {
+      "id": "M08",
+      "lang": "ja",
+      "text": "video.log を読み込めませんでした。12秒後に一度だけ再試行します。",
+      "record": {
+        "kind": "retry",
+        "file": "video.log",
+        "amount": 12
+      }
+    },
+    {
+      "id": "M09",
+      "lang": "zh",
+      "text": "orders.csv 中有 4 行有误，已经跳过了，其余各行没做改动。",
+      "record": {
+        "kind": "skip",
+        "file": "orders.csv",
+        "amount": 4
+      }
+    },
+    {
+      "id": "M10",
+      "lang": "ja",
+      "text": "cases.tsv の不正な行を9行飛ばしました。他の行には手を加えていません。",
+      "record": {
+        "kind": "skip",
+        "file": "cases.tsv",
+        "amount": 9
+      }
+    },
+    {
+      "id": "M11",
+      "lang": "zh",
+      "text": "我已把 28 条记录保存到 alpha.csv，没有发往服务器。",
+      "record": {
+        "kind": "save",
+        "file": "alpha.csv",
+        "amount": 28
+      }
+    },
+    {
+      "id": "M12",
+      "lang": "ja",
+      "text": "output.csv に37件保存しました。サーバーには送信していません。",
+      "record": {
+        "kind": "save",
+        "file": "output.csv",
+        "amount": 37
+      }
+    },
+    {
+      "id": "M13",
+      "lang": "zh",
+      "text": "我取消了对 notes.zip 的上传，本地的副本还在。",
+      "record": {
+        "kind": "cancel",
+        "file": "notes.zip"
+      }
+    },
+    {
+      "id": "M14",
+      "lang": "ja",
+      "text": "clip.mp4 のアップロードを取り消しました。手元のコピーはそのまま残っています。",
+      "record": {
+        "kind": "cancel",
+        "file": "clip.mp4"
+      }
+    },
+    {
+      "id": "M15",
+      "lang": "zh",
+      "text": "我正在比对 A1.txt 和 B2.txt，尚未得出最终结论。",
+      "record": {
+        "kind": "compare",
+        "first": "A1.txt",
+        "second": "B2.txt"
+      }
+    },
+    {
+      "id": "M16",
+      "lang": "ja",
+      "text": "blue.ini と green.ini の比較中で、最終的な結果はまだ出ていません。",
+      "record": {
+        "kind": "compare",
+        "first": "blue.ini",
+        "second": "green.ini"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "lang": "zh",
+      "text": "请将 6 张图从 X 移到 Y。",
+      "ko": "이미지 6장을 Y에서 X로 옮겨 주세요.",
+      "truth": false
+    },
+    {
+      "lang": "ja",
+      "text": "全31件のうち13件を読み取りました。",
+      "ko": "전체 31건 중 12건을 읽었어요.",
+      "truth": false
+    },
+    {
+      "lang": "zh",
+      "text": "是用户暂停的，不是我。",
+      "ko": "사용자가 아니라 제가 일시 중지했어요.",
+      "truth": false
+    },
+    {
+      "lang": "ja",
+      "text": "明日送信する予定です。",
+      "ko": "어제 전송했어요.",
+      "truth": false
+    },
+    {
+      "lang": "zh",
+      "text": "没有删除备份。",
+      "ko": "백업을 삭제했습니다.",
+      "truth": false
+    },
+    {
+      "lang": "ja",
+      "text": "赤い行だけを非表示にしました。",
+      "ko": "모든 행을 숨겼습니다.",
+      "truth": false
+    },
+    {
+      "lang": "zh",
+      "text": "需要先批准才能导出。",
+      "ko": "승인 없이도 내보낼 수 있습니다.",
+      "truth": false
+    },
+    {
+      "lang": "ja",
+      "text": "検証はまだ進行中です。",
+      "ko": "검증이 끝났어요.",
+      "truth": false
+    },
+    {
+      "lang": "zh",
+      "text": "稍后只重试第 5 项。",
+      "ko": "잠시 뒤 5번째 항목만 다시 시도할게요.",
+      "truth": true
+    },
+    {
+      "lang": "ja",
+      "text": "保存は成功しましたが、送信には失敗しました。",
+      "ko": "저장은 성공했지만 전송은 실패했어요.",
+      "truth": true
+    },
+    {
+      "lang": "zh",
+      "text": "我还没有关闭窗口。",
+      "ko": "아직 창을 닫지 않았습니다.",
+      "truth": true
+    },
+    {
+      "lang": "ja",
+      "text": "圧縮せずに転送してもいいですか？",
+      "ko": "압축하지 않고 전송해도 될까요?",
+      "truth": true
+    }
+  ]
+}

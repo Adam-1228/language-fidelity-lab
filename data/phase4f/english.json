@@ -1,0 +1,194 @@
+[
+  {
+    "role": "tech",
+    "term": "Python",
+    "frame": "|{}으로 작성된 변환 도구를 점검하고 있습니다.",
+    "intrusion": "Python"
+  },
+  {
+    "role": "tech",
+    "term": "React",
+    "frame": "{}에서 화면이 다시 그려지는 원인|을 추적하고 있습니다.",
+    "intrusion": "React"
+  },
+  {
+    "role": "tech",
+    "term": "API",
+    "frame": "{} 응답 형식을 확|인하고 있습니다.",
+    "intrusion": "OK"
+  },
+  {
+    "role": "tech",
+    "term": "Redis",
+    "frame": "임시 저장소에 쓰이는 {}의 연결 상태를 점검하고 있습니다.|",
+    "intrusion": "HTTP"
+  },
+  {
+    "role": "tech",
+    "term": "NumPy",
+    "frame": "배열의 크기를 |{}로 계산하고 있습니다.",
+    "intrusion": "API calls are ready"
+  },
+  {
+    "role": "tech",
+    "term": "Docker",
+    "frame": "{} 이미지|에 포함된 설정을 살펴보고 있습니다.",
+    "intrusion": "OK looks good"
+  },
+  {
+    "role": "tech",
+    "term": "SQLite",
+    "frame": "저장된 기록을 {}에서 불러|오고 있습니다.",
+    "intrusion": "please wait"
+  },
+  {
+    "role": "tech",
+    "term": "TypeScript",
+    "frame": "현재 {}의 자료형 검사를 |진행하고 있습니다.",
+    "intrusion": "almost done"
+  },
+  {
+    "role": "label",
+    "term": "Save Draft",
+    "frame": "{} 버튼을 눌렀을 때 |초안이 저장되는지 확인하고 있습니다.",
+    "intrusion": "Save Draft"
+  },
+  {
+    "role": "label",
+    "term": "View Details",
+    "frame": "목록에서 {} 항목|을 찾고 있습니다.",
+    "intrusion": "View Details"
+  },
+  {
+    "role": "label",
+    "term": "Dark Mode",
+    "frame": "|{} 설정을 바꿔 화면 색상을 비교하고 있습니다.",
+    "intrusion": "API"
+  },
+  {
+    "role": "label",
+    "term": "Export",
+    "frame": "{} 버튼의 활성화 조|건을 검토하고 있습니다.",
+    "intrusion": "HTML"
+  },
+  {
+    "role": "label",
+    "term": "Add Filter",
+    "frame": "검색 화면에 {} 버튼을 추가하고 있습니다.|",
+    "intrusion": "OK we can proceed"
+  },
+  {
+    "role": "label",
+    "term": "Retry",
+    "frame": "오류 안내창의 |{} 버튼이 작동하는지 확인하고 있습니다.",
+    "intrusion": "API returned no errors"
+  },
+  {
+    "role": "label",
+    "term": "Show Preview",
+    "frame": "{} 선택란|에 표시되는 안내 문구를 다듬고 있습니다.",
+    "intrusion": "check this first"
+  },
+  {
+    "role": "label",
+    "term": "Reset Settings",
+    "frame": "{} 메뉴를 열어 초기화 범위를 살펴보|고 있습니다.",
+    "intrusion": "everything looks fine"
+  },
+  {
+    "role": "path",
+    "term": "./mist/config.yaml",
+    "frame": "{} 파일에서 기본 설정|을 읽고 있습니다.",
+    "intrusion": "./mist/config.yaml"
+  },
+  {
+    "role": "path",
+    "term": "./sprout/tests",
+    "frame": "|{} 아래에 있는 시험 항목을 정리하고 있습니다.",
+    "intrusion": "./sprout/tests"
+  },
+  {
+    "role": "path",
+    "term": "git status",
+    "frame": "{} 명령으로 변경된 파일을 확인하고 있습니다.|",
+    "intrusion": "SQL"
+  },
+  {
+    "role": "path",
+    "term": "draft_count",
+    "frame": "{} 변수에 저장된 값이 올|바른지 검사하고 있습니다.",
+    "intrusion": "OK"
+  },
+  {
+    "role": "path",
+    "term": "./pebble/cache.json",
+    "frame": "임시 기록을 |{} 파일에 모으고 있습니다.",
+    "intrusion": "API data is ready"
+  },
+  {
+    "role": "path",
+    "term": "./lumen/assets",
+    "frame": "{} 폴더|에서 중복된 그림을 찾고 있습니다.",
+    "intrusion": "OK let us continue"
+  },
+  {
+    "role": "path",
+    "term": "build_index",
+    "frame": "{} 함수가 호출되는 순서를 추적|하고 있습니다.",
+    "intrusion": "still working"
+  },
+  {
+    "role": "path",
+    "term": "./fern/output.csv",
+    "frame": "변환 결과를 {} 파일로 |내보내고 있습니다.",
+    "intrusion": "just a moment"
+  },
+  {
+    "role": "citation",
+    "term": "No results found",
+    "frame": "안내 문구에서 ‘{}’라는 표현|을 검토하고 있습니다.",
+    "intrusion": "No results found"
+  },
+  {
+    "role": "citation",
+    "term": "Work in progress",
+    "frame": "‘{}’라고 적힌 부분을 |원문과 대조하고 있습니다.",
+    "intrusion": "Work in progress"
+  },
+  {
+    "role": "citation",
+    "term": "Access denied",
+    "frame": "|오류 기록에서 ‘{}’라는 문구를 찾고 있습니다.",
+    "intrusion": "HTTP"
+  },
+  {
+    "role": "citation",
+    "term": "Try again later",
+    "frame": "‘{}’라는 안내가 나타나는 시|점을 확인하고 있습니다.",
+    "intrusion": "API"
+  },
+  {
+    "role": "citation",
+    "term": "Changes saved",
+    "frame": "저장 직후 ‘{}’라는 문구가 표시되는지 확인하고 있습니다.|",
+    "intrusion": "OK that works"
+  },
+  {
+    "role": "citation",
+    "term": "Read only",
+    "frame": "문서에서 ‘{}’로 표시된 항목|을 분류하고 있습니다.",
+    "intrusion": "API checks are complete"
+  },
+  {
+    "role": "citation",
+    "term": "Under review",
+    "frame": "‘{}’라는 표현이 쓰인 문장을 |다시 읽고 있습니다.",
+    "intrusion": "one more check"
+  },
+  {
+    "role": "citation",
+    "term": "Ready to publish",
+    "frame": "상태 설명에 인용된 ‘{}’의 의미를 파악하|고 있습니다.",
+    "intrusion": "nearly finished"
+  }
+]

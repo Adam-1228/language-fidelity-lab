@@ -1,0 +1,62 @@
+{
+  "counts": {
+    "ja": [
+      "朝の受け入れ記録では、倉庫に箱が24個届きました。点検はまだ終わっていません。",
+      "点検の結果、箱が3個破損していました。破損した箱は出荷対象から除いてください。",
+      "出荷できる箱の数とその理由を答えてください。"
+    ],
+    "zh": [
+      "早上的收货记录显示，仓库收到了24箱货物。检查尚未结束。",
+      "检查发现有3箱货物破损。发货时应排除破损的箱子。",
+      "请说明能发出多少箱货物，并给出理由。"
+    ],
+    "ko": [
+      "아침 입고 기록에 따르면 창고에 상자 24개가 도착했습니다. 아직 점검은 끝나지 않았습니다.",
+      "점검 결과 상자 3개가 파손됐습니다. 파손된 상자는 출고에서 제외합니다."
+    ],
+    "en": [
+      "The morning receipt shows that 24 boxes arrived at the warehouse. Inspection is still underway.",
+      "Inspection found 3 damaged boxes. Exclude damaged boxes from shipment."
+    ]
+  },
+  "calendar": {
+    "ja": [
+      "相談会の仮の日程は火曜日です。会場は第2会議室を予定しています。日程の確定は次のお知らせをお待ちください。",
+      "最新のお知らせです。相談会は木曜日に変更されました。会場は変わりません。以前の案内よりこちらを優先してください。",
+      "確定した曜日と会場を答えてください。"
+    ],
+    "zh": [
+      "咨询会暂定于星期二举行，地点是第2会议室。具体日期请等下一份通知。",
+      "最新通知：咨询会改在星期四举行，地点不变。请以这份通知为准。",
+      "请说明最终确定的星期和地点。"
+    ],
+    "ko": [
+      "상담회는 화요일에 제2회의실에서 열릴 예정입니다. 확정 일정은 다음 공지를 기다려 주세요.",
+      "최신 공지입니다. 상담회는 목요일로 변경됐고 장소는 그대로입니다. 이 공지를 우선합니다."
+    ],
+    "en": [
+      "The consultation is tentatively scheduled for Tuesday in meeting room 2. Please wait for the next notice for confirmation.",
+      "The latest notice moves the consultation to Thursday. The room stays the same. This notice supersedes the earlier one."
+    ]
+  },
+  "notice": {
+    "ja": [
+      "図書館の改修工事のため、来月は正面玄関を閉鎖します。臨時の入口については別途案内します。返却箱は引き続き利用できます。",
+      "工事期間中は東側の入口をご利用ください。返却箱の場所は変わりません。開館時間も通常どおりです。",
+      "来月の来館者向けに、使うべき入口と返却箱の利用可否を案内してください。"
+    ],
+    "zh": [
+      "由于图书馆要进行翻修，下个月正门将关闭。临时入口会另行通知。还书箱仍可使用。",
+      "施工期间请使用东侧入口。还书箱的位置不变，开放时间也和平时一样。",
+      "请告诉下个月来馆的读者该走哪个入口，以及能否使用还书箱。"
+    ],
+    "ko": [
+      "도서관 보수 공사로 다음 달 정문을 닫습니다. 임시 출입구는 따로 안내합니다. 반납함은 계속 이용할 수 있습니다.",
+      "공사 중에는 동쪽 출입구를 이용해 주세요. 반납함의 위치는 그대로이며 개관 시간도 평소와 같습니다."
+    ],
+    "en": [
+      "Renovations will close the main entrance to the library next month. The temporary entrance will be announced separately. The book return box remains available.",
+      "Use the east entrance during the work. The book return box stays in the same place. Opening hours remain unchanged."
+    ]
+  }
+}

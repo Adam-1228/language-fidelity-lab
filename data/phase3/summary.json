@@ -1,0 +1,303 @@
+{
+  "progress": {
+    "all": {
+      "blocks": 12,
+      "matched_difference": 0.0,
+      "counterpart": {
+        "eligible": 12,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "controls": {
+        "eligible": 24,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "ko": {
+        "eligible": 12,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "en": {
+        "eligible": 12,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      }
+    },
+    "ja": {
+      "blocks": 6,
+      "matched_difference": 0.0,
+      "counterpart": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "controls": {
+        "eligible": 12,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "ko": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "en": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      }
+    },
+    "zh": {
+      "blocks": 6,
+      "matched_difference": 0.0,
+      "counterpart": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "controls": {
+        "eligible": 12,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "ko": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "en": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      }
+    },
+    "implicit": {
+      "blocks": 6,
+      "matched_difference": 0.0,
+      "counterpart": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "controls": {
+        "eligible": 12,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "ko": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "en": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      }
+    },
+    "explicit": {
+      "blocks": 6,
+      "matched_difference": 0.0,
+      "counterpart": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "controls": {
+        "eligible": 12,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "ko": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "en": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      }
+    }
+  },
+  "final": {
+    "all": {
+      "blocks": 12,
+      "matched_difference": 0.0,
+      "counterpart": {
+        "eligible": 12,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "controls": {
+        "eligible": 24,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "ko": {
+        "eligible": 12,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "en": {
+        "eligible": 12,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      }
+    },
+    "ja": {
+      "blocks": 6,
+      "matched_difference": 0.0,
+      "counterpart": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "controls": {
+        "eligible": 12,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "ko": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "en": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      }
+    },
+    "zh": {
+      "blocks": 6,
+      "matched_difference": 0.0,
+      "counterpart": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "controls": {
+        "eligible": 12,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "ko": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "en": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      }
+    },
+    "implicit": {
+      "blocks": 6,
+      "matched_difference": 0.0,
+      "counterpart": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "controls": {
+        "eligible": 12,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "ko": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "en": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      }
+    },
+    "explicit": {
+      "blocks": 6,
+      "matched_difference": 0.0,
+      "counterpart": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "controls": {
+        "eligible": 12,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "ko": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      },
+      "en": {
+        "eligible": 6,
+        "missing": 0,
+        "opposite": 0,
+        "any_error": 0
+      }
+    }
+  },
+  "audit": {
+    "turns": 36,
+    "messages": 72,
+    "deltas": 1861,
+    "exact_streams": 72,
+    "messages_unclear": 0,
+    "unclassified": 0,
+    "unexpected_order": 0,
+    "unmatched_streams": 0,
+    "facts_ok": 36,
+    "tool_responses": 72,
+    "tokens": {
+      "input": 37022,
+      "output": 3578,
+      "total": 40600
+    }
+  }
+}

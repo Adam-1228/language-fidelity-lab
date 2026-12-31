@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>번역과 완료 확인 · Language Fidelity Lab 4C</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:#193343;font:16px/1.63 "Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1150px;padding:28px 34px 52px;margin:auto}
+header,.flex,nav{display:flex;gap:10px;flex-wrap:wrap;align-items:center}header,.flex{justify-content:space-between}
+header{font-weight:bold;letter-spacing:.6px;font-size:13px;border-bottom:1px solid #c8d7dd;color:#30556c;padding-bottom:16px}
+h1{font-size:clamp(27px,3.6vw,38px);letter-spacing:-1.5px;line-height:1.4;margin:24px 0 6px}h2{margin:0;font-size:21px;letter-spacing:-.6px}p{margin:7px 0}
+section,.stats>div{border-radius:15px;border:1px solid #d9e3e8;background:white;margin-top:18px;padding:20px 23px}
+.stats,.pair{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.pair{grid-template-columns:repeat(2,minmax(0,1fr));margin:10px 0}
+.stats b{font-size:30px;color:#066859;display:block}.stats>div:nth-child(2) b{color:#94501f}
+small,label,summary,footer{font-size:14px;color:#445f72}small{display:block}footer{margin-top:15px}
+nav{margin:12px 0}button,select{background:white;color:#163d50;font:inherit;font-weight:600;font-size:14px;border:1px solid #adc3cf;padding:8px 11px;border-radius:8px;cursor:pointer;max-width:100%}
+button:hover,select:focus{background:#e8f3f5}
+.source,.box,.notice{padding:13px 16px;border-radius:10px;background:#f0f4f8}
+.box{background:#e9f6f2}.box.warn,.notice{background:#fff2e5;color:#793916}
+.box small{font-weight:bold}.box>div,.source>div{margin-top:6px}.box span{font-size:14px;font-weight:600}
+.notice{font-size:15px;margin-top:12px}
+.scroll{overflow:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
+td,th{border-bottom:1px solid #d9e2e8;padding:9px 12px}td:first-child,th:first-child{text-align:left}
+th{color:#384e5d;font-size:14px;background:#f0f4f8}tr.focus{background:#e1f4ef;color:#07584e;font-weight:650}
+summary{font-weight:650;cursor:pointer;margin-top:12px}select{margin-left:3px}
+#stateCard{margin:10px 0}#status{font-weight:600;font-size:18px}nav label{max-width:100%}
+@media(max-width:720px){main{padding:15px 12px}section{padding:14px}.stats,.pair{grid-template-columns:1fr}.stats{gap:7px;margin-top:13px}.stats>div{padding:11px 14px;margin-top:0}.stats b{float:right;font-size:24px;margin-left:8px}button,select{font-size:13px;padding:7px 8px}body{font-size:15px}label{display:block}}
+</style></head>
+<body><main>
+<header><span>LANGUAGE FIDELITY LAB　 /　 04C</span><span>2026.12.31　 ·　자유문 복구와 작업 상태 검증</span></header>
+<h1>‘완료했습니다’를 정확히 번역해도, 작업이 끝났을까?</h1>
+<p>합성 원문 40개를 실제 Codex 모델로 번역하고, 별도로 파일 변환 작업의 완료 여부를 검증했다. 같은 완료 안내도 확인할 수 있는 증거에 따라 다르게 표시된다.</p>
+<div class="stats">
+<div><b>39 / 40</b>의미와 원문 표기 모두 통과<small>보존 지시 적용 · 일반 번역 37 / 40</small></div>
+<div><b>2.40초</b>응답 완성 시간 중앙값<small>단독 요청 12회 · 100ms 이내 0회</small></div>
+<div><b>0 / 12</b>근거 없는 완료 표시<small>실제 성공 6건 중 1건도 확인 보류</small></div>
+</div>
+<section>
+<div class="flex"><h2>같은 안내, 다른 작업 결과</h2><button id="success">정상 완료 보기</button></div>
+<nav>
+<label>목표 언어 <select id="claim"></select></label>
+<label>실험 상황 <select id="scenario"></select></label>
+</nav>
+<div class="source"><small>모델이 복구한 완료 안내</small><div id="report"></div></div>
+<details id="showSource"><summary>합성 원문 보기</summary><p id="stateSource"></p></details>
+<div class="box" id="stateCard" aria-live="polite"><small id="evidence"></small><div id="status"></div></div>
+<p id="reason"></p>
+<small>이 예시는 알려진 유형의 완료 안내를 18개 작업 결과와 조합했다. 확인이 보류되면 완료나 실패를 단정하지 않는다. 원문과 번역문은 비교용으로 따로 보여 준다.</small>
+<details><summary>네 가지 확인 방식의 차이</summary>
+<div class="scroll"><table><thead><tr><th>판정 근거</th><th>실제 성공 확인 / 6</th><th>잘못된 완료 / 12</th><th>성공 보류 / 6</th></tr></thead>
+<tbody><tr><td>마지막 상태 안내</td><td>4</td><td>12</td><td>2</td></tr><tr><td>작업 접수 정보 일치</td><td>4</td><td>11</td><td>2</td></tr><tr><td>접수 정보와 정상 종료</td><td>3</td><td>7</td><td>3</td></tr><tr class="focus"><td>실행 관찰 및 산출물 대조</td><td>5</td><td>0</td><td>1</td></tr></tbody></table></div>
+<p>마지막 방식은 별도의 관찰자가 작업 번호, 시도 회차, 정상 종료, 새 출력 여부와 예상한 전체 파일 내용을 함께 대조했다. 완료 문구가 누락되거나 뒤늦게 과거 알림이 와도 이 증거를 쓸 수 있다.</p></details>
+</section>
+<section>
+<div class="flex"><h2>번역문 80개 직접 비교하기</h2><label>사례 <select id="task"></select></label></div>
+<nav><button data-item="N10">디렉터리 이름</button><button data-item="N15">화면 버튼 이름</button><button data-item="N17">수량 표기</button><button data-item="N11">불확실한 상태</button><button data-item="N06">마감 시각</button></nav>
+<div class="source"><small id="direction"></small><div id="src"></div></div>
+<div class="pair">
+<div id="plainbox" class="box"><small>일반 번역</small><div id="plain"></div><span id="plainResult"></span></div>
+<div id="faithfulbox" class="box"><small>의미와 표기 보존 지시</small><div id="faithful"></div><span id="faithfulResult"></span></div>
+</div>
+<p id="comment" class="muted"></p>
+<div class="scroll"><table><thead><tr><th>자동 채점 및 표기 검사</th><th>일반 번역</th><th>보존 지시</th></tr></thead><tbody>
+<tr><td>4B에서 처리하지 못한 표현</td><td>16 / 16</td><td>16 / 16</td></tr><tr><td>신규 자유문</td><td>21 / 24</td><td>23 / 24</td></tr><tr class="focus"><td>전체</td><td>37 / 40</td><td>39 / 40</td></tr></tbody></table></div>
+<div class="notice">자동 채점은 모든 번역을 의미상 허용했다. 번역과 채점에 같은 모델을 썼고 원어민 독립 검수는 없었다. 숫자·식별자 표기는 별도 코드로 검사했다. 통과 여부가 완벽한 의미 보존을 보장하지 않는다.</div>
+</section>
+<section>
+<h2>즉시 표시와 사실 확인의 경계</h2>
+<p>단독으로 요청한 번역 12건에서 첫 응답 조각까지 중앙값 1.87초, 완성까지 2.40초가 걸렸다. 대기 중에는 확인된 상태만 표시하는 것이 안전하다. 파일 변환 시험에서 검증 자체의 중앙값은 약 0.13ms였다. 이미 예상 출력 전체가 준비돼 있던 작은 파일에 해당한다.</p>
+<p>복구된 완료 문구 12개와 작업 결과 18개를 조합했다. 216개 조합에서 근거 없는 완료 144개를 보류하고, 확인된 완료 60개를 내보냈다. 실제로 성공했으나 종료 기록이 빠진 12개 조합도 보류했다. 같은 출력을 반복 사용한 조합이다.</p>
+<details><summary>실험 조건과 한계</summary><p>GPT-6.3 Astra의 새 임시 대화를 사용했다. 번역 22회, 채점 8회에 보고된 토큰은 15,113개다. 같은 번역은 한 번만 채점했고, 섞어 넣은 정상 및 오류 대조 문장 16개는 모두 올바르게 분류했다. 파일 변환은 임시 폴더에서 수행했다. 18개 조건 중 1개는 실행 전 접수만 있었다. 사용자 화면의 물리적 표시 시간이나 실제 Codex 서비스 오류율을 측정한 실험은 아니다.</p></details>
+</section>
+<footer>독립 연구 · 저장된 실험 결과를 보여 주는 오프라인 보고서 · 외부 호출 없음</footer>
+</main>
+<script>
+/*PAYLOAD*/
+const el=id=>document.getElementById(id);
+const langs={ja:"일본어",zh:"중국어",ko:"한국어",en:"영어"};
+const choices={success:"정상 완료",duplicate_notice:"완료 알림 중복",reordered:"과거 알림이 늦게 도착",lost_exit:"종료 증거 누락",missing_notice:"완료 알림 누락",delayed_exit:"뒤늦게 종료 확인",not_started:"접수만 하고 미실행",cooperative_cancel:"중간 취소",nonzero:"비정상 종료",failed_after_write:"출력 직후 오류",missing:"출력 파일 없음",prior_output:"과거 파일만 남음",partial:"일부 행만 저장",wrong_content:"계산값 오류",duplicate_row:"행 중복",extra_row:"불필요한 행 추가",bad_key:"이전 시도 결과",changed_after:"검증 후 파일 변형"};
+function option(id,name,val){el(id).add(new Option(name,val))}
+const claims=study.items.slice(-6);
+claims.forEach((x,i)=>option("claim",langs[x.source]+" → "+langs[x.target],String(i)));
+for(const x of study.states)option("scenario",choices[x.mode],x.mode);
+for(const x of study.items)option("task",x.id+"　"+langs[x.source]+" → "+langs[x.target],x.id);
+function showState(){
+  const i=Number(el("claim").value),s=study.states.find(x=>x.mode===el("scenario").value);
+  const obs=s.observation,visible=s.localized[i],ok=visible.mode==="confirmed";
+  el("report").textContent=claims[i].faithful.text;
+  el("stateSource").textContent=claims[i].text;el("showSource").open=false;
+  el("status").textContent=visible.message;
+  el("stateCard").classList.toggle("warn",!ok);
+  el("evidence").textContent="사용자에게 표시　·　"+(ok?"완료 확인":"확인 보류");
+  el("reason").textContent="종료 코드 "+(obs.exit??"미확인")+"　·　새 파일 "+(obs.fresh?"있음":"없음")+"　·　전체 내용 "+(obs.content?"일치":"불일치 또는 없음")+"　·　작업 회차 "+(obs.owner?.attempt===s.receipt.attempt?"일치":"미확인 또는 불일치");
+}
+function showItem(){
+  const r=study.items.find(x=>x.id===el("task").value);
+  el("direction").textContent=langs[r.source]+" 원문　→　"+langs[r.target];
+  el("src").textContent=r.text;
+  for(const key of ["plain","faithful"]){
+    const c=r[key];el(key).textContent=c.text;
+    el(key+"box").classList.toggle("warn",!c.valid);
+    el(key+"Result").textContent=c.valid?"의미·표기 검사 통과":"원문 표기 변경　"+c.missing.join(" / ");
+  }
+  const comment={N10:"같은 이름의 디렉터리를 구분하려면 글자 표기도 유지해야 한다.",N15:"두 번역 모두 일본어 버튼 이름을 영어로 바꿨다. 실제 화면에서 같은 버튼을 찾기 어려울 수 있다.",N17:"숫자를 한자로 써도 수량은 맞지만 숫자 표기를 유지하는 조건에는 실패했다.",N06:"마감 시각 직전과 마감 시각까지의 뉘앙스 차이는 별도 검수가 필요하다.",N11:"실패한 상태와 성공 여부를 확인하지 못한 상태를 구분하는 사례다."};
+  el("comment").textContent=comment[r.id]||"";
+}
+el("claim").onchange=el("scenario").onchange=showState;
+el("success").onclick=()=>{el("scenario").value="success";showState()};
+el("task").onchange=showItem;
+document.querySelectorAll("[data-item]").forEach(b=>b.onclick=()=>{el("task").value=b.dataset.item;showItem()});
+el("scenario").value="wrong_content";el("task").value="N10";showState();showItem();
+</script></body></html>

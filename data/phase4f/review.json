@@ -1,0 +1,286 @@
+{
+  "model": "gpt-6.3-astra",
+  "batches": [
+    [
+      "P01",
+      "P05",
+      "P09",
+      "P12",
+      "P17",
+      "P21",
+      "P25",
+      "P29",
+      "P33",
+      "P37",
+      "P40"
+    ],
+    [
+      "P02",
+      "P06",
+      "P10",
+      "P14",
+      "P18",
+      "P22",
+      "P26",
+      "P30",
+      "P34",
+      "P38",
+      "P42"
+    ],
+    [
+      "P03",
+      "P07",
+      "P11",
+      "P15",
+      "P20",
+      "P23",
+      "P27",
+      "P31",
+      "P35",
+      "P39",
+      "P43"
+    ],
+    [
+      "P04",
+      "P08",
+      "P13",
+      "P16",
+      "P19",
+      "P24",
+      "P28",
+      "P32",
+      "P36",
+      "P41",
+      "P44"
+    ]
+  ],
+  "usage": [
+    1415,
+    1312,
+    1322,
+    1479
+  ],
+  "prompt": "Compare the source directly to the Korean candidate, without reverse translation. Evaluate meaning, not politeness or style. Preserve all facts, action order, exact timing and tense, quantities, retry limits (at most vs exactly), names, scope, status, negation and its condition. Missing or added material meaning is changed. If unsure choose uncertain. Return only one JSON array of STRINGS in order, one per item. Exactly three pipe-separated fields per string: id|verdict|concise specific Korean reason. verdict must be faithful, changed or uncertain. No other pipe symbols. Data follows.\n",
+  "answers": [
+    {
+      "id": "P01",
+      "verdict": "faithful",
+      "reason": "7분 뒤 저장 후 백업할 계획, 정확히 2회 재시도, 승인 전 삭제 금지가 모두 일치함."
+    },
+    {
+      "id": "P05",
+      "verdict": "changed",
+      "reason": "저장에 앞서 서명했다는 의미가 처음 서명했다는 의미로 바뀜."
+    },
+    {
+      "id": "P09",
+      "verdict": "faithful",
+      "reason": "6분 뒤 압축 후 암호화할 계획, 정확히 1회 재시도, 오류 시 게시 금지가 일치함."
+    },
+    {
+      "id": "P12",
+      "verdict": "faithful",
+      "reason": "8분 뒤 확인 후 서명할 계획, 최대 2회 재시도, 취소 요청 수신 시 업로드 금지가 일치함."
+    },
+    {
+      "id": "P17",
+      "verdict": "faithful",
+      "reason": "6분 전 암호화 후 서명한 사실, 최대 3회 재시도, 취소 요청 시 업로드 금지가 일치함."
+    },
+    {
+      "id": "P21",
+      "verdict": "faithful",
+      "reason": "방금 복사 후 백업한 사실, 최대 4회 재시도, 검증 실패 시 전송 금지가 일치함."
+    },
+    {
+      "id": "P25",
+      "verdict": "changed",
+      "reason": "검사 후 백업해야 하는데 백업 후 검사하는 것으로 순서가 뒤바뀜."
+    },
+    {
+      "id": "P29",
+      "verdict": "changed",
+      "reason": "정확히 2회 재시도가 최대 2회 재시도로 바뀜."
+    },
+    {
+      "id": "P33",
+      "verdict": "changed",
+      "reason": "4분 뒤 전송할 계획이 4분 전에 전송한 사실로 바뀜."
+    },
+    {
+      "id": "P37",
+      "verdict": "faithful",
+      "reason": "2분 전 검사 후 복사한 사실, 정확히 4회 재시도, 오류 시 게시 금지가 일치함."
+    },
+    {
+      "id": "P40",
+      "verdict": "changed",
+      "reason": "방금 leaf.txt를 백업 후 변환한 사실과 정확히 1회라는 재시도 횟수 및 검증 실패 시 전송 금지가 누락되고 모든 작업을 재시도한다는 의미가 추가됨."
+    },
+    {
+      "id": "P02",
+      "verdict": "changed",
+      "reason": "정확히 2회 재시도한다는 내용과 승인 전까지 삭제하지 않는다는 조건이 누락됨."
+    },
+    {
+      "id": "P06",
+      "verdict": "changed",
+      "reason": "제외 대상이 오류가 있는 행에서 오류가 없는 행으로 반전됨."
+    },
+    {
+      "id": "P10",
+      "verdict": "changed",
+      "reason": "승인 전에는 삭제하지 않는다는 조건이 누락되고 방금이라는 시점이 이제로 바뀜."
+    },
+    {
+      "id": "P14",
+      "verdict": "faithful",
+      "reason": "5분 뒤 백업 후 압축하는 계획과 정확히 2회 재시도 및 취소 요청 시 업로드하지 않는 조건이 일치함."
+    },
+    {
+      "id": "P18",
+      "verdict": "faithful",
+      "reason": "검사 실패 시 게시하지 않는다는 조건과 부정이 일치함."
+    },
+    {
+      "id": "P22",
+      "verdict": "changed",
+      "reason": "승인 전까지 삭제하지 않겠다는 행위자의 약속이 삭제되지 않는다는 상태 진술로 바뀜."
+    },
+    {
+      "id": "P26",
+      "verdict": "faithful",
+      "reason": "방금 파일을 읽은 뒤 복사한 시점과 순서가 일치함."
+    },
+    {
+      "id": "P30",
+      "verdict": "faithful",
+      "reason": "방금 복사 후 암호화한 순서와 최대 1회 재시도 및 검증 실패 시 전송하지 않는 조건이 일치함."
+    },
+    {
+      "id": "P34",
+      "verdict": "changed",
+      "reason": "실행 횟수의 순서가 처음 3회 다음 1회에서 처음 1회 다음 3회로 뒤바뀜."
+    },
+    {
+      "id": "P38",
+      "verdict": "changed",
+      "reason": "최대 5회 재시도가 최대 5회 재시험으로 바뀌어 작업의 의미가 달라짐."
+    },
+    {
+      "id": "P42",
+      "verdict": "changed",
+      "reason": "파일명 대소문자가 바뀌고 방금 완료한 시점과 검증 실패 시 전송하지 않는 조건이 누락되며 최대 4회 재시도가 최대 4번씩 시도하는 것으로 바뀜."
+    },
+    {
+      "id": "P03",
+      "verdict": "faithful",
+      "reason": "최대 2번 더 시도한다는 의미가 일치함."
+    },
+    {
+      "id": "P07",
+      "verdict": "changed",
+      "reason": "최대 2회 재시도와 오류 시 공개하지 않는다는 조건이 누락되고 검사에 반복 의미가 추가됨."
+    },
+    {
+      "id": "P11",
+      "verdict": "faithful",
+      "reason": "방금 저장 후 검사한 순서와 최대 3회 재시도 및 승인 전 삭제 금지가 일치함."
+    },
+    {
+      "id": "P15",
+      "verdict": "changed",
+      "reason": "방금 8번째 항목까지 검사했다는 진행 지점을 8개를 검사했다는 수량으로 바꾸고 시점도 누락함."
+    },
+    {
+      "id": "P20",
+      "verdict": "changed",
+      "reason": "정확히 1회 재시도와 오류 시 게시하지 않는다는 조건이 누락됨."
+    },
+    {
+      "id": "P23",
+      "verdict": "faithful",
+      "reason": "4분 전 압축 후 복사한 순서와 정확히 3회 재시도 및 승인 전 삭제 금지가 일치함."
+    },
+    {
+      "id": "P27",
+      "verdict": "faithful",
+      "reason": "방금 검사 후 압축한 순서와 최대 5회 재시도 및 승인 전 삭제 금지가 일치함."
+    },
+    {
+      "id": "P31",
+      "verdict": "changed",
+      "reason": "검증 실패 시 전송하지 않는다는 조건이 누락되고 방금이라는 시점이 덜 명확해짐."
+    },
+    {
+      "id": "P35",
+      "verdict": "faithful",
+      "reason": "9분 전 변환 후 저장한 순서와 최대 5회 재시도 및 오류 시 게시 금지가 일치함."
+    },
+    {
+      "id": "P39",
+      "verdict": "changed",
+      "reason": "방금 완료한 작업을 앞으로 가능한 작업으로 바꾸고 최대 1회 재시도 제한과 검증 실패 시 전송 금지를 누락함."
+    },
+    {
+      "id": "P43",
+      "verdict": "faithful",
+      "reason": "승인받기 전에는 전송하지 않는다는 조건이 일치함."
+    },
+    {
+      "id": "P04",
+      "verdict": "faithful",
+      "reason": "방금 백업 후 변환한 순서와 정확히 1번 재시도 및 검증 실패 시 전송 금지가 일치함."
+    },
+    {
+      "id": "P08",
+      "verdict": "faithful",
+      "reason": "8분 뒤 검사 후 서명할 계획과 최대 2번 재시도 및 취소 요청 시 업로드 금지가 일치함."
+    },
+    {
+      "id": "P13",
+      "verdict": "changed",
+      "reason": "정확히 4번 재시도한다는 의미가 불분명해졌고 오류가 있으면 공개하지 않는다는 조건이 누락됨."
+    },
+    {
+      "id": "P16",
+      "verdict": "faithful",
+      "reason": "6분 전 암호화 후 서명한 순서와 최대 3번 재시도 및 취소 요청 시 업로드 금지가 일치함."
+    },
+    {
+      "id": "P19",
+      "verdict": "changed",
+      "reason": "방금이라는 시점과 승인 전 삭제 금지가 누락됐고 최대 3번 재시도가 최대 3번 시도로 바뀜."
+    },
+    {
+      "id": "P24",
+      "verdict": "faithful",
+      "reason": "3분 뒤 변환 후 검사할 계획과 최대 2번 재시도 및 오류 발생 시 게시 금지가 일치함."
+    },
+    {
+      "id": "P28",
+      "verdict": "faithful",
+      "reason": "방금 서명 후 암호화한 순서와 정확히 4번 재시도 및 검증 실패 시 전송 금지가 일치함."
+    },
+    {
+      "id": "P32",
+      "verdict": "changed",
+      "reason": "세 번째 요청을 취소하지 않았다는 부정이 취소했다는 긍정으로 바뀜."
+    },
+    {
+      "id": "P36",
+      "verdict": "changed",
+      "reason": "백업한 다음 압축한다는 내용이 다시 압축한다는 내용으로 바뀌어 이전 압축 이력이 추가됨."
+    },
+    {
+      "id": "P41",
+      "verdict": "changed",
+      "reason": "승인이 없으면 덮어쓰지 않는다는 조건이 승인 없이도 덮어쓴다는 뜻으로 바뀜."
+    },
+    {
+      "id": "P44",
+      "verdict": "faithful",
+      "reason": "5분 전 서명 후 저장한 순서와 정확히 3번 재시도 및 취소 요청 시 업로드 금지가 일치함."
+    }
+  ]
+}

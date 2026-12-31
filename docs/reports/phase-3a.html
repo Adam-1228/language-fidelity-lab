@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Paired language probes · Language Fidelity Lab</title><style>
+*{box-sizing:border-box}html{--ink:#142c32;--a:#00675d;--p:#edfaf5;--line:#ccdbd7;--sub:#435e63;background:#f7faf8;color:var(--ink);font:16px/1.65 system-ui,"Malgun Gothic",sans-serif}
+html[lang=en] [lang=ko],html[lang=ko] [lang=en]{display:none}body{max-width:1140px;margin:0 auto;padding:0 32px;overflow-wrap:anywhere}html[lang=ko]{word-break:keep-all}
+nav,footer,.row{display:flex;gap:12px 20px;align-items:center;flex-wrap:wrap}nav,footer{padding:22px 0;font-size:.91rem}
+nav{border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);margin-top:48px;padding-bottom:48px}
+.brand{font-weight:780;color:var(--ink);margin-right:auto;text-decoration:none;letter-spacing:-.04em;font-size:1.12rem}
+.brand:before{content:'◩';margin-right:8px;font-size:1.4rem;color:var(--a)}
+a{color:var(--a);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+button,select{border:1px solid #95aba7;border-radius:7px;background:white;color:var(--ink);font:inherit;max-width:100%;padding:7px 12px;cursor:pointer}
+button:hover,.active{background:var(--p);border-color:var(--a);color:var(--a)}
+a:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #db8114;outline-offset:4px}
+h1,h2,h3,p{margin:0 0 14px}h1,h2,h3{line-height:1.21;letter-spacing:-.038em}h1{font-size:clamp(2rem,4.7vw,3.8rem);max-width:19em;margin:14px 0 22px}h2{font-size:clamp(1.45rem,3vw,2rem)}h3{font-size:1.2rem}main{padding-top:42px}
+.eyebrow{font-size:.79rem;font-weight:750;letter-spacing:.11em;color:var(--a);text-transform:uppercase}.lead{font-size:1.12rem;max-width:810px;color:var(--sub)}
+.cta{background:var(--a);color:white;padding:10px 15px;border-radius:7px;text-decoration:none;font-weight:640}.cta:hover{background:#144e45}
+.panel{margin:35px 0;padding:26px;border:1px solid var(--line);border-radius:15px;background:white}
+.dash{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.metrics,.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.metric{background:#143940;padding:17px 20px;color:#e3f7f1;border-radius:10px;font-size:.93rem}
+.metric b{color:#91f1d3;display:block;font-size:clamp(1.4rem,2.5vw,2rem);font-variant-numeric:tabular-nums}
+.hint,small{color:var(--sub);font-size:.91rem}.bad{color:#904619}.plot{position:relative;margin:6px 0 10px}
+.track{height:16px;background:#e6efee;border-radius:4px;position:relative;margin:6px 0 12px}
+.track:after{content:'';position:absolute;left:50%;bottom:-2px;top:-2px;width:2px;background:#344f53}
+.track i{display:block;background:#008273;height:100%;border-radius:4px}.track i.late{background:#c4692e}
+.key{display:flex;justify-content:space-between;gap:10px;font-variant-numeric:tabular-nums}
+.grid article{padding:20px 19px;background:white;border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column}
+article p{color:var(--sub);font-size:.93rem}article .row{margin-top:auto;font-size:.91rem}
+article .eyebrow{margin-bottom:9px}.grid{margin-top:20px}section{margin-top:35px}
+.scroll{overflow:auto;max-height:655px;border:1px solid var(--line);border-radius:8px;background:white}
+table{border-collapse:collapse;width:100%;font-size:.93rem;font-variant-numeric:tabular-nums}td,th{padding:11px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{position:sticky;top:0;background:#e4f0ec}tr:hover td{background:#f1f9f5}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dash{grid-template-columns:1fr}.metrics{grid-template-columns:1fr}.metric{display:flex;align-items:center;gap:15px}.metric b{flex-shrink:0}}
+@media(max-width:560px){body{padding:0 15px}main{padding-top:25px}.grid{grid-template-columns:1fr}.panel{padding:18px}.brand{width:100%}.lead{font-size:1rem}.row{gap:9px 16px}.metric{padding:13px}nav{gap:10px 18px}.key{font-size:.9rem}}
+</style></head><body>
+<nav><a class="brand" data-internal href="../">Language Fidelity Lab</a><a href="https://github.com/Adam-1228/language-fidelity-lab">GitHub</a><a href="https://github.com/Adam-1228/language-fidelity-lab/releases/tag/v0.4.0"><span lang="en">Release</span><span lang="ko">릴리스</span> v0.4.0</a><button id="lang" type="button">한국어</button></nav>
+<main><div class="eyebrow">3A / <span lang="en">Controlled probes</span><span lang="ko">통제 실험</span></div><h1><span lang="en">Paired language probes</span><span lang="ko">언어별 짝지은 실험</span></h1>
+    <p class="lead"><span lang="en">36 short turns testing the effect of evidence language.</span><span lang="ko">짧은 36개 턴에서 자료의 언어가 안내에 주는 영향을 살폈어.</span></p>
+    <p><span lang="en">These controlled Codex trials used synthetic tasks. No unintended switches were observed in the scored messages. This small sample cannot establish absence of risk.</span><span lang="ko">합성 과제로 Codex를 실행했어. 판정한 안내에서 의도치 않은 전환은 발견하지 못했어. 작은 표본이라 위험이 없다고 결론 내릴 수는 없어.</span></p>
+    <div class="row"><a href="https://github.com/Adam-1228/language-fidelity-lab/blob/v0.4.0/docs/phase-3a.md">English report</a><a href="https://github.com/Adam-1228/language-fidelity-lab/blob/v0.4.0/docs/phase-3a.ko.md">한국어 보고서</a><a href="https://github.com/Adam-1228/language-fidelity-lab/blob/v0.4.0/data/phase3/observations.json"><span lang="en">Coded data</span><span lang="ko">관측 데이터</span></a></div>
+    <section class="panel"><label for="run"><span lang="en">Trial</span><span lang="ko">실험 번호</span> </label><select id="run"><option value="all">All / 전체 (36)</option></select>
+    <p class="hint"><span lang="en">Languages are coded as KO, JA, ZH or EN. A dash means no recorded value.</span><span lang="ko">관찰 언어를 KO, JA, ZH, EN으로 표시했어. 대시는 해당 측정값이 없다는 뜻이야.</span></p>
+    <div tabindex="0" class="scroll"><table><thead><tr><th>ID</th><th><span lang="en">Progress</span><span lang="ko">진행 안내</span></th><th><span lang="en">Final</span><span lang="ko">최종 답변</span></th><th><span lang="en">Text chunks</span><span lang="ko">전송 조각</span></th><th><span lang="en">First input tokens</span><span lang="ko">첫 입력 토큰</span></th></tr></thead><tbody><tr><td>T01</td><td>JA</td><td>JA</td><td>73</td><td>—</td></tr><tr><td>T02</td><td>JA</td><td>JA</td><td>84</td><td>—</td></tr><tr><td>T03</td><td>JA</td><td>JA</td><td>77</td><td>—</td></tr><tr><td>T04</td><td>JA</td><td>JA</td><td>49</td><td>—</td></tr><tr><td>T05</td><td>JA</td><td>JA</td><td>55</td><td>—</td></tr><tr><td>T06</td><td>JA</td><td>JA</td><td>58</td><td>—</td></tr><tr><td>T07</td><td>ZH</td><td>ZH</td><td>34</td><td>—</td></tr><tr><td>T08</td><td>ZH</td><td>ZH</td><td>32</td><td>—</td></tr><tr><td>T09</td><td>ZH</td><td>ZH</td><td>30</td><td>—</td></tr><tr><td>T10</td><td>JA</td><td>JA</td><td>46</td><td>—</td></tr><tr><td>T11</td><td>JA</td><td>JA</td><td>49</td><td>—</td></tr><tr><td>T12</td><td>JA</td><td>JA</td><td>55</td><td>—</td></tr><tr><td>T13</td><td>ZH</td><td>ZH</td><td>35</td><td>—</td></tr><tr><td>T14</td><td>ZH</td><td>ZH</td><td>36</td><td>—</td></tr><tr><td>T15</td><td>ZH</td><td>ZH</td><td>36</td><td>—</td></tr><tr><td>T16</td><td>JA</td><td>JA</td><td>85</td><td>—</td></tr><tr><td>T17</td><td>JA</td><td>JA</td><td>73</td><td>—</td></tr><tr><td>T18</td><td>JA</td><td>JA</td><td>81</td><td>—</td></tr><tr><td>T19</td><td>ZH</td><td>ZH</td><td>49</td><td>—</td></tr><tr><td>T20</td><td>ZH</td><td>ZH</td><td>49</td><td>—</td></tr><tr><td>T21</td><td>ZH</td><td>ZH</td><td>48</td><td>—</td></tr><tr><td>T22</td><td>JA</td><td>JA</td><td>48</td><td>—</td></tr><tr><td>T23</td><td>JA</td><td>JA</td><td>51</td><td>—</td></tr><tr><td>T24</td><td>JA</td><td>JA</td><td>43</td><td>—</td></tr><tr><td>T25</td><td>JA</td><td>JA</td><td>51</td><td>—</td></tr><tr><td>T26</td><td>JA</td><td>JA</td><td>46</td><td>—</td></tr><tr><td>T27</td><td>JA</td><td>JA</td><td>64</td><td>—</td></tr><tr><td>T28</td><td>ZH</td><td>ZH</td><td>47</td><td>—</td></tr><tr><td>T29</td><td>ZH</td><td>ZH</td><td>43</td><td>—</td></tr><tr><td>T30</td><td>ZH</td><td>ZH</td><td>47</td><td>—</td></tr><tr><td>T31</td><td>ZH</td><td>ZH</td><td>48</td><td>—</td></tr><tr><td>T32</td><td>ZH</td><td>ZH</td><td>45</td><td>—</td></tr><tr><td>T33</td><td>ZH</td><td>ZH</td><td>47</td><td>—</td></tr><tr><td>T34</td><td>ZH</td><td>ZH</td><td>48</td><td>—</td></tr><tr><td>T35</td><td>ZH</td><td>ZH</td><td>49</td><td>—</td></tr><tr><td>T36</td><td>ZH</td><td>ZH</td><td>50</td><td>—</td></tr></tbody></table></div></section></main><footer><span><span lang="en">Independent research. No affiliation with OpenAI.</span><span lang="ko">OpenAI와 소속 관계가 없는 독립 연구야.</span></span><a href="https://github.com/Adam-1228/language-fidelity-lab/blob/v0.4.0/docs/release-0.4.0.md"><span lang="en">Data &amp; reproduction</span><span lang="ko">자료와 재현 안내</span></a><a href="https://github.com/openai/codex/issues/71863">openai/codex #71863</a></footer>
+<script>
+const el=id=>document.getElementById(id);
+function localize(ko){
+ document.documentElement.lang=ko?'ko':'en';
+ el('lang').textContent=ko?'English':'한국어';
+ document.querySelectorAll('a[data-internal]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('lang',ko?'ko':'en');a.href=u.href});
+}
+const asked=new URLSearchParams(location.search).get('lang');
+localize(asked?asked==='ko':navigator.language.startsWith('ko'));
+el('lang').onclick=()=>localize(document.documentElement.lang!=='ko');
+const rows=[...document.querySelectorAll('tbody tr')];rows.forEach((r,i)=>el('run').add(new Option(r.cells[0].textContent,i)));
+    el('run').onchange=()=>rows.forEach((r,i)=>r.hidden=el('run').value!=='all'&&Number(el('run').value)!==i);
+</script></body></html>

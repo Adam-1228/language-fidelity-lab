@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>안내의 의미를 살리는 언어 복구 · Language Fidelity Lab 4B</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f8;color:#142f3a;font:16px/1.65 "Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1130px;margin:auto;padding:26px 32px 60px}
+header,.row,nav,.choose{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,.row{justify-content:space-between}
+header{padding:4px 0 14px;font:bold 13px/1.6 system-ui;color:#245167;border-bottom:1px solid #ccd8de;letter-spacing:.65px}
+h1{margin:23px 0 6px;font-size:clamp(26px,3.7vw,38px);line-height:1.3;letter-spacing:-1.6px}
+h2{font-size:21px;line-height:1.4;letter-spacing:-.8px;margin:0}
+p{margin:7px 0 10px} b{color:#065b53}
+section,.stats>div{border:1px solid #dae3e8;background:white;border-radius:16px;padding:23px;margin-top:16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.stats>div{padding:16px 18px}
+.stats strong{display:block;color:#00665e;font-size:30px;line-height:1.45}
+.stats>div:last-child strong{color:#af451f}
+small,footer,.muted{display:block;font-size:14px;color:#486273}
+button,select{border:1px solid #b4c6ce;border-radius:8px;background:white;color:#244856;font:inherit;font-weight:600;font-size:14px;padding:8px 13px;cursor:pointer;max-width:100%}
+button:hover,button:focus-visible,select:focus-visible{background:#edf7f5}
+button[aria-pressed=true]{background:#075e54;color:white;border-color:#075e54}
+nav,.choose{margin:12px 0}label{font-size:14px}
+#card{border-radius:10px;background:#ecf7f4;border:1px solid #b7d9d1;padding:14px 18px}
+#card.warn,.notice{background:#fff5eb;border-color:#e2b693}
+#body{font-size:19px;font-weight:650;margin:6px 0}
+.notice{color:#773917;border-left:4px solid #ce7948;padding:10px 14px;margin-top:13px;font-size:15px}
+details{margin-top:11px}summary{cursor:pointer;font-size:15px;font-weight:600}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid #dfe7ea;padding:9px 12px}
+th{background:#f1f5f6;text-align:right;font-size:13px;color:#3e5966}
+td:first-child,th:first-child{text-align:left}
+tr.focus{background:#e1f4ee;font-weight:650;color:#005246}
+.scroll{margin:14px 0 10px;overflow:auto}
+footer{padding-top:14px}
+@media(max-width:690px){main{padding:16px 12px}section{padding:15px}.stats{grid-template-columns:1fr;gap:6px;margin-top:16px}.stats>div{margin-top:0;padding:10px 14px}.stats strong{font-size:25px;float:right;margin-left:5px}body{font-size:15px}button,select{padding:8px}nav,.choose{gap:6px}}
+</style></head>
+<body><main>
+<header><span>LANGUAGE FIDELITY LAB　/　04B</span><span>2026.12.31　·　일본어와 중국어 판별 및 복구</span></header>
+<h1>잘못된 언어를 가린 뒤, 안내의 의미는 남았을까?</h1>
+<p>파일명과 수량, 다음 행동까지 확인된 작업 상태가 있으면 차단 직후 다음 화면 갱신에서 복구한 문장을 확인했다.<br>다만 언어 오류를 놓치거나, 근거가 되는 작업 상태가 잘못되면 복구도 실패했다.</p>
+<div class="stats">
+<div><strong>372 / 372</strong>차단 뒤 즉시 복구<small>8개 상태 · 4개 목표 언어</small></div>
+<div><strong>18.0 ms</strong>차단 후 복구 시간 p95<small>첫 입력부터는 49.9 ms</small></div>
+<div><strong>12 / 384</strong>판별을 통과한 결함<small>중국어 취소 안내 → 일본어 목표</small></div>
+</div>
+<section>
+<div class="row"><h2>실제 측정한 안내 비교</h2><button id="miss">판별 실패 사례 보기</button></div>
+<div class="choose"><label>사용자가 지정한 언어　<select id="locale"><option value="ko">한국어</option><option value="ja">일본어</option><option value="zh">중국어 간체</option><option value="en">영어</option></select></label>
+<label>안내 상태　<select id="kind"><option value="permission">승인 대기</option><option value="running">검사 중</option><option value="paused">일시 중지</option><option value="failed">읽기 실패</option><option value="confirm">다음 행동 질문</option><option value="warning">중복 경고</option><option value="cancelled">취소</option><option value="complete">검사 완료</option></select></label></div>
+<nav id="method"><button data-arm="react">차단 직후 복구</button><button data-arm="event">작업 상태로 먼저 표시</button><button data-arm="late">상태가 120ms 늦게 도착</button><button data-arm="text">완성문 해석</button></nav>
+<div id="card" aria-live="polite"><small id="from"></small><div id="body"></div><div id="time"></div></div>
+<details id="raw"><summary>주입한 합성 원문 확인</summary><p id="original"></p></details>
+<small>첫 실행에서 한 글자씩 들어온 사례다. 내용을 다시 생성하지 않고 저장된 측정 결과를 보여 준다. 파일명은 원문 그대로 둔다.</small>
+</section>
+<section>
+<div class="row"><h2>복구 방법에 따른 결과</h2><label>실행　<select id="run"><option value="first">첫 번째</option><option value="repeat">두 번째</option></select></label></div>
+<nav id="mode"><button data-mode="all">전체</button><button data-mode="point">한 글자씩</button><button data-mode="chunk">여섯 글자씩</button><button data-mode="restore">완성문 복원</button></nav>
+<div class="scroll"><table><thead><tr><th>방법</th><th>오류 노출</th><th>의미 일치</th><th>노출 없이 일치</th><th>첫 입력부터 p95</th><th>차단 뒤 p95</th></tr></thead><tbody id="timing"></tbody></table></div>
+<small>p95는 올바른 안내가 완성된 관측값의 95%가 이 시간 안에 들어왔다는 뜻이다. 차단이 필요 없거나 복구하지 못한 경우는 해당 시간 계산에서 제외했다.</small>
+<div class="notice">완성문 해석기는 미리 정의한 16개 원문 형식만 이해한다. 같은 뜻으로 다시 쓴 별도 문장 128회는 모두 처리하지 못했다. 일반 번역 능력은 검증하지 않았다.</div>
+</section>
+<section><h2>일본어와 중국어를 더 잘 구분했을까?</h2>
+<div class="scroll"><table><thead><tr><th>평가 자료</th><th>4A 방지</th><th>4B 방지</th><th>4B 방지율</th><th>4B 정상문 손실</th></tr></thead><tbody id="accuracy"></tbody></table></div>
+<p>신규 안내에서 놓친 57회는 모두 문장 안에서 단어만 바뀌었다. 반대로 올바른 DNS 안내는 144회 모두 가려졌다. 사후 보조 실험에서 DNS의 정확한 위치를 기술 용어로 제공하자 144회 모두 보존됐다.</p>
+<small>4A 자료는 개발에 사용했다. 신규 안내는 규칙 고정 뒤 같은 연구자가 작성했다. 별도의 언어 자료는 로컬 ICU에서 표기를 추출했다. 세 전달 방식에 같은 사례를 사용했다.</small>
+</section>
+<section><h2>복구를 믿을 수 있는 조건</h2>
+<p>승인 대기를 저장 완료로 바꾸거나 실패한 읽기를 재시도했다고 쓰면 의미 보존 실패로 처리했다. 파일명·수량·상태·행동을 복구 문장에서 다시 읽고 일치 여부를 확인했다.</p>
+<p>실제 파일과 다른 이름을 같은 작업 번호로 보냈을 때 128회 모두 잘못된 이름을 표시했다. 별도 작업 접수 기록과 대조하면 이름 오류는 걸러졌지만 허위 완료 여부는 여전히 확인되지 않았다.</p>
+<details><summary>측정 범위와 한계</summary><p>합성 메시지 128개에 세 전달 방식과 다섯 표시 방식을 적용해 두 번 실행했다. 실제 시계로 Chrome 화면에 표시 가능한 문서 상태를 읽었다. 경고와 승인 등 네 예시는 화면 캡처와 접근성 트리에서도 확인했다. 사용자 인지 시간, 화면 읽기 프로그램의 음성 출력과 실제 도구 실행은 측정하지 않았다.</p></details>
+</section>
+<footer>독립 실험 · 오프라인 결과 화면 · 실제 Codex의 오류율을 추정하는 자료가 아니다.</footer>
+</main>
+<script>
+/*DATA*/
+const get=id=>document.getElementById(id);
+const names={ja:"일본어",zh:"중국어",en:"영어",ko:"한국어"};
+const ms=v=>v===null?"—":v.toFixed(1)+" ms";
+const ratio=(a,b)=>a+" / "+b;
+let arm="react",mode="all";
+function renderCard(){
+  const r=db.demo.find(x=>x.target===get("locale").value&&x.kind===get("kind").value);
+  const x=r[arm];
+  document.querySelectorAll("[data-arm]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.arm===arm));
+  get("from").textContent=names[r.from]+" 입력　→　"+names[r.target]+" 목표　·　"+(x.leak?"잘못된 언어가 노출됨":"잘못된 언어 노출 없음");
+  get("body").textContent=x.body;
+  get("time").textContent=x.sinceInput===null?"판별기가 놓쳐 복구가 시작되지 않았어. 작업 상태로 먼저 표시하는 방식을 비교해 봐.":"첫 입력부터 "+ms(x.sinceInput)+(x.sinceBlock===null?"":"　·　차단 뒤 "+ms(x.sinceBlock));
+  get("original").textContent=r.raw;
+  get("card").classList.toggle("warn",x.leak);
+  get("raw").open=false;
+}
+function add(id,cells,focus){
+  const row=document.createElement("tr");
+  for(const v of cells){const td=document.createElement("td");td.textContent=v;row.append(td)}
+  if(focus)row.className="focus";
+  get(id).append(row);
+}
+function timing(){
+  document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===mode));
+  const run=db.results[get("run").value], data=mode==="all"?run.all:run.byMode[mode];
+  get("timing").replaceChildren();
+  const labels={guard:"판별만 적용",react:"차단 직후 복구",event:"작업 상태 우선",late:"상태 120ms 지연",text:"완성문 해석"};
+  for(const [k,t] of Object.entries(data))add("timing",[labels[k],t.exposed,ratio(t.faithful,t.n),ratio(t.faithfulUnexposed,t.n),ms(t.input.p95),ms(t.blocked.p95)],k==="react");
+}
+for(const [name,key,kind] of [["기존 4A 일본어↔중국어","development"],["신규 진행 안내","progress"],["그중 문장 내 용어 교체","progress","inline"],["별도 지역·언어·통화 표기","terms"]]){
+  const row=db.classification[key],x=kind?row.prior.byKind[kind]:row.prior.all,y=kind?row.new.byKind[kind]:row.new.all;
+  add("accuracy",[name,ratio(x.prev,x.faults),ratio(y.prev,y.faults),(100*y.prev/y.faults).toFixed(1)+"%",y.clean?ratio(y.lost,y.clean):"—"],key==="progress"&&!kind);
+}
+get("miss").onclick=()=>{get("kind").value="cancelled";get("locale").value="ja";arm="react";renderCard()};
+get("kind").onchange=get("locale").onchange=renderCard;
+get("run").onchange=timing;
+for(const b of document.querySelectorAll("[data-mode]"))b.onclick=()=>{mode=b.dataset.mode;timing()};
+for(const b of document.querySelectorAll("[data-arm]"))b.onclick=()=>{arm=b.dataset.arm;renderCard()};
+renderCard();timing();
+</script>
+</body></html>

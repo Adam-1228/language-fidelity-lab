@@ -1,0 +1,21 @@
+{
+  "base": "0fa9c7b8423615cdce2d41d5014dab73a20b3534",
+  "chrome": "159.0.8154.113",
+  "python": "3.13.13",
+  "node": "v24.14.0",
+  "files": {
+    "data/phase4f/design.json": "53ec549e718acb5d496092fd372d82d91d15d5faf58c0716eecb53f85c9f774d",
+    "data/phase4f/positions.json": "9f77f0b64a864b637408a08f98562573e328daf1f0fd8b5b97ccc0202f302e9a",
+    "docs/phase-4g-protocol.md": "cdba13963a92446db53dff6095b1c8ba12dab4bb1c74326ce0a5f781e1a84e38",
+    "precision/corpus.py": "a77749e9a6364e5fb1fc6c93fa6c01eceab667febfcb429359b165e64f13e5b3",
+    "precision/events.py": "6962cb34de8f9c2f16129d18d638db74aad7a565224047b8dab4097f233ad876",
+    "precision/guard.mjs": "2908de753dafc145c9d7ab33dd02af562e2a36bbca13236fd4dac1bfb5ebcd33",
+    "release/__init__.py": "837c536a03259b2888a4eb0041f8b36cedbc1326706ac424e4183fd688742dfc",
+    "release/audit.py": "f1968ff299f8241a33a7f7e49a5bac81e29aac6437e93b37d6ec335fc4876e1b",
+    "release/cases.py": "37b62099099b2e3c54d8f8749a89f66c9e77c94898789783df4a49c77b4c3cd9",
+    "release/gate.mjs": "ae776da894c00b1485d3d0fb8d0f8e57e26cbd76c9d16b3045f786a3f59d223a",
+    "release/measure.py": "797792e75cc85516491a9d00f002091e531bc785bb5caf9dde8f63526f418ce6",
+    "release/monitor.mjs": "417a6f0d2ed1f4ac74a51f5790bf7f3393b391795730c83274f09f260bc9aa98",
+    "tests/test_phase4g.mjs": "d79df8997b72d8c8275a755a6701c58f80c7587ec2fc9da51c5db5dd16607852"
+  }
+}

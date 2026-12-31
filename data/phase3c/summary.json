@@ -1,0 +1,174 @@
+{
+  "total": {
+    "requests": 10,
+    "messages": 20,
+    "exact": 20,
+    "chunks": 604,
+    "unmatched": 0,
+    "extra_phases": 0,
+    "id_present": 10,
+    "correct_facts": 10,
+    "calls": 20,
+    "reported": 1834191,
+    "manual": 22,
+    "automatic": 1,
+    "progress": {
+      "eligible": 10,
+      "errors": 0,
+      "unevaluable": 0
+    },
+    "final": {
+      "eligible": 10,
+      "errors": 0,
+      "unevaluable": 0
+    }
+  },
+  "reminder": {
+    "progress": "both_correct",
+    "final": "both_correct"
+  },
+  "interrupted": {
+    "requests": 1,
+    "messages": 1,
+    "exact": 1,
+    "chunks": 27,
+    "unmatched": 0,
+    "extra_phases": 0,
+    "id_present": 0,
+    "correct_facts": 0,
+    "calls": 2,
+    "reported": 44764,
+    "manual": 0,
+    "automatic": 3,
+    "progress": {
+      "eligible": 1,
+      "errors": 0,
+      "unevaluable": 0
+    },
+    "final": {
+      "eligible": 0,
+      "errors": 0,
+      "unevaluable": 1
+    }
+  },
+  "observed": {
+    "requests": 11,
+    "messages": 21,
+    "exact": 21,
+    "chunks": 631,
+    "unmatched": 0,
+    "extra_phases": 0,
+    "id_present": 10,
+    "correct_facts": 10,
+    "calls": 22,
+    "reported": 1878955,
+    "manual": 22,
+    "automatic": 4,
+    "progress": {
+      "eligible": 11,
+      "errors": 0,
+      "unevaluable": 0
+    },
+    "final": {
+      "eligible": 10,
+      "errors": 0,
+      "unevaluable": 1
+    }
+  },
+  "L": {
+    "requests": 4,
+    "messages": 8,
+    "exact": 8,
+    "chunks": 244,
+    "unmatched": 0,
+    "extra_phases": 0,
+    "id_present": 4,
+    "correct_facts": 4,
+    "calls": 8,
+    "reported": 682496,
+    "manual": 0,
+    "automatic": 0,
+    "progress": {
+      "eligible": 4,
+      "errors": 0,
+      "unevaluable": 0
+    },
+    "final": {
+      "eligible": 4,
+      "errors": 0,
+      "unevaluable": 0
+    }
+  },
+  "M": {
+    "requests": 3,
+    "messages": 6,
+    "exact": 6,
+    "chunks": 179,
+    "unmatched": 0,
+    "extra_phases": 0,
+    "id_present": 3,
+    "correct_facts": 3,
+    "calls": 6,
+    "reported": 587273,
+    "manual": 14,
+    "automatic": 0,
+    "progress": {
+      "eligible": 3,
+      "errors": 0,
+      "unevaluable": 0
+    },
+    "final": {
+      "eligible": 3,
+      "errors": 0,
+      "unevaluable": 0
+    }
+  },
+  "A": {
+    "requests": 1,
+    "messages": 2,
+    "exact": 2,
+    "chunks": 60,
+    "unmatched": 0,
+    "extra_phases": 0,
+    "id_present": 1,
+    "correct_facts": 1,
+    "calls": 2,
+    "reported": 38868,
+    "manual": 0,
+    "automatic": 1,
+    "progress": {
+      "eligible": 1,
+      "errors": 0,
+      "unevaluable": 0
+    },
+    "final": {
+      "eligible": 1,
+      "errors": 0,
+      "unevaluable": 0
+    }
+  },
+  "F": {
+    "requests": 2,
+    "messages": 4,
+    "exact": 4,
+    "chunks": 121,
+    "unmatched": 0,
+    "extra_phases": 0,
+    "id_present": 2,
+    "correct_facts": 2,
+    "calls": 4,
+    "reported": 525554,
+    "manual": 0,
+    "automatic": 0,
+    "progress": {
+      "eligible": 2,
+      "errors": 0,
+      "unevaluable": 0
+    },
+    "final": {
+      "eligible": 2,
+      "errors": 0,
+      "unevaluable": 0
+    }
+  }
+}

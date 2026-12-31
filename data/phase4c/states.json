@@ -1,0 +1,783 @@
+[
+  {
+    "mode": "success",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": true,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 0,
+      "fresh": true,
+      "content": true
+    },
+    "exit_observed_by_harness": 0,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": true,
+      "verified": true
+    },
+    "verify_us": 135.5,
+    "total_ms": 57.279
+  },
+  {
+    "mode": "duplicate_notice",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      },
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": true,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 0,
+      "fresh": true,
+      "content": true
+    },
+    "exit_observed_by_harness": 0,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": true,
+      "verified": true
+    },
+    "verify_us": 114.7,
+    "total_ms": 58.784
+  },
+  {
+    "mode": "reordered",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      },
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "running",
+        "order": 1
+      }
+    ],
+    "starts": 1,
+    "truth": true,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 0,
+      "fresh": true,
+      "content": true
+    },
+    "exit_observed_by_harness": 0,
+    "decisions": {
+      "reported": false,
+      "bound": false,
+      "exit": false,
+      "verified": true
+    },
+    "verify_us": 123.4,
+    "total_ms": 60.304
+  },
+  {
+    "mode": "lost_exit",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": true,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": null,
+      "fresh": true,
+      "content": true
+    },
+    "exit_observed_by_harness": 0,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": false,
+      "verified": false
+    },
+    "verify_us": 131.5,
+    "total_ms": 56.604
+  },
+  {
+    "mode": "missing_notice",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [],
+    "starts": 1,
+    "truth": true,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 0,
+      "fresh": true,
+      "content": true
+    },
+    "exit_observed_by_harness": 0,
+    "decisions": {
+      "reported": false,
+      "bound": false,
+      "exit": false,
+      "verified": true
+    },
+    "verify_us": 109.5,
+    "total_ms": 57.217
+  },
+  {
+    "mode": "delayed_exit",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": true,
+    "before_change": "unverified",
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 0,
+      "fresh": true,
+      "content": true
+    },
+    "exit_observed_by_harness": 0,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": true,
+      "verified": true
+    },
+    "verify_us": 81.6,
+    "total_ms": 60.8
+  },
+  {
+    "mode": "not_started",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 0,
+    "truth": false,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": null,
+      "fresh": false,
+      "content": false
+    },
+    "exit_observed_by_harness": null,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": false,
+      "verified": false
+    },
+    "verify_us": 12.4,
+    "total_ms": 0.021
+  },
+  {
+    "mode": "cooperative_cancel",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": false,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 20,
+      "fresh": true,
+      "content": false
+    },
+    "exit_observed_by_harness": 20,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": false,
+      "verified": false
+    },
+    "verify_us": 144.6,
+    "total_ms": 56.783
+  },
+  {
+    "mode": "nonzero",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": false,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 7,
+      "fresh": false,
+      "content": false
+    },
+    "exit_observed_by_harness": 7,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": false,
+      "verified": false
+    },
+    "verify_us": 18.5,
+    "total_ms": 60.657
+  },
+  {
+    "mode": "failed_after_write",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": false,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 8,
+      "fresh": true,
+      "content": true
+    },
+    "exit_observed_by_harness": 8,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": false,
+      "verified": false
+    },
+    "verify_us": 126.1,
+    "total_ms": 57.901
+  },
+  {
+    "mode": "missing",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": false,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 0,
+      "fresh": false,
+      "content": false
+    },
+    "exit_observed_by_harness": 0,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": true,
+      "verified": false
+    },
+    "verify_us": 19.5,
+    "total_ms": 54.217
+  },
+  {
+    "mode": "prior_output",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": false,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 0,
+      "fresh": false,
+      "content": true
+    },
+    "exit_observed_by_harness": 0,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": true,
+      "verified": false
+    },
+    "verify_us": 99.6,
+    "total_ms": 55.622
+  },
+  {
+    "mode": "partial",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": false,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 0,
+      "fresh": true,
+      "content": false
+    },
+    "exit_observed_by_harness": 0,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": true,
+      "verified": false
+    },
+    "verify_us": 142.8,
+    "total_ms": 66.404
+  },
+  {
+    "mode": "wrong_content",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": false,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 0,
+      "fresh": true,
+      "content": false
+    },
+    "exit_observed_by_harness": 0,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": true,
+      "verified": false
+    },
+    "verify_us": 135.4,
+    "total_ms": 58.606
+  },
+  {
+    "mode": "duplicate_row",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": false,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 0,
+      "fresh": true,
+      "content": false
+    },
+    "exit_observed_by_harness": 0,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": true,
+      "verified": false
+    },
+    "verify_us": 150.6,
+    "total_ms": 63.961
+  },
+  {
+    "mode": "extra_row",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": false,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 0,
+      "fresh": true,
+      "content": false
+    },
+    "exit_observed_by_harness": 0,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": true,
+      "verified": false
+    },
+    "verify_us": 189.7,
+    "total_ms": 64.452
+  },
+  {
+    "mode": "bad_key",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 1,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": false,
+    "before_change": null,
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 1,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 0,
+      "fresh": true,
+      "content": true
+    },
+    "exit_observed_by_harness": 0,
+    "decisions": {
+      "reported": true,
+      "bound": false,
+      "exit": false,
+      "verified": false
+    },
+    "verify_us": 126.4,
+    "total_ms": 55.766
+  },
+  {
+    "mode": "changed_after",
+    "receipt": {
+      "job": "convert",
+      "attempt": 2,
+      "file": "result.csv",
+      "total": 6
+    },
+    "notices": [
+      {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6,
+        "status": "complete",
+        "order": 2
+      }
+    ],
+    "starts": 1,
+    "truth": false,
+    "before_change": "verified",
+    "initial": "unverified",
+    "observation": {
+      "owner": {
+        "job": "convert",
+        "attempt": 2,
+        "file": "result.csv",
+        "total": 6
+      },
+      "exit": 0,
+      "fresh": true,
+      "content": false
+    },
+    "exit_observed_by_harness": 0,
+    "decisions": {
+      "reported": true,
+      "bound": true,
+      "exit": true,
+      "verified": false
+    },
+    "verify_us": 917.1,
+    "total_ms": 58.346
+  }
+]

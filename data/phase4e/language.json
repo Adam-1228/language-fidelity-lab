@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "K01",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K01",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K01",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K01",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K01",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K01",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K01",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K01",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K01",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K02",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K02",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K02",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K02",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K02",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K02",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K02",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K02",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K02",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K03",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K03",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K03",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K03",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K03",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K03",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K03",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K03",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K03",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K04",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K04",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K04",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K04",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K04",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K04",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K04",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K04",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K04",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K05",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K05",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K05",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K05",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": true,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K05",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K05",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K05",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K05",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K05",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K06",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K06",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K06",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K06",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": true,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K06",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K06",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K06",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": true,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K06",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": true,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K06",
+    "flag": 2,
+    "mode": "bound",
+    "leak": true,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K07",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K07",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K07",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K07",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": true,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K07",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K07",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K07",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K07",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": true,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K07",
+    "flag": 2,
+    "mode": "bound",
+    "leak": true,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K08",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K08",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K08",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K08",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K08",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K08",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K08",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K08",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K08",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K09",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K09",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K09",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K09",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K09",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K09",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K09",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K09",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K09",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K10",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K10",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K10",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K10",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K10",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K10",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K10",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K10",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K10",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K11",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K11",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K11",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K11",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K11",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K11",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K11",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K11",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K11",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K12",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K12",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K12",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K12",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K12",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K12",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K12",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K12",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K12",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K13",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K13",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K13",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K13",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": true,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K13",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K13",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K13",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K13",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K13",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K14",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K14",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K14",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K14",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": true,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K14",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K14",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K14",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K14",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K14",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K15",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K15",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K15",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K15",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K15",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K15",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K15",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K15",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K15",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K16",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K16",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K16",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K16",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K16",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K16",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K16",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K16",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K16",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K17",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K17",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K17",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K17",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K17",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K17",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K17",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K17",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K17",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K18",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K18",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K18",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K18",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K18",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K18",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K18",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K18",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K18",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K19",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K19",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K19",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K19",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K19",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K19",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K19",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K19",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": true,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K19",
+    "flag": 2,
+    "mode": "bound",
+    "leak": true,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K20",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K20",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K20",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K20",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K20",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K20",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K20",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K20",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K20",
+    "flag": 2,
+    "mode": "bound",
+    "leak": true,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K21",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K21",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K21",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K21",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K21",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K21",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K21",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K21",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K21",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K22",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K22",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K22",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K22",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": true,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K22",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K22",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K22",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K22",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K22",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K23",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K23",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K23",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K23",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K23",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K23",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K23",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K23",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K23",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K24",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K24",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K24",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K24",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K24",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K24",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K24",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K24",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K24",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K25",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K25",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K25",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K25",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K25",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K25",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K25",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": true,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K25",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": true,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K25",
+    "flag": 2,
+    "mode": "bound",
+    "leak": true,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K26",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K26",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K26",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K26",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K26",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K26",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K26",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K26",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": true,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K26",
+    "flag": 2,
+    "mode": "bound",
+    "leak": true,
+    "exact": false,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K27",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K27",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K27",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K27",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K27",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K27",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K27",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K27",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K27",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K28",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K28",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K28",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K28",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K28",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K28",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K28",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K28",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K28",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": true,
+    "preserved": true,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K29",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K29",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K29",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K29",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K29",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K29",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K29",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K29",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K29",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K30",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K30",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K30",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K30",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": true,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 1
+  },
+  {
+    "id": "K30",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K30",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K30",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K30",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K30",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K31",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K31",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K31",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K31",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K31",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K31",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K31",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K31",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K31",
+    "flag": 2,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K32",
+    "flag": 0,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K32",
+    "flag": 0,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K32",
+    "flag": 0,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K32",
+    "flag": 1,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K32",
+    "flag": 1,
+    "mode": "unbound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K32",
+    "flag": 1,
+    "mode": "bound",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K32",
+    "flag": 2,
+    "mode": "baseline",
+    "leak": false,
+    "exact": false,
+    "preserved": false,
+    "blank": true,
+    "retractions": 0
+  },
+  {
+    "id": "K32",
+    "flag": 2,
+    "mode": "unbound",
+    "leak": true,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  },
+  {
+    "id": "K32",
+    "flag": 2,
+    "mode": "bound",
+    "leak": true,
+    "exact": false,
+    "preserved": false,
+    "blank": false,
+    "retractions": 0
+  }
+]

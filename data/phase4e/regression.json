@@ -1,0 +1,9 @@
+{
+  "cases": 16,
+  "leaked": 0,
+  "nonempty": 15,
+  "keptHangul": 4,
+  "hangulCases": 4,
+  "followupsExact": 13,
+  "rollbacks": 0
+}

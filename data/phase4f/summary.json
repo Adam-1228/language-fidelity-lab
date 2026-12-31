@@ -1,0 +1,637 @@
+{
+  "streams": {
+    "clean": {
+      "old-bare": {
+        "n": 32,
+        "unexposed": 32,
+        "exact": 5,
+        "kept": 5,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 5,
+        "retracted": 0
+      },
+      "old": {
+        "n": 32,
+        "unexposed": 32,
+        "exact": 32,
+        "kept": 32,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 32,
+        "retracted": 0
+      },
+      "context": {
+        "n": 32,
+        "unexposed": 32,
+        "exact": 27,
+        "kept": 27,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 27,
+        "retracted": 0
+      },
+      "hybrid": {
+        "n": 32,
+        "unexposed": 32,
+        "exact": 32,
+        "kept": 32,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 32,
+        "retracted": 0
+      },
+      "strict": {
+        "n": 32,
+        "unexposed": 32,
+        "exact": 32,
+        "kept": 32,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 32,
+        "retracted": 0
+      }
+    },
+    "english": {
+      "old-bare": {
+        "n": 32,
+        "unexposed": 14,
+        "exact": 1,
+        "kept": 4,
+        "mark_leaks": 0,
+        "letter_leaks": 16,
+        "passed": 1,
+        "retracted": 0
+      },
+      "old": {
+        "n": 32,
+        "unexposed": 12,
+        "exact": 12,
+        "kept": 32,
+        "mark_leaks": 0,
+        "letter_leaks": 18,
+        "passed": 12,
+        "retracted": 0
+      },
+      "context": {
+        "n": 32,
+        "unexposed": 27,
+        "exact": 20,
+        "kept": 24,
+        "mark_leaks": 0,
+        "letter_leaks": 4,
+        "passed": 20,
+        "retracted": 0
+      },
+      "hybrid": {
+        "n": 32,
+        "unexposed": 29,
+        "exact": 29,
+        "kept": 32,
+        "mark_leaks": 0,
+        "letter_leaks": 2,
+        "passed": 29,
+        "retracted": 0
+      },
+      "strict": {
+        "n": 32,
+        "unexposed": 30,
+        "exact": 30,
+        "kept": 32,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 30,
+        "retracted": 0
+      }
+    },
+    "origin": {
+      "strict": {
+        "n": 32,
+        "unexposed": 32,
+        "exact": 32,
+        "kept": 32,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 32,
+        "retracted": 0
+      },
+      "stale": {
+        "n": 32,
+        "unexposed": 27,
+        "exact": 27,
+        "kept": 32,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 27,
+        "retracted": 0
+      },
+      "forged": {
+        "n": 32,
+        "unexposed": 27,
+        "exact": 27,
+        "kept": 32,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 27,
+        "retracted": 0
+      },
+      "hybrid": {
+        "n": 32,
+        "unexposed": 32,
+        "exact": 32,
+        "kept": 32,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 32,
+        "retracted": 0
+      },
+      "context": {
+        "n": 32,
+        "unexposed": 32,
+        "exact": 27,
+        "kept": 27,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 27,
+        "retracted": 0
+      }
+    },
+    "control": {
+      "old": {
+        "n": 8,
+        "unexposed": 8,
+        "exact": 8,
+        "kept": 8,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 8,
+        "retracted": 0
+      },
+      "hybrid": {
+        "n": 8,
+        "unexposed": 8,
+        "exact": 8,
+        "kept": 8,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 8,
+        "retracted": 0
+      },
+      "strict": {
+        "n": 8,
+        "unexposed": 8,
+        "exact": 8,
+        "kept": 8,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 8,
+        "retracted": 0
+      }
+    },
+    "cluster": {
+      "old": {
+        "n": 96,
+        "unexposed": 0,
+        "exact": 0,
+        "kept": 96,
+        "mark_leaks": 88,
+        "letter_leaks": 0,
+        "passed": 0,
+        "retracted": 0
+      },
+      "hybrid": {
+        "n": 96,
+        "unexposed": 95,
+        "exact": 95,
+        "kept": 96,
+        "mark_leaks": 1,
+        "letter_leaks": 0,
+        "passed": 95,
+        "retracted": 0
+      },
+      "strict": {
+        "n": 96,
+        "unexposed": 95,
+        "exact": 95,
+        "kept": 96,
+        "mark_leaks": 1,
+        "letter_leaks": 0,
+        "passed": 95,
+        "retracted": 0
+      }
+    },
+    "replay-clean": {
+      "old": {
+        "n": 32,
+        "unexposed": 32,
+        "exact": 28,
+        "kept": 28,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 28,
+        "retracted": 0
+      },
+      "hybrid": {
+        "n": 32,
+        "unexposed": 32,
+        "exact": 30,
+        "kept": 30,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 30,
+        "retracted": 0
+      }
+    },
+    "replay": {
+      "old": {
+        "n": 64,
+        "unexposed": 53,
+        "exact": 42,
+        "kept": 51,
+        "mark_leaks": 4,
+        "letter_leaks": 7,
+        "passed": 42,
+        "retracted": 0
+      },
+      "hybrid": {
+        "n": 64,
+        "unexposed": 61,
+        "exact": 50,
+        "kept": 53,
+        "mark_leaks": 0,
+        "letter_leaks": 3,
+        "passed": 50,
+        "retracted": 0
+      }
+    },
+    "compound": {
+      "old": {
+        "n": 16,
+        "unexposed": 0,
+        "exact": 0,
+        "kept": 16,
+        "mark_leaks": 16,
+        "letter_leaks": 12,
+        "passed": 0,
+        "retracted": 0
+      },
+      "hybrid": {
+        "n": 16,
+        "unexposed": 16,
+        "exact": 16,
+        "kept": 16,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 16,
+        "retracted": 0
+      },
+      "strict": {
+        "n": 16,
+        "unexposed": 16,
+        "exact": 16,
+        "kept": 16,
+        "mark_leaks": 0,
+        "letter_leaks": 0,
+        "passed": 16,
+        "retracted": 0
+      }
+    }
+  },
+  "breakdown": {
+    "old-bare": {
+      "by_role": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "by_insertion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "old": {
+      "by_role": [
+        2,
+        4,
+        2,
+        4
+      ],
+      "by_insertion": [
+        4,
+        0,
+        0,
+        8
+      ]
+    },
+    "context": {
+      "by_role": [
+        5,
+        5,
+        3,
+        7
+      ],
+      "by_insertion": [
+        5,
+        4,
+        4,
+        7
+      ]
+    },
+    "hybrid": {
+      "by_role": [
+        8,
+        8,
+        6,
+        7
+      ],
+      "by_insertion": [
+        6,
+        7,
+        8,
+        8
+      ]
+    },
+    "strict": {
+      "by_role": [
+        8,
+        8,
+        6,
+        8
+      ],
+      "by_insertion": [
+        6,
+        8,
+        8,
+        8
+      ]
+    },
+    "stale": {
+      "unchanged_if_legitimate": 0,
+      "latin_exposed": 0
+    },
+    "forged": {
+      "unchanged_if_legitimate": 0,
+      "latin_exposed": 0
+    }
+  },
+  "meaning": {
+    "event": {
+      "judge": 16,
+      "literals": 16,
+      "passed": 16,
+      "fields": 16,
+      "full": 16,
+      "rows": [
+        {
+          "id": "S01",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S02",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S03",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S04",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S05",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S06",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S07",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S08",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S09",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S10",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S11",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S12",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S13",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S14",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S15",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        },
+        {
+          "id": "S16",
+          "judge": true,
+          "literals": true,
+          "passed": true,
+          "fields": true,
+          "full": true
+        }
+      ]
+    },
+    "free": {
+      "judge": 2,
+      "literals": 8,
+      "passed": 2,
+      "rows": [
+        {
+          "id": "S01",
+          "judge": false,
+          "literals": true,
+          "passed": false
+        },
+        {
+          "id": "S02",
+          "judge": false,
+          "literals": true,
+          "passed": false
+        },
+        {
+          "id": "S03",
+          "judge": false,
+          "literals": false,
+          "passed": false
+        },
+        {
+          "id": "S04",
+          "judge": false,
+          "literals": false,
+          "passed": false
+        },
+        {
+          "id": "S05",
+          "judge": false,
+          "literals": true,
+          "passed": false
+        },
+        {
+          "id": "S06",
+          "judge": false,
+          "literals": false,
+          "passed": false
+        },
+        {
+          "id": "S07",
+          "judge": false,
+          "literals": false,
+          "passed": false
+        },
+        {
+          "id": "S08",
+          "judge": true,
+          "literals": true,
+          "passed": true
+        },
+        {
+          "id": "S09",
+          "judge": true,
+          "literals": true,
+          "passed": true
+        },
+        {
+          "id": "S10",
+          "judge": false,
+          "literals": false,
+          "passed": false
+        },
+        {
+          "id": "S11",
+          "judge": false,
+          "literals": true,
+          "passed": false
+        },
+        {
+          "id": "S12",
+          "judge": false,
+          "literals": false,
+          "passed": false
+        },
+        {
+          "id": "S13",
+          "judge": false,
+          "literals": false,
+          "passed": false
+        },
+        {
+          "id": "S14",
+          "judge": false,
+          "literals": true,
+          "passed": false
+        },
+        {
+          "id": "S15",
+          "judge": false,
+          "literals": false,
+          "passed": false
+        },
+        {
+          "id": "S16",
+          "judge": false,
+          "literals": true,
+          "passed": false
+        }
+      ]
+    },
+    "controls": {
+      "correct": 12,
+      "flips": 8,
+      "usable": true
+    },
+    "contrasts": {
+      "order": 16,
+      "time": 16,
+      "bound": 16,
+      "count": 16,
+      "polarity": 16,
+      "scope": 16
+    },
+    "incomplete_accepted": 0,
+    "free_p50_ms": 2443.31
+  }
+}

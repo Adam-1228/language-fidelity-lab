@@ -1,0 +1,133 @@
+{
+  "icu": "78.2",
+  "labels": [
+    {
+      "type": "region",
+      "code": "AQ",
+      "pair": [
+        "南極",
+        "南极洲"
+      ]
+    },
+    {
+      "type": "region",
+      "code": "CN",
+      "pair": [
+        "中国",
+        "中国"
+      ]
+    },
+    {
+      "type": "region",
+      "code": "EU",
+      "pair": [
+        "欧州連合",
+        "欧盟"
+      ]
+    },
+    {
+      "type": "region",
+      "code": "JP",
+      "pair": [
+        "日本",
+        "日本"
+      ]
+    },
+    {
+      "type": "region",
+      "code": "KP",
+      "pair": [
+        "北朝鮮",
+        "朝鲜"
+      ]
+    },
+    {
+      "type": "region",
+      "code": "KR",
+      "pair": [
+        "韓国",
+        "韩国"
+      ]
+    },
+    {
+      "type": "region",
+      "code": "TF",
+      "pair": [
+        "仏領極南諸島",
+        "法属南部领地"
+      ]
+    },
+    {
+      "type": "region",
+      "code": "TW",
+      "pair": [
+        "台湾",
+        "台湾"
+      ]
+    },
+    {
+      "type": "region",
+      "code": "UM",
+      "pair": [
+        "合衆国領有小離島",
+        "美国本土外小岛屿"
+      ]
+    },
+    {
+      "type": "region",
+      "code": "UN",
+      "pair": [
+        "国際連合",
+        "联合国"
+      ]
+    },
+    {
+      "type": "language",
+      "code": "en",
+      "pair": [
+        "英語",
+        "英语"
+      ]
+    },
+    {
+      "type": "language",
+      "code": "ja",
+      "pair": [
+        "日本語",
+        "日语"
+      ]
+    },
+    {
+      "type": "language",
+      "code": "ko",
+      "pair": [
+        "韓国語",
+        "韩语"
+      ]
+    },
+    {
+      "type": "language",
+      "code": "zh",
+      "pair": [
+        "中国語",
+        "中文"
+      ]
+    },
+    {
+      "type": "currency",
+      "code": "CNY",
+      "pair": [
+        "中国人民元",
+        "人民币"
+      ]
+    },
+    {
+      "type": "currency",
+      "code": "JPY",
+      "pair": [
+        "日本円",
+        "日元"
+      ]
+    }
+  ]
+}
